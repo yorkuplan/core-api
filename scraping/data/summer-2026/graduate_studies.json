@@ -1579,6 +1579,84 @@
     {
       "faculty": "GS",
       "department": "CIVL",
+      "term": "DR",
+      "courseTitle": "Directed Reading in Geotechnical Engineering",
+      "courseId": "6200",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "DIRD",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GS",
+      "department": "CIVL",
+      "term": "S2",
+      "courseTitle": "Directed Reading in Geotechnical Engineering",
+      "courseId": "6200",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "DIRD",
+          "meetNumber": "01",
+          "section": "M",
+          "catalogNumber": "K43X01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Usman T. Khan"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GS",
+      "department": "CIVL",
+      "term": "DR",
+      "courseTitle": "Directed Reading in Geotechnical Engineering",
+      "courseId": "6200A",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "DIRD",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "F31M01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GS",
+      "department": "CIVL",
       "term": "SU",
       "courseTitle": "Bridge Engineering",
       "courseId": "6414",
@@ -1680,6 +1758,36 @@
             }
           ],
           "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GS",
+      "department": "CIVL",
+      "term": "S2",
+      "courseTitle": "Directed Reading in Water Resources Engineering",
+      "courseId": "6600",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "DIRD",
+          "meetNumber": "01",
+          "section": "M",
+          "catalogNumber": "D90R01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Usman T. Khan"
+          ],
           "notes": ""
         }
       ]
@@ -1938,23 +2046,8 @@
           "type": "BLEN",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "H96K01",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "10:00",
-              "duration": "170",
-              "campus": "Toronto Metropolitan Univ",
-              "room": ""
-            },
-            {
-              "day": "W",
-              "time": "10:00",
-              "duration": "170",
-              "campus": "Toronto Metropolitan Univ",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "This course utilizes a hybrid \"sandwich\" format to accommodate dyeing and foraging work. Online Start: The course begins June 22 with online preparation, asynchronous lessons, Zoom sessions, and readings. Mandatory In-Person Intensive: Dates: July 20  July 30, 2026; Schedule: MonFri, 1:00 PM  4:00 PM; Activities: This two-week block consists of hands-on classroom activities and field trips; Wrap-up: Following the intensive, students will complete final projects remotely by the end of the term (August 18)."
         }
@@ -1975,6 +2068,41 @@
           "section": "A",
           "catalogNumber": "Cancelled",
           "schedule": [],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GS",
+      "department": "CMCT",
+      "term": "S2",
+      "courseTitle": "Selected Topics in Technology in Practice",
+      "courseId": "6535",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "BLEN",
+          "meetNumber": "01",
+          "section": "M",
+          "catalogNumber": "Y28N01",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "10:00",
+              "duration": "170",
+              "campus": "Keele",
+              "room": ""
+            },
+            {
+              "day": "W",
+              "time": "10:00",
+              "duration": "170",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
           "instructors": [],
           "notes": ""
         }
@@ -3311,14 +3439,14 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "R S104"
+              "room": "VH 1152"
             },
             {
               "day": "R",
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "R S104"
+              "room": "VH 1152"
             }
           ],
           "instructors": [
@@ -5923,7 +6051,7 @@
             }
           ],
           "instructors": [
-            "David J Doorey"
+            "David Jonathan Doorey"
           ],
           "notes": ""
         }
@@ -6495,6 +6623,34 @@
     },
     {
       "faculty": "GS",
+      "department": "LAW",
+      "term": "SU",
+      "courseTitle": "Directed Study II",
+      "courseId": "6507",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "K15N01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Off Campus",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GS",
       "department": "LAWB",
       "term": "S3",
       "courseTitle": "Advanced Corporate Law",
@@ -7014,7 +7170,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Garrett Melenka"
+          ],
           "notes": ""
         }
       ]
@@ -7043,6 +7201,36 @@
             }
           ],
           "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GS",
+      "department": "MECH",
+      "term": "SU",
+      "courseTitle": "Directed Study: Heat Transfer",
+      "courseId": "6900E",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "DIRD",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "W62Z01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Roger Kempers"
+          ],
           "notes": ""
         }
       ]
@@ -8613,14 +8801,14 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "R S101A"
+              "room": "R S432"
             },
             {
               "day": "R",
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "R S101A"
+              "room": "R S432"
             }
           ],
           "instructors": [

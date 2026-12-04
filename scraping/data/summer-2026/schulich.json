@@ -1440,16 +1440,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "J25A01",
-          "schedule": [
-            {
-              "day": "",
-              "time": "0:00",
-              "duration": "0",
-              "campus": "Keele",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -3768,7 +3760,9 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Yigang Pan"
+          ],
           "notes": ""
         }
       ]
@@ -4530,7 +4524,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Elsner"
+          ],
           "notes": ""
         },
         {
@@ -4548,7 +4544,7 @@
             }
           ],
           "instructors": [
-            "David Elsner"
+            "Vibhuti Dhingra"
           ],
           "notes": ""
         },
@@ -4887,7 +4883,9 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lyndsey Rolheiser"
+          ],
           "notes": ""
         },
         {
@@ -4963,7 +4961,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jim Clayton"
+          ],
           "notes": ""
         }
       ]

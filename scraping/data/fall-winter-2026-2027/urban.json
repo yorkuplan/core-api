@@ -24,7 +24,7 @@
             }
           ],
           "instructors": [
-            "Teresa V.A. Abbruzzese"
+            "Brandon Hillier"
           ],
           "notes": "This course is available exclusively to students in EUC; enrolment is subject to the Career Centre approval. Contact askcoop@yorku.ca ."
         }
@@ -54,7 +54,7 @@
             }
           ],
           "instructors": [
-            "Teresa V.A. Abbruzzese"
+            "Brandon Hillier"
           ],
           "notes": "This course is available exclusively to students in EUC; enrolment is subject to the Career Centre approval. Contact askcoop@yorku.ca .Â"
         }
@@ -83,9 +83,7 @@
               "room": ""
             }
           ],
-          "instructors": [
-            "Teresa V.A. Abbruzzese"
-          ],
+          "instructors": [],
           "notes": "This course is available exclusively to students in EUC; enrolment is subject to the Career Centre approval. Contact askcoop@yorku.ca .Â | $500.00 - Course Materials"
         }
       ]
@@ -113,9 +111,7 @@
               "room": ""
             }
           ],
-          "instructors": [
-            "Teresa V.A. Abbruzzese"
-          ],
+          "instructors": [],
           "notes": "This course is available exclusively to students in EUC; enrolment is subject to the Career Centre approval. Contact askcoop@yorku.ca .Â | $500.00 - Course Materials"
         }
       ]
@@ -143,9 +139,7 @@
               "room": ""
             }
           ],
-          "instructors": [
-            "Teresa V.A. Abbruzzese"
-          ],
+          "instructors": [],
           "notes": "This course is available exclusively to students in EUC; enrolment is subject to the Career Centre approval. Contact askcoop@yorku.ca .Â | $500.00 - Course Materials"
         }
       ]
@@ -180,6 +174,62 @@
     },
     {
       "faculty": "EU",
+      "department": "COOP",
+      "term": "F",
+      "courseTitle": "Critical Reflection on Work Experience Using Professional Portfolios",
+      "courseId": "4001",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "A48X01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "EU",
+      "department": "COOP",
+      "term": "W",
+      "courseTitle": "Critical Reflection on Work Experience Using Professional Portfolios",
+      "courseId": "4001",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "M",
+          "catalogNumber": "Q95Q01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Off Campus",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "EU",
       "department": "ENVS",
       "term": "F",
       "courseTitle": "Introduction to Environmental Documentaries",
@@ -201,7 +251,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Prateeksha Pathak"
+          ],
           "notes": "This course will be delivered online with synchronous class sessions:the Lecture will be online and the tutorials delivery will be on the Day(s) and Start Time listed here."
         },
         {
@@ -217,7 +269,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Firoza Elavia"
+          ],
           "notes": ""
         },
         {
@@ -233,7 +287,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Prateeksha Pathak"
+          ],
           "notes": ""
         },
         {
@@ -249,7 +305,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jordyn Sheldon"
+          ],
           "notes": ""
         },
         {
@@ -265,7 +323,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shahreen Shehwar"
+          ],
           "notes": ""
         },
         {
@@ -281,7 +341,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Melissa McKay"
+          ],
           "notes": ""
         },
         {
@@ -297,7 +359,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Melissa McKay"
+          ],
           "notes": ""
         },
         {
@@ -313,7 +377,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jordyn Sheldon"
+          ],
           "notes": ""
         },
         {
@@ -329,7 +395,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shahreen Shehwar"
+          ],
           "notes": ""
         }
       ]
@@ -357,7 +425,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Melissa McKay"
+          ],
           "notes": "This course will be delivered online with synchronous class sessions:the Lecture will be online and the tutorials delivery will be on the Day(s) and Start Time listed here."
         },
         {
@@ -373,7 +443,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Firoza Elavia"
+          ],
           "notes": ""
         },
         {
@@ -389,7 +461,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Melissa McKay"
+          ],
           "notes": ""
         },
         {
@@ -405,7 +479,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Anu Radha Verma"
+          ],
           "notes": ""
         },
         {
@@ -421,7 +497,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aitak Sorahitalab"
+          ],
           "notes": ""
         },
         {
@@ -437,7 +515,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Raquel Andrade Rodrigues Mendes"
+          ],
           "notes": ""
         },
         {
@@ -453,7 +533,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Raquel Andrade Rodrigues Mendes"
+          ],
           "notes": ""
         },
         {
@@ -469,7 +551,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aitak Sorahitalab"
+          ],
           "notes": ""
         },
         {
@@ -485,7 +569,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Anu Radha Verma"
+          ],
           "notes": ""
         }
       ]
@@ -528,10 +614,12 @@
               "time": "16:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ashley Falconer"
+          ],
           "notes": ""
         },
         {
@@ -544,10 +632,12 @@
               "time": "16:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "R S507"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Deepikah Bhardwaj"
+          ],
           "notes": ""
         },
         {
@@ -560,10 +650,12 @@
               "time": "16:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "R S129"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Joseph Carenza"
+          ],
           "notes": ""
         },
         {
@@ -576,10 +668,12 @@
               "time": "16:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "R S127"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Dana Prieto"
+          ],
           "notes": ""
         },
         {
@@ -592,10 +686,12 @@
               "time": "17:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "R S507"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ashley Falconer"
+          ],
           "notes": ""
         },
         {
@@ -608,10 +704,12 @@
               "time": "17:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "R S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Deepikah Bhardwaj"
+          ],
           "notes": ""
         },
         {
@@ -624,10 +722,12 @@
               "time": "17:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "R S129"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Joseph Carenza"
+          ],
           "notes": ""
         },
         {
@@ -640,10 +740,12 @@
               "time": "17:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "R S127"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Dana Prieto"
+          ],
           "notes": ""
         }
       ]
@@ -668,11 +770,11 @@
               "time": "14:30",
               "duration": "110",
               "campus": "Keele",
-              "room": ""
+              "room": "ACW 203"
             }
           ],
           "instructors": [
-            "Teresa V.A. Abbruzzese"
+            "Brandon Hillier"
           ],
           "notes": ""
         },
@@ -689,7 +791,9 @@
               "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Remy Evanston Leigh"
+          ],
           "notes": ""
         },
         {
@@ -702,10 +806,12 @@
               "time": "17:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE 036"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Remy Evanston Leigh"
+          ],
           "notes": ""
         },
         {
@@ -718,10 +824,12 @@
               "time": "16:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE 036"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Darren Gens"
+          ],
           "notes": ""
         },
         {
@@ -737,7 +845,9 @@
               "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Darren Gens"
+          ],
           "notes": ""
         },
         {
@@ -753,7 +863,9 @@
               "room": "ACE 008"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ashley Falconer"
+          ],
           "notes": ""
         },
         {
@@ -766,10 +878,12 @@
               "time": "16:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "ACW 003"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ashley Falconer"
+          ],
           "notes": ""
         }
       ]
@@ -797,7 +911,9 @@
               "room": "HNE 030"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ilan Kapoor"
+          ],
           "notes": ""
         },
         {
@@ -813,7 +929,9 @@
               "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Deepikah Bhardwaj"
+          ],
           "notes": ""
         },
         {
@@ -829,7 +947,9 @@
               "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Deepikah Bhardwaj"
+          ],
           "notes": ""
         }
       ]
@@ -854,7 +974,7 @@
               "time": "14:30",
               "duration": "110",
               "campus": "Keele",
-              "room": ""
+              "room": "R S137"
             }
           ],
           "instructors": [
@@ -872,10 +992,12 @@
               "time": "16:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "DB 0004"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Imran Sarwar"
+          ],
           "notes": ""
         },
         {
@@ -888,10 +1010,12 @@
               "time": "16:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mereille Chauntel James"
+          ],
           "notes": ""
         },
         {
@@ -904,10 +1028,12 @@
               "time": "17:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "DB 0004"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Imran Sarwar"
+          ],
           "notes": ""
         },
         {
@@ -920,10 +1046,12 @@
               "time": "17:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mereille Chauntel James"
+          ],
           "notes": ""
         }
       ]
@@ -969,7 +1097,9 @@
               "room": "HNE 258"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ria Jhoanna Ducusin"
+          ],
           "notes": ""
         },
         {
@@ -985,7 +1115,9 @@
               "room": "HNE 253"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Remi Gosselin"
+          ],
           "notes": ""
         },
         {
@@ -1001,7 +1133,9 @@
               "room": "HNE 258"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ria Jhoanna Ducusin"
+          ],
           "notes": ""
         },
         {
@@ -1017,7 +1151,9 @@
               "room": "HNE 253"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Remi Gosselin"
+          ],
           "notes": ""
         }
       ]
@@ -1045,7 +1181,9 @@
               "room": "HNE 140"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marsya Maharani"
+          ],
           "notes": ""
         }
       ]
@@ -1091,7 +1229,9 @@
               "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Cole Webber"
+          ],
           "notes": ""
         },
         {
@@ -1107,7 +1247,9 @@
               "room": "HNE 030"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sophia Ilyniak"
+          ],
           "notes": ""
         },
         {
@@ -1123,7 +1265,9 @@
               "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Cole Webber"
+          ],
           "notes": ""
         },
         {
@@ -1139,7 +1283,9 @@
               "room": "HNE 036"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sophia Ilyniak"
+          ],
           "notes": ""
         }
       ]
@@ -1185,7 +1331,9 @@
               "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ismail Bahadir Ozturk"
+          ],
           "notes": ""
         },
         {
@@ -1201,7 +1349,9 @@
               "room": "ACW 304"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Muhammad Arsam"
+          ],
           "notes": ""
         },
         {
@@ -1217,7 +1367,9 @@
               "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ismail Bahadir Ozturk"
+          ],
           "notes": ""
         },
         {
@@ -1230,10 +1382,12 @@
               "time": "17:30",
               "duration": "50",
               "campus": "Keele",
-              "room": "HNE 036"
+              "room": "VH 1154"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Muhammad Arsam"
+          ],
           "notes": ""
         }
       ]
@@ -1258,7 +1412,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "ACW 003"
             }
           ],
           "instructors": [
@@ -1291,7 +1445,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sayeh Dastgheib-Beheshti"
+          ],
           "notes": "This course will be delivered online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here."
         },
         {
@@ -1325,7 +1481,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shaelyn Barber"
+          ],
           "notes": ""
         },
         {
@@ -1341,7 +1499,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nolan Scharper"
+          ],
           "notes": ""
         },
         {
@@ -1357,7 +1517,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Said Hadaya"
+          ],
           "notes": ""
         },
         {
@@ -1373,7 +1535,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Simon Addison"
+          ],
           "notes": ""
         }
       ]
@@ -1419,7 +1583,9 @@
               "room": "HNE 030"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Peri Dworatzek"
+          ],
           "notes": ""
         },
         {
@@ -1435,7 +1601,9 @@
               "room": "HNE 034"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Peri Dworatzek"
+          ],
           "notes": ""
         },
         {
@@ -1451,7 +1619,9 @@
               "room": "HNE 036"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aishwarya Bhattacharyya"
+          ],
           "notes": ""
         },
         {
@@ -1467,7 +1637,9 @@
               "room": "VH 3004"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aishwarya Bhattacharyya"
+          ],
           "notes": ""
         }
       ]
@@ -1492,7 +1664,7 @@
               "time": "9:30",
               "duration": "110",
               "campus": "Keele",
-              "room": ""
+              "room": "ACW 106"
             }
           ],
           "instructors": [
@@ -1510,10 +1682,12 @@
               "time": "11:30",
               "duration": "80",
               "campus": "Keele",
-              "room": ""
+              "room": "SC 224"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Remi Gosselin"
+          ],
           "notes": ""
         },
         {
@@ -1526,10 +1700,12 @@
               "time": "13:00",
               "duration": "80",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE 036"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Remi Gosselin"
+          ],
           "notes": ""
         },
         {
@@ -1545,7 +1721,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Katherine Jia-Xin Tse"
+          ],
           "notes": ""
         },
         {
@@ -1561,8 +1739,10 @@
               "room": ""
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Katherine Jia-Xin Tse"
+          ],
+          "notes": "(Backup)"
         }
       ]
     },
@@ -1586,7 +1766,7 @@
               "time": "14:30",
               "duration": "110",
               "campus": "Keele",
-              "room": "HNE 038"
+              "room": "ACW 005"
             }
           ],
           "instructors": [
@@ -1607,7 +1787,9 @@
               "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Zachary Dark"
+          ],
           "notes": ""
         },
         {
@@ -1623,7 +1805,9 @@
               "room": "HNE 036"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Leonardo Martins Cavalcanti Furtado"
+          ],
           "notes": ""
         },
         {
@@ -1636,10 +1820,12 @@
               "time": "16:30",
               "duration": "50",
               "campus": "Keele",
-              "room": "HNE 036"
+              "room": "VH 2009"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Leonardo Martins Cavalcanti Furtado"
+          ],
           "notes": ""
         },
         {
@@ -1655,7 +1841,9 @@
               "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Zachary Dark"
+          ],
           "notes": ""
         }
       ]
@@ -1683,7 +1871,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shahab Saqib"
+          ],
           "notes": "This course will be delivered online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here."
         },
         {
@@ -1717,7 +1907,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kim McNeilly"
+          ],
           "notes": ""
         },
         {
@@ -1733,7 +1925,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shahab Saqib"
+          ],
           "notes": ""
         },
         {
@@ -1749,7 +1943,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kim McNeilly"
+          ],
           "notes": ""
         }
       ]
@@ -1838,7 +2034,8 @@
             }
           ],
           "instructors": [
-            "Mark S Winfield"
+            "Mark S Winfield",
+            "Zachary Dark"
           ],
           "notes": ""
         }
@@ -1894,7 +2091,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE 001"
             }
           ],
           "instructors": [
@@ -1928,7 +2125,8 @@
             }
           ],
           "instructors": [
-            "Jennifer J Foster"
+            "Jennifer J Foster",
+            "Giuliana Racco"
           ],
           "notes": ""
         }
@@ -1954,11 +2152,12 @@
               "time": "8:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "HNE 030"
+              "room": "ACE 005"
             }
           ],
           "instructors": [
-            "Teresa V.A. Abbruzzese"
+            "Brandon Hillier",
+            "Alan Wang"
           ],
           "notes": "This course includes a mandatory four-day field trip to Montreal. Through visits to diverse neighbourhoods and institutions, as well as meetings with professors, community organizations, and policy makers, students will examine urban form, governance, policy, and community-based planning in practice. The field trip typically takes place from Thursday to Sunday around the mid-term period, and participation is required for successful completion of the course. | $500.00 - Course Materials"
         }
@@ -2014,7 +2213,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "CC 109"
             }
           ],
           "instructors": [
@@ -2048,7 +2247,8 @@
             }
           ],
           "instructors": [
-            "Patricia Elaine Perkins"
+            "Patricia Elaine Perkins",
+            "Elaine Howarth"
           ],
           "notes": ""
         }
@@ -2164,11 +2364,11 @@
               "time": "8:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE 036"
             }
           ],
           "instructors": [
-            "Teresa V.A. Abbruzzese"
+            "Brandon Hillier"
           ],
           "notes": ""
         }
@@ -2198,6 +2398,36 @@
       "faculty": "EU",
       "department": "ENVS",
       "term": "W",
+      "courseTitle": "Introduction to Degrowth for Socio-Ecological Transformations",
+      "courseId": "3801",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "SEMR",
+          "meetNumber": "01",
+          "section": "M",
+          "catalogNumber": "C08U01",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "14:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "ACW 302"
+            }
+          ],
+          "instructors": [
+            "Kelly Gingrich"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "EU",
+      "department": "ENVS",
+      "term": "W",
       "courseTitle": "The Nature of Cities: The History of Urban Environments in North America",
       "courseId": "3891",
       "credits": "3.00",
@@ -2214,7 +2444,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "R S136"
             }
           ],
           "instructors": [
@@ -2446,7 +2676,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "DB 0008"
+              "room": ""
             }
           ],
           "instructors": [],
@@ -2474,11 +2704,11 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "MC 113"
+              "room": ""
             }
           ],
           "instructors": [],
-          "notes": "This offering is part of the cross-campus capstone classroom (C4) launchpad program. Students will work collaboratively with EUC and non-EUC students on an interdisciplinary project sprint. Enrolment is by permission. To apply, visit https://www.yorku.ca/c4/apply-for-c4/ . Visit: https://www.yorku.ca/c4/apply-for-c4/gateway-courses-and-liaisons . | $40.00 - Course Materials"
+          "notes": "This offering is part of the Cross-Campus Capstone Classroom (C4) Launchpad program. Students will work in interdisciplinary teams on a project sprint focused on real-world social impact. To apply, visit https://www.yorku.ca/c4/apply-for-c4/ . | $40.00 - Course Materials Associated Course Fee covers expenses relating to off-campus partners coming to class several times to mentor student teams on their projects. | $40.00 - Course Materials"
         }
       ]
     },
@@ -2506,7 +2736,7 @@
             }
           ],
           "instructors": [],
-          "notes": "This offering is part of the cross-campus capstone classroom (C4) launchpad program. Students will work collaboratively with EUC and non-EUC students on an interdisciplinary project sprint. Enrolment is by permission. To apply, contact euc_ee@yorku.ca . Visit: https://www.yorku.ca/c4/apply-for-c4/gateway-courses-and-liaisons . | $40.00 - Course Materials"
+          "notes": "This offering is part of the Cross-Campus Capstone Classroom (C4) Launchpad program. Students will work in interdisciplinary teams on a project sprint focused on real-world social impact. To apply, visit https://www.yorku.ca/c4/apply-for-c4/ . | $40.00 - Course Materials Associated Course Fee covers expenses relating to off-campus partners coming to class several times to mentor student teams on their projects. | $40.00 - Course Materials"
         }
       ]
     },
@@ -2560,17 +2790,19 @@
               "time": "11:30",
               "duration": "50",
               "campus": "Keele",
-              "room": "CLH H"
+              "room": "CLH B"
             },
             {
               "day": "R",
               "time": "11:30",
               "duration": "50",
               "campus": "Keele",
-              "room": "CLH H"
+              "room": "CLH D"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Junyan Zhang"
+          ],
           "notes": ""
         },
         {
@@ -2599,10 +2831,12 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "BC 230"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Alejandro Biganzoli Rangel"
+          ],
           "notes": ""
         },
         {
@@ -2615,7 +2849,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "BC 214"
             }
           ],
           "instructors": [],
@@ -2631,7 +2865,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "BC 215"
             }
           ],
           "instructors": [],
@@ -2659,7 +2893,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "ACE 010"
+              "room": "HNE B11"
             }
           ],
           "instructors": [
@@ -2689,7 +2923,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "DB 0007"
             }
           ],
           "instructors": [
@@ -2719,7 +2953,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "HNE 036"
+              "room": "FC 203"
             }
           ],
           "instructors": [
@@ -2749,11 +2983,11 @@
               "time": "8:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "R N120"
             }
           ],
           "instructors": [
-            "Teresa V.A. Abbruzzese"
+            "Brandon Hillier"
           ],
           "notes": ""
         }
@@ -2799,7 +3033,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "MC 214"
+              "room": "HNE 031"
             }
           ],
           "instructors": [
@@ -2859,7 +3093,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "CB 129"
             }
           ],
           "instructors": [
@@ -2889,7 +3123,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE 001"
             }
           ],
           "instructors": [
@@ -2949,11 +3183,12 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "SC 222"
             }
           ],
           "instructors": [
-            "Patricia Elaine Perkins"
+            "Patricia Elaine Perkins",
+            "Elaine Howarth"
           ],
           "notes": ""
         }
@@ -2979,11 +3214,11 @@
               "time": "8:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE 036"
             }
           ],
           "instructors": [
-            "Jose Etcheverry"
+            "Richard Laszlo"
           ],
           "notes": "$40.00 - Course Materials"
         }
@@ -3009,11 +3244,11 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "PSE 321"
             }
           ],
           "instructors": [
-            "Jose Etcheverry"
+            "Sherry-Ann Ram"
           ],
           "notes": "$50.00 - Course Materials"
         }
@@ -3039,7 +3274,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "HNE B10"
+              "room": "HNE 037"
             }
           ],
           "instructors": [
@@ -3069,7 +3304,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "ACW 005"
+              "room": "CLH H"
             }
           ],
           "instructors": [
@@ -3129,7 +3364,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE 034"
             }
           ],
           "instructors": [
@@ -3152,19 +3387,9 @@
           "type": "SEMR",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "U15P01",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "11:30",
-              "duration": "170",
-              "campus": "Keele",
-              "room": ""
-            }
-          ],
-          "instructors": [
-            "Muna-Udbi Ali"
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
           "notes": ""
         }
       ]
@@ -3189,7 +3414,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "HNE 036"
+              "room": "FC 104"
             }
           ],
           "instructors": [
@@ -3333,14 +3558,14 @@
               "time": "10:30",
               "duration": "50",
               "campus": "Keele",
-              "room": "CLH I"
+              "room": "ACE 102"
             },
             {
               "day": "W",
               "time": "10:30",
               "duration": "50",
               "campus": "Keele",
-              "room": "CLH I"
+              "room": "ACE 102"
             }
           ],
           "instructors": [
@@ -3362,7 +3587,9 @@
               "room": "DB 0015"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Cindy Maharaj"
+          ],
           "notes": ""
         },
         {
@@ -3378,7 +3605,9 @@
               "room": "ACW 209"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Isabella Villaflor"
+          ],
           "notes": ""
         },
         {
@@ -3394,7 +3623,9 @@
               "room": "VC 107A"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nira Elgueta Faundez"
+          ],
           "notes": ""
         },
         {
@@ -3410,7 +3641,9 @@
               "room": "ACW 303"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Patricia Farias"
+          ],
           "notes": ""
         },
         {
@@ -3426,7 +3659,9 @@
               "room": "DB 0015"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Tracey MacKenzie"
+          ],
           "notes": ""
         },
         {
@@ -3439,10 +3674,12 @@
               "time": "13:00",
               "duration": "80",
               "campus": "Keele",
-              "room": "MC 112"
+              "room": "VC 107A"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Abdul Rasta"
+          ],
           "notes": ""
         },
         {
@@ -3455,10 +3692,12 @@
               "time": "13:00",
               "duration": "80",
               "campus": "Keele",
-              "room": ""
+              "room": "CC 108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Polina Volkova"
+          ],
           "notes": ""
         },
         {
@@ -3474,7 +3713,9 @@
               "room": "ACW 209"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Claire Howell"
+          ],
           "notes": ""
         },
         {
@@ -3490,7 +3731,9 @@
               "room": "DB 0015"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nira Elgueta Faundez"
+          ],
           "notes": ""
         },
         {
@@ -3506,7 +3749,9 @@
               "room": "R S129"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sampson Adese"
+          ],
           "notes": ""
         },
         {
@@ -3522,7 +3767,9 @@
               "room": "R S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sarah Magni"
+          ],
           "notes": ""
         },
         {
@@ -3538,7 +3785,9 @@
               "room": "R S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Fatma Taran"
+          ],
           "notes": ""
         },
         {
@@ -3623,7 +3872,9 @@
               "room": "SLH 107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jesse R. Hughes"
+          ],
           "notes": ""
         },
         {
@@ -3639,7 +3890,9 @@
               "room": "SLH 107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lauren Slevinsky"
+          ],
           "notes": ""
         },
         {
@@ -3655,7 +3908,9 @@
               "room": "R S105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mohammad Rahmatyan"
+          ],
           "notes": ""
         },
         {
@@ -3668,10 +3923,12 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SLH 107"
+              "room": "HNE 035"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Raphael Caron Mouta"
+          ],
           "notes": ""
         },
         {
@@ -3687,7 +3944,9 @@
               "room": "R S105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vesta Tajik"
+          ],
           "notes": ""
         },
         {
@@ -3756,7 +4015,9 @@
               "room": "SLH 107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Raphael Caron Mouta"
+          ],
           "notes": ""
         },
         {
@@ -3772,7 +4033,9 @@
               "room": "SLH 107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jesse R. Hughes"
+          ],
           "notes": ""
         },
         {
@@ -3788,7 +4051,9 @@
               "room": "SLH 107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lauren Slevinsky"
+          ],
           "notes": ""
         },
         {
@@ -3804,7 +4069,9 @@
               "room": "R S103"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mohammad Rahmatyan"
+          ],
           "notes": ""
         },
         {
@@ -3820,7 +4087,9 @@
               "room": "R S105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vesta Tajik"
+          ],
           "notes": ""
         },
         {
@@ -3861,7 +4130,7 @@
               "time": "14:30",
               "duration": "80",
               "campus": "Keele",
-              "room": ""
+              "room": "DB 0001"
             }
           ],
           "instructors": [
@@ -3882,7 +4151,9 @@
               "room": "VC 118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Anna Pawliw-Fry"
+          ],
           "notes": ""
         },
         {
@@ -3895,10 +4166,12 @@
               "time": "13:00",
               "duration": "80",
               "campus": "Keele",
-              "room": "SLH 107"
+              "room": "SC 219"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ria Jhoanna Ducusin"
+          ],
           "notes": ""
         },
         {
@@ -3914,7 +4187,9 @@
               "room": "R N120"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mariyam Chowdhury"
+          ],
           "notes": ""
         },
         {
@@ -3927,10 +4202,12 @@
               "time": "11:30",
               "duration": "80",
               "campus": "Keele",
-              "room": "SLH 107"
+              "room": "SC 219"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nolan Scharper"
+          ],
           "notes": ""
         }
       ]
@@ -3955,10 +4232,13 @@
               "time": "9:30",
               "duration": "110",
               "campus": "Keele",
-              "room": ""
+              "room": "R S137"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kenneth Lawrence Cardenas",
+            "Genevieve Minville"
+          ],
           "notes": ""
         },
         {
@@ -3971,10 +4251,12 @@
               "time": "11:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "DB 0011"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Katrina Nicole Matheson"
+          ],
           "notes": ""
         },
         {
@@ -3987,10 +4269,12 @@
               "time": "12:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "ACE 010"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Katrina Nicole Matheson"
+          ],
           "notes": ""
         },
         {
@@ -4003,10 +4287,12 @@
               "time": "11:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "DB 0015"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Theryn Arnold"
+          ],
           "notes": ""
         },
         {
@@ -4019,11 +4305,11 @@
               "time": "12:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "R S128"
             }
           ],
           "instructors": [],
-          "notes": ""
+          "notes": "(Backup)"
         }
       ]
     },
@@ -4075,7 +4361,9 @@
               "room": "ACE 006"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mariyam Chowdhury"
+          ],
           "notes": ""
         },
         {
@@ -4091,7 +4379,10 @@
               "room": "R S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Anna Pawliw-Fry",
+            "Leonardo Martins Cavalcanti Furtado"
+          ],
           "notes": ""
         },
         {
@@ -4107,7 +4398,10 @@
               "room": "R S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Anna Pawliw-Fry",
+            "Leonardo Martins Cavalcanti Furtado"
+          ],
           "notes": ""
         },
         {
@@ -4123,7 +4417,9 @@
               "room": "HNE B10"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mariyam Chowdhury"
+          ],
           "notes": ""
         }
       ]
@@ -4151,7 +4447,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Francis Calingo"
+          ],
           "notes": "This course will be delivered online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here."
         },
         {
@@ -4185,7 +4483,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Elham Akbari"
+          ],
           "notes": ""
         },
         {
@@ -4201,7 +4501,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Francis Calingo"
+          ],
           "notes": ""
         },
         {
@@ -4217,7 +4519,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Elham Akbari"
+          ],
           "notes": ""
         }
       ]
@@ -4242,7 +4546,7 @@
               "time": "9:30",
               "duration": "110",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE 038"
             }
           ],
           "instructors": [
@@ -4263,7 +4567,9 @@
               "room": "HNE 258"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sven Johannes Huycke"
+          ],
           "notes": ""
         },
         {
@@ -4279,7 +4585,9 @@
               "room": "HNE 258"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shane Timbers"
+          ],
           "notes": ""
         },
         {
@@ -4295,7 +4603,27 @@
               "room": "HNE 253"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Francis Calingo"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LAB",
+          "meetNumber": "04",
+          "catalogNumber": "E40A05 (EU GEOG) W96R05 (SC GEOG)",
+          "schedule": [
+            {
+              "day": "F",
+              "time": "9:30",
+              "duration": "110",
+              "campus": "Keele",
+              "room": "HNE 253"
+            }
+          ],
+          "instructors": [
+            "Pooyan Rahimy"
+          ],
           "notes": ""
         }
       ]
@@ -4351,7 +4679,9 @@
               "room": "HNE 038"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Christopher Luszczek"
+          ],
           "notes": ""
         },
         {
@@ -4367,7 +4697,9 @@
               "room": "HNE 258"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sven Johannes Huycke"
+          ],
           "notes": ""
         },
         {
@@ -4383,7 +4715,9 @@
               "room": "HNE 253"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Larissa Padayachee"
+          ],
           "notes": ""
         },
         {
@@ -4399,7 +4733,9 @@
               "room": "HNE 258"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shane Timbers"
+          ],
           "notes": ""
         },
         {
@@ -4415,7 +4751,9 @@
               "room": "HNE 253"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Peri Dworatzek"
+          ],
           "notes": ""
         }
       ]
@@ -4440,7 +4778,7 @@
               "time": "11:30",
               "duration": "110",
               "campus": "Keele",
-              "room": ""
+              "room": "ACW 002"
             }
           ],
           "instructors": [
@@ -4458,10 +4796,12 @@
               "time": "11:30",
               "duration": "50",
               "campus": "Keele",
-              "room": ""
+              "room": "PSE 321"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Katherine Jia-Xin Tse"
+          ],
           "notes": ""
         }
       ]
@@ -4486,7 +4826,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "SCS 012"
             }
           ],
           "instructors": [
@@ -4516,7 +4856,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "SCS 010"
             }
           ],
           "instructors": [
@@ -4627,7 +4967,9 @@
               "room": "R N143"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Rebecca Gasman"
+          ],
           "notes": ""
         }
       ]
@@ -4679,10 +5021,10 @@
           "schedule": [
             {
               "day": "W",
-              "time": "9:30",
+              "time": "10:30",
               "duration": "110",
               "campus": "Keele",
-              "room": ""
+              "room": "SC 216"
             }
           ],
           "instructors": [
@@ -4703,7 +5045,9 @@
               "room": "HNE 253"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Saeideh Sahebivayghan"
+          ],
           "notes": ""
         },
         {
@@ -4744,7 +5088,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "BC 230"
             }
           ],
           "instructors": [
@@ -4774,11 +5118,12 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "R N120"
+              "room": "SCS 012"
             }
           ],
           "instructors": [
-            "Ranu Basu"
+            "Ranu Basu",
+            "Elham Akbari"
           ],
           "notes": ""
         }
@@ -4807,7 +5152,9 @@
               "room": "DB 1004"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kiana Zolfaghari"
+          ],
           "notes": ""
         },
         {
@@ -4823,7 +5170,9 @@
               "room": "HNE 253"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Haley Klassen"
+          ],
           "notes": ""
         },
         {
@@ -4864,7 +5213,7 @@
               "time": "9:30",
               "duration": "110",
               "campus": "Keele",
-              "room": ""
+              "room": "SLH A"
             }
           ],
           "instructors": [
@@ -4882,7 +5231,7 @@
               "time": "11:30",
               "duration": "110",
               "campus": "Keele",
-              "room": ""
+              "room": "BC 323"
             }
           ],
           "instructors": [],
@@ -4901,7 +5250,9 @@
               "room": "VC 119"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Claire O''Hagan"
+          ],
           "notes": ""
         },
         {
@@ -4917,7 +5268,9 @@
               "room": "VC 118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Rebecca Gasman"
+          ],
           "notes": ""
         }
       ]
@@ -4972,7 +5325,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "SC 214"
             }
           ],
           "instructors": [
@@ -5066,7 +5419,10 @@
             }
           ],
           "instructors": [
-            "Joshua Thienpont"
+            "Joshua Thienpont",
+            "Claire O''Hagan",
+            "Altrisha Apolonia Rodrigues",
+            "Ismail Bahadir Ozturk"
           ],
           "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor."
         }
@@ -5210,7 +5566,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "SCS 110"
             }
           ],
           "instructors": [
@@ -5240,7 +5596,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE 035"
             }
           ],
           "instructors": [
@@ -5270,7 +5626,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "R S205"
             }
           ],
           "instructors": [
@@ -5321,7 +5677,9 @@
               "room": "R N143"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Altrisha Apolonia Rodrigues"
+          ],
           "notes": ""
         }
       ]
@@ -5427,7 +5785,7 @@
           "schedule": [
             {
               "day": "W",
-              "time": "9:30",
+              "time": "10:30",
               "duration": "110",
               "campus": "Keele",
               "room": ""
@@ -5445,13 +5803,15 @@
           "schedule": [
             {
               "day": "W",
-              "time": "11:30",
+              "time": "12:30",
               "duration": "110",
               "campus": "Keele",
-              "room": "HNE 253"
+              "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Saeideh Sahebivayghan"
+          ],
           "notes": ""
         }
       ]
@@ -5479,7 +5839,9 @@
               "room": "HNE 036"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kiana Zolfaghari"
+          ],
           "notes": ""
         },
         {
@@ -5495,7 +5857,9 @@
               "room": "HNE 253"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Haley Klassen"
+          ],
           "notes": ""
         }
       ]
@@ -5520,7 +5884,7 @@
               "time": "9:30",
               "duration": "110",
               "campus": "Keele",
-              "room": "DB 0013"
+              "room": "ACW 306"
             }
           ],
           "instructors": [
@@ -5541,7 +5905,9 @@
               "room": "HNE 258"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mereille Chauntel James"
+          ],
           "notes": ""
         }
       ]
@@ -5562,14 +5928,16 @@
           "catalogNumber": "G18B01",
           "schedule": [
             {
-              "day": "T",
-              "time": "14:30",
+              "day": "F",
+              "time": "8:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "MC 213"
+              "room": "VC 103"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Joe Mihevc"
+          ],
           "notes": ""
         }
       ]
@@ -5594,7 +5962,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "HNE 140"
             }
           ],
           "instructors": [
@@ -5624,7 +5992,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "SC 216"
             }
           ],
           "instructors": [

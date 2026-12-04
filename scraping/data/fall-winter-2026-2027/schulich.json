@@ -23,8 +23,10 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Joelle Pokrajac"
+          ],
+          "notes": "The lecture and tutorials will be offered through a combination of virtual and in-person meetings; the instructor will define whether virtual components are synchronous or asynchronous. Please see the class-by-class schedule for details on which classes are in person and which are virtual."
         },
         {
           "type": "BLEN",
@@ -39,7 +41,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marisa Morriello"
+          ],
           "notes": ""
         },
         {
@@ -55,7 +59,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Joelle Pokrajac"
+          ],
           "notes": ""
         },
         {
@@ -71,7 +77,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Alex Garber"
+          ],
           "notes": ""
         },
         {
@@ -87,7 +95,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Alex Garber"
+          ],
           "notes": ""
         },
         {
@@ -104,8 +114,11 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Alex Garber",
+            "Joelle Pokrajac"
+          ],
+          "notes": "The lecture and tutorials will be offered through a combination of virtual and in-person meetings; the instructor will define whether virtual components are synchronous or asynchronous. Please see the class-by-class schedule for details on which classes are in person and which are virtual."
         },
         {
           "type": "BLEN",
@@ -120,7 +133,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marisa Morriello"
+          ],
           "notes": ""
         },
         {
@@ -136,7 +151,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ehsan Babazadeh"
+          ],
           "notes": ""
         },
         {
@@ -149,10 +166,12 @@
               "time": "14:30",
               "duration": "80",
               "campus": "Keele",
-              "room": "SSB W132"
+              "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrea Stupino"
+          ],
           "notes": ""
         },
         {
@@ -165,10 +184,12 @@
               "time": "16:00",
               "duration": "80",
               "campus": "Keele",
-              "room": "SSB W132"
+              "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrea Stupino"
+          ],
           "notes": ""
         },
         {
@@ -185,8 +206,10 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Moe Romero"
+          ],
+          "notes": "The lecture and tutorials will be offered through a combination of virtual and in-person meetings; the instructor will define whether virtual components are synchronous or asynchronous. Please see the class-by-class schedule for details on which classes are in person and which are virtual."
         },
         {
           "type": "BLEN",
@@ -201,7 +224,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marisa Morriello"
+          ],
           "notes": ""
         },
         {
@@ -217,7 +242,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Moe Romero"
+          ],
           "notes": ""
         },
         {
@@ -233,7 +260,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hong Ngoc (Annie) Mac"
+          ],
           "notes": ""
         },
         {
@@ -249,7 +278,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hong Ngoc (Annie) Mac"
+          ],
           "notes": ""
         }
       ]
@@ -277,8 +308,10 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Marisa Morriello"
+          ],
+          "notes": "The lecture and tutorials will be offered through a combination of virtual and in-person meetings; the instructor will define whether virtual components are synchronous or asynchronous. Please see the class-by-class schedule for details on which classes are in person and which are virtual."
         },
         {
           "type": "BLEN",
@@ -309,7 +342,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marisa Morriello"
+          ],
           "notes": ""
         },
         {
@@ -325,7 +360,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Alex Garber"
+          ],
           "notes": ""
         },
         {
@@ -341,7 +378,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Alex Garber"
+          ],
           "notes": ""
         },
         {
@@ -358,8 +397,10 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Marisa Morriello"
+          ],
+          "notes": "The lecture and tutorials will be offered through a combination of virtual and in-person meetings; the instructor will define whether virtual components are synchronous or asynchronous. Please see the class-by-class schedule for details on which classes are in person and which are virtual."
         },
         {
           "type": "BLEN",
@@ -390,7 +431,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Irene Plavcic"
+          ],
           "notes": ""
         },
         {
@@ -406,7 +449,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Joelle Pokrajac"
+          ],
           "notes": ""
         },
         {
@@ -422,7 +467,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Joelle Pokrajac"
+          ],
           "notes": ""
         },
         {
@@ -439,8 +486,10 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Hong Ngoc (Annie) Mac"
+          ],
+          "notes": "The lecture and tutorials will be offered through a combination of virtual and in-person meetings; the instructor will define whether virtual components are synchronous or asynchronous. Please see the class-by-class schedule for details on which classes are in person and which are virtual."
         },
         {
           "type": "BLEN",
@@ -471,7 +520,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hong Ngoc (Annie) Mac"
+          ],
           "notes": ""
         },
         {
@@ -487,7 +538,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Moe Romero"
+          ],
           "notes": ""
         },
         {
@@ -503,7 +556,57 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Moe Romero"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "ACTG",
+      "term": "F",
+      "courseTitle": "Management Accounting Concepts",
+      "courseId": "2020",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "TUTR",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "",
+          "schedule": [
+            {
+              "day": "F",
+              "time": "13:30",
+              "duration": "80",
+              "campus": "Keele",
+              "room": "SSB N105"
+            }
+          ],
+          "instructors": [
+            "Joelle Pokrajac"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "BLEN",
+          "meetNumber": "01",
+          "catalogNumber": "J08A01",
+          "schedule": [
+            {
+              "day": "F",
+              "time": "11:30",
+              "duration": "110",
+              "campus": "Keele",
+              "room": "SSB N105"
+            }
+          ],
+          "instructors": [
+            "Joelle Pokrajac"
+          ],
           "notes": ""
         }
       ]
@@ -528,11 +631,13 @@
               "time": "11:30",
               "duration": "80",
               "campus": "Keele",
-              "room": "SSB N106"
+              "room": "SSB N109"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Irene Plavcic"
+          ],
+          "notes": "The lecture and tutorials will be offered through a combination of virtual and in-person meetings; the instructor will define whether virtual components are synchronous or asynchronous. Please see the class-by-class schedule for details on which classes are in person and which are virtual."
         },
         {
           "type": "BLEN",
@@ -544,10 +649,12 @@
               "time": "8:30",
               "duration": "110",
               "campus": "Keele",
-              "room": "SSB W141"
+              "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Joelle Pokrajac"
+          ],
           "notes": ""
         },
         {
@@ -560,10 +667,12 @@
               "time": "13:00",
               "duration": "80",
               "campus": "Keele",
-              "room": "SSB N106"
+              "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Irene Plavcic"
+          ],
           "notes": ""
         },
         {
@@ -579,7 +688,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Babar Khan"
+          ],
           "notes": ""
         },
         {
@@ -595,7 +706,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Babar Khan"
+          ],
           "notes": ""
         },
         {
@@ -609,11 +722,13 @@
               "time": "14:30",
               "duration": "80",
               "campus": "Keele",
-              "room": "SSB N106"
+              "room": "SSB N109"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Alyssa Zanetti"
+          ],
+          "notes": "The lecture and tutorials will be offered through a combination of virtual and in-person meetings; the instructor will define whether virtual components are synchronous or asynchronous. Please see the class-by-class schedule for details on which classes are in person and which are virtual."
         },
         {
           "type": "BLEN",
@@ -625,10 +740,12 @@
               "time": "11:00",
               "duration": "110",
               "campus": "Keele",
-              "room": "SSB W141"
+              "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Joelle Pokrajac"
+          ],
           "notes": ""
         },
         {
@@ -641,10 +758,12 @@
               "time": "16:00",
               "duration": "80",
               "campus": "Keele",
-              "room": "SSB N106"
+              "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Alyssa Zanetti"
+          ],
           "notes": ""
         },
         {
@@ -660,7 +779,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Babar Khan"
+          ],
           "notes": ""
         },
         {
@@ -676,7 +797,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Babar Khan"
+          ],
           "notes": ""
         },
         {
@@ -693,8 +816,10 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Shuk Hung Jessica Wong"
+          ],
+          "notes": "The lecture and tutorials will be offered through a combination of virtual and in-person meetings; the instructor will define whether virtual components are synchronous or asynchronous. Please see the class-by-class schedule for details on which classes are in person and which are virtual."
         },
         {
           "type": "BLEN",
@@ -709,7 +834,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Joelle Pokrajac"
+          ],
           "notes": ""
         },
         {
@@ -725,7 +852,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shuk Hung Jessica Wong"
+          ],
           "notes": ""
         },
         {
@@ -741,7 +870,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Joelle Pokrajac"
+          ],
           "notes": ""
         },
         {
@@ -757,7 +888,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Joelle Pokrajac"
+          ],
           "notes": ""
         }
       ]
@@ -782,10 +915,12 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB E112"
+              "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Matt Bamber"
+          ],
           "notes": ""
         },
         {
@@ -802,7 +937,9 @@
               "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Matt Bamber"
+          ],
           "notes": ""
         },
         {
@@ -819,7 +956,9 @@
               "room": "SSB W257"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Matt Bamber"
+          ],
           "notes": ""
         }
       ]
@@ -847,7 +986,9 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Larry Andrade"
+          ],
           "notes": ""
         }
       ]
@@ -875,8 +1016,10 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Alexander Fisher"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -891,7 +1034,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Cosimo Commisso"
+          ],
           "notes": ""
         },
         {
@@ -908,8 +1053,10 @@
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Hong Ngoc (Annie) Mac"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -924,7 +1071,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shaista Shabbag"
+          ],
           "notes": ""
         },
         {
@@ -941,8 +1090,10 @@
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Xijiang Su"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -957,7 +1108,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Rita Carnovale"
+          ],
           "notes": ""
         },
         {
@@ -974,8 +1127,10 @@
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Xijiang Su"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -985,12 +1140,14 @@
             {
               "day": "R",
               "time": "17:30",
-              "duration": "170",
+              "duration": "80",
               "campus": "Keele",
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Calvin Chen"
+          ],
           "notes": ""
         }
       ]
@@ -1018,8 +1175,10 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Robert DeMichele"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -1034,7 +1193,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Savannah Giedroyc"
+          ],
           "notes": ""
         }
       ]
@@ -1062,8 +1223,10 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Marisa Morriello"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -1078,7 +1241,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Robert DeMichele"
+          ],
           "notes": ""
         },
         {
@@ -1095,8 +1260,10 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Alexander Fisher"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -1111,7 +1278,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Cosimo Commisso"
+          ],
           "notes": ""
         },
         {
@@ -1128,8 +1297,10 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Marisa Morriello"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -1144,7 +1315,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Calvin Chen"
+          ],
           "notes": ""
         },
         {
@@ -1161,8 +1334,10 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Hong Ngoc (Annie) Mac"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -1177,7 +1352,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shaista Shabbag"
+          ],
           "notes": ""
         }
       ]
@@ -1205,8 +1382,10 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Irene Plavcic"
+          ],
+          "notes": "This course will be offered through a combination of virtual and in-person meetings; the instructor will define whether virtual components are synchronous or asynchronous. Please see the class-by-class schedule for details on which classes are in person and which are virtual."
         },
         {
           "type": "LECT",
@@ -1222,7 +1401,9 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Michael Lusignan"
+          ],
           "notes": ""
         },
         {
@@ -1239,7 +1420,9 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Robert DeMichele"
+          ],
           "notes": ""
         }
       ]
@@ -1267,7 +1450,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marcella Agustina"
+          ],
           "notes": ""
         },
         {
@@ -1284,7 +1469,9 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Bartosz Amerski"
+          ],
           "notes": ""
         },
         {
@@ -1301,7 +1488,9 @@
               "room": "SSB S126"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marisa Morriello"
+          ],
           "notes": ""
         }
       ]
@@ -1326,10 +1515,13 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB E115"
+              "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sylvia H. Hsu",
+            "Joelle Pokrajac"
+          ],
           "notes": ""
         },
         {
@@ -1346,7 +1538,28 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sylvia H. Hsu"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "C",
+          "catalogNumber": "C55J01",
+          "schedule": [
+            {
+              "day": "T",
+              "time": "14:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB E118"
+            }
+          ],
+          "instructors": [
+            "Sylvia H. Hsu"
+          ],
           "notes": ""
         }
       ]
@@ -1402,7 +1615,9 @@
               "room": "SSB S126"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Bardin Polo"
+          ],
           "notes": ""
         },
         {
@@ -1419,7 +1634,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Michael Lusignan"
+          ],
           "notes": ""
         },
         {
@@ -1436,7 +1653,9 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Erica Colasanti"
+          ],
           "notes": ""
         }
       ]
@@ -1461,11 +1680,13 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S124"
+              "room": "SSB E112"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Beppino Pasquali"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -1480,7 +1701,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Cassandra Sansone"
+          ],
           "notes": ""
         },
         {
@@ -1494,11 +1717,13 @@
               "time": "8:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB E118"
+              "room": "SSB E112"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Beppino Pasquali"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -1513,7 +1738,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sara Tatangelo"
+          ],
           "notes": ""
         },
         {
@@ -1530,8 +1757,10 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Alex Garber"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -1546,7 +1775,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Erika Di Rezze"
+          ],
           "notes": ""
         }
       ]
@@ -1567,15 +1798,17 @@
           "catalogNumber": "",
           "schedule": [
             {
-              "day": "T",
+              "day": "M",
               "time": "8:30",
               "duration": "170",
               "campus": "Keele",
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Beppino Pasquali"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -1583,14 +1816,16 @@
           "catalogNumber": "H08F02",
           "schedule": [
             {
-              "day": "W",
+              "day": "T",
               "time": "17:30",
               "duration": "80",
               "campus": "Keele",
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrea Stupino"
+          ],
           "notes": ""
         },
         {
@@ -1607,8 +1842,10 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Eddy Burello"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -1623,7 +1860,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Cassandra Sansone"
+          ],
           "notes": ""
         },
         {
@@ -1640,8 +1879,10 @@
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Beppino Pasquali"
+          ],
+          "notes": "The lab for this course will be conducted as virtual; synchronous meets. For more details; please refer to Canvas"
         },
         {
           "type": "LAB",
@@ -1656,7 +1897,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Michael Elkhanagry"
+          ],
           "notes": ""
         }
       ]
@@ -1712,7 +1955,9 @@
               "room": "MB G101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Dean Neu"
+          ],
           "notes": ""
         },
         {
@@ -1729,7 +1974,9 @@
               "room": "MB G105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Dean Neu"
+          ],
           "notes": ""
         },
         {
@@ -1746,7 +1993,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Thorne"
+          ],
           "notes": ""
         },
         {
@@ -1763,7 +2012,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Thorne"
+          ],
           "notes": ""
         }
       ]
@@ -1791,7 +2042,9 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faghya Shafiq"
+          ],
           "notes": ""
         }
       ]
@@ -1819,7 +2072,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Abu S Rahaman"
+          ],
           "notes": ""
         },
         {
@@ -1836,7 +2091,28 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Abu S Rahaman"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "V",
+          "catalogNumber": "P68H01",
+          "schedule": [
+            {
+              "day": "W",
+              "time": "18:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB W132"
+            }
+          ],
+          "instructors": [
+            "Abu S Rahaman"
+          ],
           "notes": ""
         }
       ]
@@ -1863,16 +2139,8 @@
           "type": "ONLN",
           "meetNumber": "01",
           "section": "J",
-          "catalogNumber": "N55Z01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "19:00",
-              "duration": "170",
-              "campus": "Keele",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -1901,15 +2169,25 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Richard Deklerk"
+          ],
           "notes": ""
         },
         {
           "type": "ONLN",
           "meetNumber": "01",
           "section": "J",
-          "catalogNumber": "Cancelled",
-          "schedule": [],
+          "catalogNumber": "Y02E01",
+          "schedule": [
+            {
+              "day": "T",
+              "time": "19:00",
+              "duration": "170",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
           "instructors": [],
           "notes": ""
         }
@@ -1938,7 +2216,9 @@
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hong Ngoc (Annie) Mac"
+          ],
           "notes": ""
         },
         {
@@ -1954,7 +2234,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shaista Shabbag"
+          ],
           "notes": ""
         }
       ]
@@ -1979,10 +2261,12 @@
               "time": "19:00",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB N107"
+              "room": "SSB S236"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marc Colasanti"
+          ],
           "notes": ""
         }
       ]
@@ -2010,7 +2294,9 @@
               "room": "MB G105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marisa Morriello"
+          ],
           "notes": ""
         },
         {
@@ -2026,7 +2312,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Robert DeMichele"
+          ],
           "notes": ""
         }
       ]
@@ -2054,7 +2342,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marisa Morriello"
+          ],
           "notes": ""
         },
         {
@@ -2070,7 +2360,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Robert DeMichele"
+          ],
           "notes": ""
         }
       ]
@@ -2098,7 +2390,9 @@
               "room": "MB G101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Irene Plavcic"
+          ],
           "notes": ""
         }
       ]
@@ -2126,7 +2420,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marcella Agustina"
+          ],
           "notes": ""
         }
       ]
@@ -2154,7 +2450,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Beppino Pasquali"
+          ],
           "notes": ""
         }
       ]
@@ -2182,7 +2480,9 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Larry Andrade"
+          ],
           "notes": ""
         }
       ]
@@ -2210,7 +2510,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marisa Morriello"
+          ],
           "notes": ""
         }
       ]
@@ -2238,7 +2540,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shuk Hung Jessica Wong"
+          ],
           "notes": ""
         }
       ]
@@ -2266,7 +2570,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Robert Barkin"
+          ],
           "notes": ""
         }
       ]
@@ -2294,7 +2600,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Bartosz Amerski"
+          ],
           "notes": ""
         }
       ]
@@ -2319,10 +2627,12 @@
               "time": "8:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB E118"
+              "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Beppino Pasquali"
+          ],
           "notes": ""
         },
         {
@@ -2338,7 +2648,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sara Tatangelo"
+          ],
           "notes": ""
         },
         {
@@ -2355,7 +2667,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrea Stupino"
+          ],
           "notes": ""
         },
         {
@@ -2371,7 +2685,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Michael Elkhanagry"
+          ],
           "notes": ""
         }
       ]
@@ -2399,7 +2715,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Eddy Burello"
+          ],
           "notes": ""
         },
         {
@@ -2415,7 +2733,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Cassandra Sansone"
+          ],
           "notes": ""
         },
         {
@@ -2432,7 +2752,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Alex Garber"
+          ],
           "notes": ""
         },
         {
@@ -2448,7 +2770,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrea Stupino"
+          ],
           "notes": ""
         }
       ]
@@ -2476,7 +2800,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Alex Garber"
+          ],
           "notes": ""
         }
       ]
@@ -2616,7 +2942,9 @@
               "room": "SSB S125"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Gregory Saxton"
+          ],
           "notes": ""
         }
       ]
@@ -2700,7 +3028,9 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Trina McQueen"
+          ],
           "notes": ""
         }
       ]
@@ -2728,7 +3058,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Douglas Barrett"
+          ],
           "notes": ""
         }
       ]
@@ -2756,7 +3088,10 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Peter Schneider",
+            "Celia Smith"
+          ],
           "notes": ""
         }
       ]
@@ -2914,7 +3249,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Irene Henriques"
+          ],
           "notes": ""
         },
         {
@@ -3003,7 +3340,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Irene Henriques"
+          ],
           "notes": ""
         },
         {
@@ -3225,7 +3564,7 @@
               "time": "14:30",
               "duration": "80",
               "campus": "Keele",
-              "room": "SSB N105"
+              "room": "SSB N109"
             }
           ],
           "instructors": [
@@ -3243,7 +3582,7 @@
               "time": "16:00",
               "duration": "80",
               "campus": "Keele",
-              "room": "SSB N105"
+              "room": "SSB N109"
             }
           ],
           "instructors": [
@@ -3403,7 +3742,7 @@
               "time": "11:30",
               "duration": "80",
               "campus": "Keele",
-              "room": "SSB N105"
+              "room": "SSB N109"
             }
           ],
           "instructors": [
@@ -3421,7 +3760,7 @@
               "time": "13:00",
               "duration": "80",
               "campus": "Keele",
-              "room": "SSB N105"
+              "room": "SSB N109"
             }
           ],
           "instructors": [
@@ -3454,7 +3793,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
           "notes": ""
         }
       ]
@@ -3482,7 +3823,9 @@
               "room": "SSB W256"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Theodoros Tolias"
+          ],
           "notes": ""
         }
       ]
@@ -3510,7 +3853,9 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Irene Henriques"
+          ],
           "notes": ""
         }
       ]
@@ -3535,7 +3880,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S128"
+              "room": "SSB W136"
             }
           ],
           "instructors": [],
@@ -3685,7 +4030,9 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Atipol Bhanich Supapol"
+          ],
           "notes": ""
         },
         {
@@ -3702,7 +4049,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Alexander Coutts"
+          ],
           "notes": ""
         }
       ]
@@ -3724,7 +4073,7 @@
           "schedule": [
             {
               "day": "M",
-              "time": "19:00",
+              "time": "18:30",
               "duration": "170",
               "campus": "Keele",
               "room": "SSB E111"
@@ -3872,7 +4221,9 @@
               "room": "SSB S125"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Winny Shen"
+          ],
           "notes": ""
         }
       ]
@@ -3900,7 +4251,9 @@
               "room": "SSB S125"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Maxim Voronov"
+          ],
           "notes": ""
         }
       ]
@@ -3984,7 +4337,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ruodan Shao"
+          ],
           "notes": ""
         }
       ]
@@ -7241,6 +7596,90 @@
       "faculty": "SB",
       "department": "EMBA",
       "term": "EW",
+      "courseTitle": "Beyond Compliance: Leading Cybersecurity & Privacy Governance",
+      "courseId": "6032",
+      "credits": "2.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "Z62B01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "0:00",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "EMBA",
+      "term": "EW",
+      "courseTitle": "Luxury Strategy",
+      "courseId": "6033",
+      "credits": "2.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "S03E01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "0:00",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "EMBA",
+      "term": "EW",
+      "courseTitle": "AI Foundations for Executives",
+      "courseId": "6034",
+      "credits": "2.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "X09K01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "0:00",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "EMBA",
+      "term": "EW",
       "courseTitle": "Mergers & Acquisitions and Other Reorganization Methods",
       "courseId": "6035",
       "credits": "4.00",
@@ -7251,6 +7690,34 @@
           "meetNumber": "01",
           "section": "F",
           "catalogNumber": "J89C01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "0:00",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "EMBA",
+      "term": "EW",
+      "courseTitle": "Governing for Generational Growth",
+      "courseId": "6036",
+      "credits": "4.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "B56T01",
           "schedule": [
             {
               "day": "",
@@ -7311,6 +7778,34 @@
             {
               "day": "",
               "time": "0:00",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "EMBA",
+      "term": "E4",
+      "courseTitle": "Authentic Leadership Journey",
+      "courseId": "6085",
+      "credits": "2.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "W68B01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
               "duration": "0",
               "campus": "Keele",
               "room": ""
@@ -8053,6 +8548,62 @@
       "faculty": "SB",
       "department": "EMBA",
       "term": "EF",
+      "courseTitle": "Negotiating in a Virtual World",
+      "courseId": "6445",
+      "credits": "2.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "G35C01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "EMBA",
+      "term": "EW",
+      "courseTitle": "Negotiating in a Virtual World",
+      "courseId": "6445",
+      "credits": "2.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "W82K01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "EMBA",
+      "term": "EF",
       "courseTitle": "Responsible Business Leadership",
       "courseId": "6455",
       "credits": "2.00",
@@ -8594,11 +9145,31 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "F",
-          "catalogNumber": "N59U01",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "EMBA",
+      "term": "EF",
+      "courseTitle": "Leadership, Merit, and the Modern Workplace: Leading Across Difference",
+      "courseId": "6755",
+      "credits": "2.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "T62K01",
           "schedule": [
             {
               "day": "",
-              "time": "0:00",
+              "time": "",
               "duration": "0",
               "campus": "Keele",
               "room": ""
@@ -8744,7 +9315,9 @@
               "room": "BRG 313"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shay Nulman"
+          ],
           "notes": ""
         },
         {
@@ -8761,7 +9334,9 @@
               "room": "BRG 313"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shay Nulman"
+          ],
           "notes": ""
         }
       ]
@@ -8789,7 +9364,9 @@
               "room": "BRG 313"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shay Nulman"
+          ],
           "notes": ""
         },
         {
@@ -8806,7 +9383,9 @@
               "room": "BRG 313"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shay Nulman"
+          ],
           "notes": ""
         }
       ]
@@ -8834,7 +9413,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Kwok"
+          ],
           "notes": ""
         }
       ]
@@ -8862,7 +9443,9 @@
               "room": "BRG 313"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Abdelrahman Sahban Ali"
+          ],
           "notes": ""
         },
         {
@@ -8879,7 +9462,9 @@
               "room": "BRG 213"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vito Giovannetti"
+          ],
           "notes": ""
         }
       ]
@@ -8907,7 +9492,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Yuval Deutsch"
+          ],
           "notes": ""
         }
       ]
@@ -8935,7 +9522,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Greg Milavsky"
+          ],
           "notes": ""
         }
       ]
@@ -8991,7 +9580,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Pamela Brandi Iona Leifso"
+          ],
           "notes": ""
         }
       ]
@@ -9075,7 +9666,9 @@
               "room": "MB G101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vanessa Rementilla"
+          ],
           "notes": ""
         }
       ]
@@ -9103,7 +9696,9 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jane-Michele Clark"
+          ],
           "notes": ""
         }
       ]
@@ -9121,16 +9716,8 @@
           "type": "FDEX",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "N56X01",
-          "schedule": [
-            {
-              "day": "",
-              "time": "0:00",
-              "duration": "0",
-              "campus": "Keele",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -9159,7 +9746,9 @@
               "room": "MB G101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vanessa Rementilla"
+          ],
           "notes": ""
         }
       ]
@@ -9187,7 +9776,39 @@
               "room": "MB G105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Yuval Deutsch"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "ENTR",
+      "term": "M",
+      "courseTitle": "Innovation Foresight Lab: Designing Innovation Under Uncertainty",
+      "courseId": "6810",
+      "credits": "1.50",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "U",
+          "catalogNumber": "Z29G01",
+          "schedule": [
+            {
+              "day": "T",
+              "time": "19:00",
+              "duration": "170",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Kelly Parke"
+          ],
           "notes": ""
         }
       ]
@@ -9327,7 +9948,9 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Alexander Barclay"
+          ],
           "notes": ""
         }
       ]
@@ -9345,16 +9968,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "F",
-          "catalogNumber": "T51P01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "14:30",
-              "duration": "170",
-              "campus": "Keele",
-              "room": "SSB E115"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -9383,7 +9998,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Chris Carder"
+          ],
           "notes": ""
         }
       ]
@@ -12939,7 +13556,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Seyyedeh Elham Tabatabaei"
+          ],
           "notes": ""
         },
         {
@@ -12955,7 +13574,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Pouyan Foroughi"
+          ],
           "notes": ""
         },
         {
@@ -12971,7 +13592,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Seyyedeh Elham Tabatabaei"
+          ],
           "notes": ""
         },
         {
@@ -12987,7 +13610,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Syed Shah"
+          ],
           "notes": ""
         },
         {
@@ -13003,7 +13628,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Syed Shah"
+          ],
           "notes": ""
         },
         {
@@ -13020,7 +13647,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Arshia Farzamfar"
+          ],
           "notes": ""
         },
         {
@@ -13036,7 +13665,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Pouyan Foroughi"
+          ],
           "notes": ""
         },
         {
@@ -13052,7 +13683,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Arshia Farzamfar"
+          ],
           "notes": ""
         },
         {
@@ -13068,7 +13701,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Seyyedeh Elham Tabatabaei"
+          ],
           "notes": ""
         },
         {
@@ -13084,7 +13719,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Seyyedeh Elham Tabatabaei"
+          ],
           "notes": ""
         },
         {
@@ -13101,7 +13738,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Syed Shah"
+          ],
           "notes": ""
         },
         {
@@ -13117,7 +13756,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Pouyan Foroughi"
+          ],
           "notes": ""
         },
         {
@@ -13133,7 +13774,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Syed Shah"
+          ],
           "notes": ""
         },
         {
@@ -13149,7 +13792,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Arshia Farzamfar"
+          ],
           "notes": ""
         },
         {
@@ -13165,7 +13810,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Arshia Farzamfar"
+          ],
           "notes": ""
         },
         {
@@ -13179,10 +13826,12 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S126"
+              "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Syed Shah"
+          ],
           "notes": ""
         }
       ]
@@ -13210,7 +13859,9 @@
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Seyedehdorsa Ghamkhar"
+          ],
           "notes": ""
         },
         {
@@ -13227,7 +13878,9 @@
               "room": "SSB S126"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Moshe Arye Milevsky"
+          ],
           "notes": ""
         },
         {
@@ -13244,7 +13897,28 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faisal Habib"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "D",
+          "catalogNumber": "X28R01",
+          "schedule": [
+            {
+              "day": "W",
+              "time": "8:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB E118"
+            }
+          ],
+          "instructors": [
+            "Sunny Chen"
+          ],
           "notes": ""
         }
       ]
@@ -13272,7 +13946,9 @@
               "room": "SSB W357"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Varadi"
+          ],
           "notes": ""
         },
         {
@@ -13289,7 +13965,9 @@
               "room": "SSB S126"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Seyyedeh Elham Tabatabaei"
+          ],
           "notes": ""
         },
         {
@@ -13306,7 +13984,28 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faisal Habib"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "U",
+          "catalogNumber": "D65S01",
+          "schedule": [
+            {
+              "day": "W",
+              "time": "8:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB W136"
+            }
+          ],
+          "instructors": [
+            "Faisal Habib"
+          ],
           "notes": ""
         }
       ]
@@ -13331,10 +14030,12 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB E118"
+              "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kee-Hong Bae"
+          ],
           "notes": ""
         },
         {
@@ -13351,7 +14052,9 @@
               "room": "SSB W257"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kee-Hong Bae"
+          ],
           "notes": ""
         }
       ]
@@ -13424,7 +14127,9 @@
               "room": "SSB W357"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Varadi"
+          ],
           "notes": ""
         },
         {
@@ -13441,7 +14146,9 @@
               "room": "SSB W357"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Varadi"
+          ],
           "notes": ""
         }
       ]
@@ -13483,7 +14190,26 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S124"
+              "room": "SSB S128"
+            }
+          ],
+          "instructors": [
+            "David Varadi"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "T",
+          "catalogNumber": "U12D01",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "8:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB W133"
             }
           ],
           "instructors": [],
@@ -13514,7 +14240,9 @@
               "room": "SSB S236"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faisal Habib"
+          ],
           "notes": ""
         }
       ]
@@ -13542,7 +14270,9 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mark J. Kamstra"
+          ],
           "notes": ""
         }
       ]
@@ -13570,7 +14300,9 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ming Dong"
+          ],
           "notes": ""
         },
         {
@@ -13587,8 +14319,10 @@
               "room": ""
             }
           ],
-          "instructors": [],
-          "notes": ""
+          "instructors": [
+            "Ming Dong"
+          ],
+          "notes": "This course is fully online with in-person assessments. For more details, please refer to Canvas."
         }
       ]
     },
@@ -13615,7 +14349,9 @@
               "room": "SSB W357"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vikram Iyer"
+          ],
           "notes": ""
         }
       ]
@@ -13671,7 +14407,9 @@
               "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vikram Iyer"
+          ],
           "notes": ""
         }
       ]
@@ -13727,7 +14465,9 @@
               "room": "SSB S236"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Yisong Tian"
+          ],
           "notes": ""
         }
       ]
@@ -13867,7 +14607,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Philippa Flint"
+          ],
           "notes": ""
         },
         {
@@ -13929,7 +14671,9 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Varadi"
+          ],
           "notes": ""
         }
       ]
@@ -13957,7 +14701,9 @@
               "room": "SSB S236"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aleksandra Rzeznik"
+          ],
           "notes": ""
         }
       ]
@@ -13979,7 +14725,7 @@
           "schedule": [
             {
               "day": "T",
-              "time": "11:30",
+              "time": "14:30",
               "duration": "170",
               "campus": "Keele",
               "room": "SSB S236"
@@ -14013,7 +14759,9 @@
               "room": "MB G101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mark J. Kamstra"
+          ],
           "notes": ""
         }
       ]
@@ -14031,17 +14779,39 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "F",
-          "catalogNumber": "D19N01",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "FINE",
+      "term": "W2",
+      "courseTitle": "Corporate Financial Analysis",
+      "courseId": "6600",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "X",
+          "catalogNumber": "F08Y01",
           "schedule": [
             {
               "day": "R",
-              "time": "14:30",
+              "time": "19:00",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB E118"
+              "room": "SSB S236"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Gregory King Yan Pau"
+          ],
           "notes": ""
         }
       ]
@@ -14066,10 +14836,13 @@
               "time": "19:00",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S236"
+              "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Christine Helsdon-Tekker",
+            "Andrew Lin"
+          ],
           "notes": ""
         }
       ]
@@ -14097,7 +14870,9 @@
               "room": "SSB S236"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Yisong Tian"
+          ],
           "notes": ""
         }
       ]
@@ -14287,10 +15062,10 @@
           "schedule": [
             {
               "day": "R",
-              "time": "11:30",
+              "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S124"
+              "room": "SSB S236"
             }
           ],
           "instructors": [],
@@ -14321,7 +15096,9 @@
               "room": "SSB S126"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Theodoros Tolias"
+          ],
           "notes": ""
         }
       ]
@@ -14349,7 +15126,9 @@
               "room": "SSB W357"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Zdenek Necas"
+          ],
           "notes": ""
         }
       ]
@@ -14397,17 +15176,19 @@
           "type": "FDEX",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "B04P01",
+          "catalogNumber": "Q76R01",
           "schedule": [
             {
               "day": "",
-              "time": "0:00",
+              "time": "",
               "duration": "0",
               "campus": "Keele",
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
           "notes": ""
         }
       ]
@@ -14425,17 +15206,19 @@
           "type": "FDEX",
           "meetNumber": "01",
           "section": "R",
-          "catalogNumber": "R51A01",
+          "catalogNumber": "K23D01",
           "schedule": [
             {
               "day": "",
-              "time": "0:00",
+              "time": "",
               "duration": "0",
               "campus": "Keele",
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
           "notes": ""
         }
       ]
@@ -14453,17 +15236,79 @@
           "type": "FDEX",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "K98J01",
+          "catalogNumber": "D70M01",
           "schedule": [
             {
               "day": "",
-              "time": "0:00",
+              "time": "",
               "duration": "0",
               "campus": "Keele",
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "GBUS",
+      "term": "F",
+      "courseTitle": "Work Placement in a Global Context II",
+      "courseId": "4110",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "FDEX",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "D12F01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "GBUS",
+      "term": "W",
+      "courseTitle": "Work Placement in a Global Context II",
+      "courseId": "4110",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "FDEX",
+          "meetNumber": "01",
+          "section": "R",
+          "catalogNumber": "T59N01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
           "notes": ""
         }
       ]
@@ -14491,9 +15336,7 @@
               "room": "SSB S126"
             }
           ],
-          "instructors": [
-            "Mauricio Zelaya"
-          ],
+          "instructors": [],
           "notes": ""
         }
       ]
@@ -14518,10 +15361,12 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "SSB S126"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Yigang Pan"
+          ],
           "notes": ""
         }
       ]
@@ -14549,7 +15394,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
           "notes": ""
         }
       ]
@@ -14572,6 +15419,96 @@
             {
               "day": "",
               "time": "0:00",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "GBUS",
+      "term": "C",
+      "courseTitle": "Global Graduate Work Placement",
+      "courseId": "6852",
+      "credits": "1.50",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "H06V01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "GBUS",
+      "term": "N",
+      "courseTitle": "Global Graduate Work Placement",
+      "courseId": "6853",
+      "credits": "1.50",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "A53H01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "GBUS",
+      "term": "F2",
+      "courseTitle": "Individual Study: Selected Problems in Global Business",
+      "courseId": "6900",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "M08K01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
               "duration": "0",
               "campus": "Keele",
               "room": ""
@@ -14605,7 +15542,10 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Bri Darboh",
+            "Iris Yusupov"
+          ],
           "notes": ""
         }
       ]
@@ -14847,16 +15787,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "Q03T01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "14:30",
-              "duration": "170",
-              "campus": "Keele",
-              "room": "MB G101"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         },
@@ -14874,7 +15806,28 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Isik Bicer"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "V",
+          "catalogNumber": "M08T01",
+          "schedule": [
+            {
+              "day": "T",
+              "time": "19:00",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB N109"
+            }
+          ],
+          "instructors": [
+            "Zaman Forootan"
+          ],
           "notes": ""
         }
       ]
@@ -14902,7 +15855,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Elsner"
+          ],
           "notes": ""
         }
       ]
@@ -14930,7 +15885,9 @@
               "room": "MB G105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Elsner"
+          ],
           "notes": ""
         }
       ]
@@ -14958,7 +15915,10 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hjalmar Turesson",
+            "David Elsner"
+          ],
           "notes": ""
         }
       ]
@@ -14986,7 +15946,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Delina Ivanova"
+          ],
           "notes": ""
         }
       ]
@@ -15023,7 +15985,7 @@
       "faculty": "SB",
       "department": "MFIN",
       "term": "Z1",
-      "courseTitle": "Research Seminar Series",
+      "courseTitle": "Financial Industry Roundtable",
       "courseId": "5000",
       "credits": "0.00",
       "languageOfInstruction": "EN",
@@ -15032,7 +15994,7 @@
           "type": "SEMR",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "F73R01",
+          "catalogNumber": "D48N01",
           "schedule": [
             {
               "day": "F",
@@ -15042,7 +16004,10 @@
               "room": "SSB S236"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Melanie Cao",
+            "Gregory King Yan Pau"
+          ],
           "notes": ""
         }
       ]
@@ -15070,7 +16035,10 @@
               "room": "SSB S236"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Melanie Cao",
+            "Gregory King Yan Pau"
+          ],
           "notes": ""
         }
       ]
@@ -15098,7 +16066,9 @@
               "room": "SSB S236"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Goltz"
+          ],
           "notes": ""
         }
       ]
@@ -15126,7 +16096,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Gregory King Yan Pau"
+          ],
           "notes": ""
         }
       ]
@@ -15148,13 +16120,43 @@
           "schedule": [
             {
               "day": "R",
-              "time": "11:30",
+              "time": "14:30",
               "duration": "170",
               "campus": "Keele",
               "room": "SSB S236"
             }
           ],
           "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "MFIN",
+      "term": "F2",
+      "courseTitle": "Institutional Wealth Management",
+      "courseId": "5600",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "U",
+          "catalogNumber": "V55T01",
+          "schedule": [
+            {
+              "day": "W",
+              "time": "18:00",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB S236"
+            }
+          ],
+          "instructors": [
+            "Ali (Alex) Naimi Abyaneh"
+          ],
           "notes": ""
         }
       ]
@@ -15182,7 +16184,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrew Green"
+          ],
           "notes": ""
         },
         {
@@ -15198,7 +16202,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thomas Medcof"
+          ],
           "notes": ""
         },
         {
@@ -15214,7 +16220,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Louis Long Nguyen"
+          ],
           "notes": ""
         },
         {
@@ -15230,7 +16238,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrew Green"
+          ],
           "notes": ""
         },
         {
@@ -15246,7 +16256,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Louis Long Nguyen"
+          ],
           "notes": ""
         },
         {
@@ -15263,7 +16275,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sammie Dhillon"
+          ],
           "notes": ""
         },
         {
@@ -15279,7 +16293,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thomas Medcof"
+          ],
           "notes": ""
         },
         {
@@ -15295,7 +16311,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sammie Dhillon"
+          ],
           "notes": ""
         },
         {
@@ -15311,7 +16329,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sammie Dhillon"
+          ],
           "notes": ""
         },
         {
@@ -15327,7 +16347,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sammie Dhillon"
+          ],
           "notes": ""
         },
         {
@@ -15344,7 +16366,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrew Green"
+          ],
           "notes": ""
         },
         {
@@ -15360,7 +16384,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thomas Medcof"
+          ],
           "notes": ""
         },
         {
@@ -15376,7 +16402,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Louis Long Nguyen"
+          ],
           "notes": ""
         },
         {
@@ -15392,7 +16420,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrew Green"
+          ],
           "notes": ""
         },
         {
@@ -15408,7 +16438,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Louis Long Nguyen"
+          ],
           "notes": ""
         },
         {
@@ -15425,7 +16457,9 @@
               "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sean Sullivan"
+          ],
           "notes": ""
         }
       ]
@@ -15453,7 +16487,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrew Thomson"
+          ],
           "notes": ""
         },
         {
@@ -15485,7 +16521,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrew Thomson"
+          ],
           "notes": ""
         },
         {
@@ -15501,7 +16539,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Christopher Pennington"
+          ],
           "notes": ""
         },
         {
@@ -15517,7 +16557,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Doug Jones"
+          ],
           "notes": ""
         },
         {
@@ -15533,7 +16575,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrew Thomson"
+          ],
           "notes": ""
         },
         {
@@ -15549,7 +16593,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrew Thomson"
+          ],
           "notes": ""
         },
         {
@@ -15565,7 +16611,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrew Thomson"
+          ],
           "notes": ""
         },
         {
@@ -15581,7 +16629,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrew Thomson"
+          ],
           "notes": ""
         },
         {
@@ -15597,7 +16647,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Lawrence"
+          ],
           "notes": ""
         },
         {
@@ -15613,7 +16665,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Lawrence"
+          ],
           "notes": ""
         },
         {
@@ -15629,7 +16683,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Christopher Pennington"
+          ],
           "notes": ""
         },
         {
@@ -15645,7 +16701,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Christopher Pennington"
+          ],
           "notes": ""
         }
       ]
@@ -15673,7 +16731,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Todd R. Stubbs"
+          ],
           "notes": ""
         }
       ]
@@ -15701,7 +16761,9 @@
               "room": "SSB S126"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Todd R. Stubbs"
+          ],
           "notes": ""
         }
       ]
@@ -15729,7 +16791,9 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Peter MacDonald"
+          ],
           "notes": ""
         },
         {
@@ -15746,7 +16810,9 @@
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Peter MacDonald"
+          ],
           "notes": ""
         },
         {
@@ -15763,7 +16829,9 @@
               "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sherena Hussain"
+          ],
           "notes": ""
         }
       ]
@@ -15791,7 +16859,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Peter MacDonald"
+          ],
           "notes": ""
         },
         {
@@ -15808,7 +16878,9 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Peter MacDonald"
+          ],
           "notes": ""
         },
         {
@@ -15822,10 +16894,12 @@
               "time": "8:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S128"
+              "room": "SSB E115"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sherena Hussain"
+          ],
           "notes": ""
         }
       ]
@@ -15853,7 +16927,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jane-Michele Clark"
+          ],
           "notes": ""
         }
       ]
@@ -15939,7 +17015,9 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Zdenek Necas"
+          ],
           "notes": ""
         }
       ]
@@ -15987,17 +17065,19 @@
           "type": "FDEX",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "W38G01",
+          "catalogNumber": "D41U01",
           "schedule": [
             {
               "day": "",
-              "time": "0:00",
+              "time": "",
               "duration": "0",
               "campus": "Keele",
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
           "notes": ""
         }
       ]
@@ -16015,17 +17095,19 @@
           "type": "FDEX",
           "meetNumber": "01",
           "section": "R",
-          "catalogNumber": "P85P01",
+          "catalogNumber": "T88F01",
           "schedule": [
             {
               "day": "",
-              "time": "0:00",
+              "time": "",
               "duration": "0",
               "campus": "Keele",
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
           "notes": ""
         }
       ]
@@ -16043,17 +17125,79 @@
           "type": "FDEX",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "J32B01",
+          "catalogNumber": "N35Z01",
           "schedule": [
             {
               "day": "",
-              "time": "0:00",
+              "time": "",
               "duration": "0",
               "campus": "Keele",
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "MGMT",
+      "term": "F",
+      "courseTitle": "Work Placement II",
+      "courseId": "4851",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "FDEX",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "G53X01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "MGMT",
+      "term": "W",
+      "courseTitle": "Work Placement II",
+      "courseId": "4851",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "FDEX",
+          "meetNumber": "01",
+          "section": "R",
+          "catalogNumber": "Q47C01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
           "notes": ""
         }
       ]
@@ -16071,17 +17215,19 @@
           "type": "FDEX",
           "meetNumber": "01",
           "section": "R",
-          "catalogNumber": "H08T01",
+          "catalogNumber": "G82A01",
           "schedule": [
             {
               "day": "",
-              "time": "0:00",
+              "time": "",
               "duration": "0",
               "campus": "Keele",
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
           "notes": ""
         }
       ]
@@ -16099,17 +17245,19 @@
           "type": "FDEX",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "N89S01",
+          "catalogNumber": "A29J01",
           "schedule": [
             {
               "day": "",
-              "time": "0:00",
+              "time": "",
               "duration": "0",
               "campus": "Keele",
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
           "notes": ""
         }
       ]
@@ -16221,7 +17369,9 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Theodoros Tolias"
+          ],
           "notes": ""
         }
       ]
@@ -16256,7 +17406,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ingo Holzinger"
+          ],
           "notes": ""
         }
       ]
@@ -16284,23 +17436,17 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Andrea Swanson"
+          ],
           "notes": ""
         },
         {
           "type": "BLEN",
           "meetNumber": "01",
           "section": "B",
-          "catalogNumber": "M91X01",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "14:30",
-              "duration": "170",
-              "campus": "Keele",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         },
@@ -16318,7 +17464,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         }
       ]
@@ -16355,7 +17503,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         }
       ]
@@ -16383,7 +17533,9 @@
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Tamzid Azad"
+          ],
           "notes": ""
         },
         {
@@ -16400,7 +17552,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ashwini Chandrakant Kamath"
+          ],
           "notes": ""
         },
         {
@@ -16417,7 +17571,9 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Imrul Karim"
+          ],
           "notes": ""
         }
       ]
@@ -16445,7 +17601,9 @@
               "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Tamzid Azad"
+          ],
           "notes": ""
         },
         {
@@ -16462,7 +17620,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Imrul Karim"
+          ],
           "notes": ""
         },
         {
@@ -16479,7 +17639,9 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ashwini Chandrakant Kamath"
+          ],
           "notes": ""
         }
       ]
@@ -16507,7 +17669,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Minerva Cernea"
+          ],
           "notes": ""
         }
       ]
@@ -16544,7 +17708,7 @@
       "faculty": "SB",
       "department": "MGMT",
       "term": "Z1",
-      "courseTitle": "Joint MBA/LLB Seminar: Business and The Law",
+      "courseTitle": "Joint MBA/JD Seminar: Business and The Law",
       "courseId": "5500",
       "credits": "0.00",
       "languageOfInstruction": "EN",
@@ -16558,12 +17722,14 @@
             {
               "day": "T",
               "time": "19:00",
-              "duration": "170",
+              "duration": "100",
               "campus": "Keele",
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Peter MacDonald"
+          ],
           "notes": ""
         }
       ]
@@ -16771,7 +17937,9 @@
               "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sherena Hussain"
+          ],
           "notes": ""
         }
       ]
@@ -16799,7 +17967,9 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Peter MacDonald"
+          ],
           "notes": ""
         }
       ]
@@ -16827,7 +17997,9 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Minerva Cernea"
+          ],
           "notes": ""
         }
       ]
@@ -16855,7 +18027,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Minerva Cernea"
+          ],
           "notes": ""
         }
       ]
@@ -16911,7 +18085,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ingo Holzinger"
+          ],
           "notes": ""
         }
       ]
@@ -16939,7 +18115,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Atipol Bhanich Supapol"
+          ],
           "notes": ""
         }
       ]
@@ -16967,7 +18145,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Luke Zhu"
+          ],
           "notes": ""
         }
       ]
@@ -16995,7 +18175,69 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Luke Zhu"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "MGMT",
+      "term": "C",
+      "courseTitle": "Graduate Work Placement",
+      "courseId": "6852",
+      "credits": "1.50",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "R00P01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Luke Zhu"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "MGMT",
+      "term": "N",
+      "courseTitle": "Graduate Work Placement",
+      "courseId": "6853",
+      "credits": "1.50",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "K47B01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Luke Zhu"
+          ],
           "notes": ""
         }
       ]
@@ -17135,7 +18377,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kostas Tsambourlianos"
+          ],
           "notes": ""
         }
       ]
@@ -17153,23 +18397,24 @@
           "type": "WKSP",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "W96J01",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "18:00",
-              "duration": "170",
-              "campus": "Keele",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         },
         {
           "type": "WKSP",
           "meetNumber": "02",
-          "catalogNumber": "W96J02",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "WKSP",
+          "meetNumber": "01",
+          "section": "B",
+          "catalogNumber": "X35K01",
           "schedule": [
             {
               "day": "S",
@@ -17179,7 +18424,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Amin Mawani"
+          ],
           "notes": ""
         }
       ]
@@ -17207,7 +18454,77 @@
               "room": "MB G105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Felipe Cepeda"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "U",
+          "catalogNumber": "T09K01",
+          "schedule": [
+            {
+              "day": "T",
+              "time": "18:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "MB G105"
+            }
+          ],
+          "instructors": [
+            "Felipe Cepeda"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "MHIA",
+      "term": "C",
+      "courseTitle": "Digital Health",
+      "courseId": "5140",
+      "credits": "1.50",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "T08N01",
+          "schedule": [
+            {
+              "day": "W",
+              "time": "14:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB N106"
+            }
+          ],
+          "instructors": [
+            "Christo El Morr"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "X",
+          "catalogNumber": "M55W01",
+          "schedule": [
+            {
+              "day": "W",
+              "time": "18:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB N106"
+            }
+          ],
+          "instructors": [
+            "Christo El Morr"
+          ],
           "notes": ""
         }
       ]
@@ -17225,16 +18542,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "F",
-          "catalogNumber": "Q43S01",
-          "schedule": [
-            {
-              "day": "W",
-              "time": "14:30",
-              "duration": "170",
-              "campus": "Keele",
-              "room": "SSB E111"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -17291,7 +18600,28 @@
               "room": "MB G101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kostas Tsambourlianos"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "X",
+          "catalogNumber": "G02X01",
+          "schedule": [
+            {
+              "day": "T",
+              "time": "18:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "MB G101"
+            }
+          ],
+          "instructors": [
+            "Kostas Tsambourlianos"
+          ],
           "notes": ""
         }
       ]
@@ -17312,14 +18642,16 @@
           "catalogNumber": "B59B01",
           "schedule": [
             {
-              "day": "T",
+              "day": "R",
               "time": "18:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB E111"
+              "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Neil J Buckley"
+          ],
           "notes": ""
         }
       ]
@@ -17336,18 +18668,39 @@
         {
           "type": "LECT",
           "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "W49Q01",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "14:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB N108"
+            }
+          ],
+          "instructors": [
+            "Cameron B Chiarot"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
           "section": "X",
           "catalogNumber": "G96B01",
           "schedule": [
             {
-              "day": "W",
+              "day": "M",
               "time": "18:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB N105"
+              "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Cameron B Chiarot"
+          ],
           "notes": ""
         }
       ]
@@ -17646,7 +18999,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Martin Waxman"
+          ],
           "notes": ""
         }
       ]
@@ -17702,7 +19057,9 @@
               "room": "SSB S126"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mahsan Hajirasouliha"
+          ],
           "notes": ""
         }
       ]
@@ -17727,10 +19084,12 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S124"
+              "room": "SSB W257"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Susan Jackman"
+          ],
           "notes": ""
         }
       ]
@@ -17786,7 +19145,9 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Russell W Belk"
+          ],
           "notes": ""
         },
         {
@@ -17803,7 +19164,9 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Russell W Belk"
+          ],
           "notes": ""
         }
       ]
@@ -17859,7 +19222,9 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Adam DT Drutz"
+          ],
           "notes": ""
         },
         {
@@ -17876,7 +19241,9 @@
               "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Adam DT Drutz"
+          ],
           "notes": ""
         },
         {
@@ -17893,7 +19260,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aleem Visram"
+          ],
           "notes": ""
         }
       ]
@@ -17949,14 +19318,14 @@
           "schedule": [
             {
               "day": "T",
-              "time": "14:30",
+              "time": "19:00",
               "duration": "170",
               "campus": "Keele",
               "room": ""
             }
           ],
           "instructors": [],
-          "notes": ""
+          "notes": "This course is fully online with in-person assessments. For more details, please refer to Canvas."
         }
       ]
     },
@@ -17983,7 +19352,9 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Pullara"
+          ],
           "notes": ""
         }
       ]
@@ -18011,7 +19382,9 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vijay Setlur"
+          ],
           "notes": ""
         }
       ]
@@ -18036,7 +19409,7 @@
               "time": "8:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S128"
+              "room": "SSB W133"
             }
           ],
           "instructors": [],
@@ -18067,7 +19440,9 @@
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Steve Pulver"
+          ],
           "notes": ""
         }
       ]
@@ -18140,7 +19515,9 @@
               "room": "SSB W257"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Yigang Pan"
+          ],
           "notes": ""
         }
       ]
@@ -18196,7 +19573,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Steve Pulver"
+          ],
           "notes": ""
         }
       ]
@@ -18224,7 +19603,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Margaret Hastings"
+          ],
           "notes": ""
         },
         {
@@ -18241,7 +19622,9 @@
               "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Margaret Hastings"
+          ],
           "notes": ""
         }
       ]
@@ -18266,7 +19649,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S128"
+              "room": "SSB S124"
             }
           ],
           "instructors": [],
@@ -18281,6 +19664,23 @@
             {
               "day": "T",
               "time": "8:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB E118"
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "T",
+          "catalogNumber": "X45X01",
+          "schedule": [
+            {
+              "day": "T",
+              "time": "14:30",
               "duration": "170",
               "campus": "Keele",
               "room": "SSB S124"
@@ -18314,7 +19714,9 @@
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Martin Waxman"
+          ],
           "notes": ""
         },
         {
@@ -18329,6 +19731,36 @@
               "duration": "170",
               "campus": "Keele",
               "room": "SSB W133"
+            }
+          ],
+          "instructors": [
+            "Lucas Busani Xavier"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "MKTG",
+      "term": "W",
+      "courseTitle": "Digital Marketing",
+      "courseId": "4560",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "R",
+          "catalogNumber": "B92R01",
+          "schedule": [
+            {
+              "day": "T",
+              "time": "14:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB S128"
             }
           ],
           "instructors": [],
@@ -18396,6 +19828,34 @@
       "faculty": "SB",
       "department": "MKTG",
       "term": "F",
+      "courseTitle": "Guided Study - Selected Problems in Marketing",
+      "courseId": "4901",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "R68G01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "MKTG",
+      "term": "F",
       "courseTitle": "Guided Study - Future of Marketing Institute Placement",
       "courseId": "4905",
       "credits": "3.00",
@@ -18443,7 +19903,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Charles Hendriks"
+          ],
           "notes": ""
         },
         {
@@ -18460,7 +19922,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Raisa Tasneem Zaman"
+          ],
           "notes": ""
         },
         {
@@ -18477,7 +19941,9 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jane-Michele Clark"
+          ],
           "notes": ""
         },
         {
@@ -18494,7 +19960,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Charles Hendriks"
+          ],
           "notes": ""
         },
         {
@@ -18511,7 +19979,9 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mahsan Hajirasouliha"
+          ],
           "notes": ""
         }
       ]
@@ -18558,6 +20028,23 @@
           ],
           "instructors": [],
           "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "H",
+          "catalogNumber": "T15G01",
+          "schedule": [
+            {
+              "day": "R",
+              "time": "14:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB N106"
+            }
+          ],
+          "instructors": [],
+          "notes": ""
         }
       ]
     },
@@ -18573,18 +20060,39 @@
         {
           "type": "LECT",
           "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "J15Q01",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "14:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB E112"
+            }
+          ],
+          "instructors": [
+            "Fady Ossama Ishak Hanna"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
           "section": "U",
           "catalogNumber": "U02G01",
           "schedule": [
             {
-              "day": "T",
+              "day": "M",
               "time": "18:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB N106"
+              "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mark Jordan"
+          ],
           "notes": ""
         }
       ]
@@ -18640,7 +20148,9 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ho Shing Kwong"
+          ],
           "notes": ""
         },
         {
@@ -18657,7 +20167,9 @@
               "room": "SSB N109"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ho Shing Kwong"
+          ],
           "notes": ""
         }
       ]
@@ -18685,7 +20197,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Markus Giesler"
+          ],
           "notes": ""
         },
         {
@@ -18702,7 +20216,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Dennis Sakalauskas"
+          ],
           "notes": ""
         }
       ]
@@ -18730,7 +20246,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Rice"
+          ],
           "notes": ""
         }
       ]
@@ -18806,7 +20324,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Richard Boire"
+          ],
           "notes": ""
         },
         {
@@ -18823,7 +20343,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Richard Boire"
+          ],
           "notes": ""
         }
       ]
@@ -18844,11 +20366,11 @@
           "catalogNumber": "Z48S01",
           "schedule": [
             {
-              "day": "W",
+              "day": "M",
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "MB G101"
+              "room": "SSB E118"
             }
           ],
           "instructors": [],
@@ -18886,7 +20408,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ashley Konson"
+          ],
           "notes": ""
         }
       ]
@@ -19032,7 +20556,9 @@
               "room": "MB G101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Markus Giesler"
+          ],
           "notes": ""
         }
       ]
@@ -19180,6 +20706,34 @@
     {
       "faculty": "SB",
       "department": "MKTG",
+      "term": "F2",
+      "courseTitle": "Individual Study: Selected Problems in Marketing",
+      "courseId": "6902",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "X75U01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "MKTG",
       "term": "W2",
       "courseTitle": "Individual Study: Selected Problems in Marketing",
       "courseId": "6904",
@@ -19312,7 +20866,9 @@
               "room": "SSB S125"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ela A. Veresiu"
+          ],
           "notes": ""
         }
       ]
@@ -19334,13 +20890,15 @@
           "schedule": [
             {
               "day": "T",
-              "time": "8:30",
+              "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "MB G105"
+              "room": "MB G101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Parvin Malekzadeh"
+          ],
           "notes": ""
         }
       ]
@@ -19358,17 +20916,28 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "F",
-          "catalogNumber": "E93Y01",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "X",
+          "catalogNumber": "F55F01",
           "schedule": [
             {
               "day": "W",
-              "time": "8:30",
+              "time": "19:00",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB E111"
+              "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hjalmar Turesson"
+          ],
           "notes": ""
         }
       ]
@@ -19396,7 +20965,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Banu Turkmen Kilinc"
+          ],
           "notes": ""
         }
       ]
@@ -19424,7 +20995,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hjalmar Turesson"
+          ],
           "notes": ""
         }
       ]
@@ -19452,7 +21025,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hjalmar Turesson"
+          ],
           "notes": ""
         }
       ]
@@ -19480,7 +21055,10 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hjalmar Turesson",
+            "David Elsner"
+          ],
           "notes": ""
         }
       ]
@@ -19508,7 +21086,28 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Farrokh Zandi"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "G",
+          "catalogNumber": "G09B01",
+          "schedule": [
+            {
+              "day": "T",
+              "time": "8:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "MB G105"
+            }
+          ],
+          "instructors": [
+            "Theodoros Tolias"
+          ],
           "notes": ""
         }
       ]
@@ -19536,7 +21135,28 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Zaman Forootan"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "U",
+          "catalogNumber": "A22H01",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "19:00",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB E115"
+            }
+          ],
+          "instructors": [
+            "Zaman Forootan"
+          ],
           "notes": ""
         }
       ]
@@ -19553,18 +21173,39 @@
         {
           "type": "LECT",
           "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "C62C01",
+          "schedule": [
+            {
+              "day": "R",
+              "time": "14:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB E112"
+            }
+          ],
+          "instructors": [
+            "Raha Imanirad"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
           "section": "U",
           "catalogNumber": "H95E01",
           "schedule": [
             {
-              "day": "W",
+              "day": "R",
               "time": "19:00",
               "duration": "170",
               "campus": "Keele",
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Raha Imanirad"
+          ],
           "notes": ""
         }
       ]
@@ -19594,6 +21235,25 @@
           ],
           "instructors": [],
           "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "G",
+          "catalogNumber": "M62P01",
+          "schedule": [
+            {
+              "day": "W",
+              "time": "11:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB E112"
+            }
+          ],
+          "instructors": [
+            "Supinder Babra"
+          ],
+          "notes": ""
         }
       ]
     },
@@ -19620,7 +21280,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19636,7 +21298,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19652,7 +21316,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19668,7 +21334,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19684,7 +21352,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19701,7 +21371,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19717,7 +21389,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19733,7 +21407,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19749,7 +21425,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19765,7 +21443,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19782,7 +21462,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19798,7 +21480,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19814,7 +21498,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19830,7 +21516,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -19846,7 +21534,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         }
       ]
@@ -19874,7 +21564,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -19890,7 +21582,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -19906,7 +21600,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -19922,7 +21618,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -19938,7 +21636,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -19955,7 +21655,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -19971,7 +21673,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -19987,7 +21691,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20003,7 +21709,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20019,7 +21727,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20036,7 +21746,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20052,7 +21764,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20068,7 +21782,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20084,7 +21800,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20100,7 +21818,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20117,7 +21837,9 @@
               "room": "SSB W256"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         }
       ]
@@ -20145,7 +21867,10 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats",
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -20161,7 +21886,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -20177,7 +21904,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -20193,7 +21922,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20209,7 +21940,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20226,7 +21959,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -20239,10 +21974,12 @@
               "time": "14:30",
               "duration": "80",
               "campus": "Keele",
-              "room": "SSB N109"
+              "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -20255,10 +21992,12 @@
               "time": "16:00",
               "duration": "80",
               "campus": "Keele",
-              "room": "SSB N109"
+              "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -20274,7 +22013,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -20290,7 +22031,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hila Cohen"
+          ],
           "notes": ""
         },
         {
@@ -20307,7 +22050,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20323,7 +22068,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20339,7 +22086,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20355,7 +22104,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         },
         {
@@ -20371,7 +22122,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Linda Lakats"
+          ],
           "notes": ""
         }
       ]
@@ -20399,7 +22152,9 @@
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Isik Bicer"
+          ],
           "notes": ""
         }
       ]
@@ -20427,7 +22182,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Yuval Meron"
+          ],
           "notes": ""
         }
       ]
@@ -20455,7 +22212,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hossam Ali-Hassan"
+          ],
           "notes": ""
         },
         {
@@ -20472,7 +22231,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hossam Ali-Hassan"
+          ],
           "notes": ""
         }
       ]
@@ -20500,7 +22261,9 @@
               "room": "SSB W256"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Guangrui Li"
+          ],
           "notes": ""
         },
         {
@@ -20517,7 +22280,9 @@
               "room": "SSB W256"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Guangrui Li"
+          ],
           "notes": ""
         }
       ]
@@ -20590,7 +22355,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Utkarsh Verma"
+          ],
           "notes": ""
         }
       ]
@@ -20618,7 +22385,9 @@
               "room": "SSB S126"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hjalmar Turesson"
+          ],
           "notes": ""
         }
       ]
@@ -20646,7 +22415,9 @@
               "room": "SSB S126"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Theodore Lampropoulos"
+          ],
           "notes": ""
         }
       ]
@@ -20674,7 +22445,9 @@
               "room": "SSB W256"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Romeo Callegaro"
+          ],
           "notes": ""
         }
       ]
@@ -20702,7 +22475,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Isik Bicer"
+          ],
           "notes": ""
         }
       ]
@@ -20730,7 +22505,9 @@
               "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Raha Imanirad"
+          ],
           "notes": ""
         }
       ]
@@ -20758,7 +22535,9 @@
               "room": "SSB S128"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Elsner"
+          ],
           "notes": ""
         }
       ]
@@ -20842,7 +22621,15 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Rice",
+            "Mehmet Murat Kristal",
+            "Faisal Habib",
+            "Victor Garcia",
+            "Adam Diamant",
+            "Karthik Kuber",
+            "Hartarun (Tarun) Rihal"
+          ],
           "notes": ""
         }
       ]
@@ -20870,7 +22657,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hossam Ali-Hassan"
+          ],
           "notes": ""
         },
         {
@@ -20894,7 +22683,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Rehan Qureshi"
+          ],
           "notes": ""
         }
       ]
@@ -20922,7 +22713,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hossam Ali-Hassan"
+          ],
           "notes": ""
         }
       ]
@@ -20950,7 +22743,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "S. Mohammad Sheikholeslami"
+          ],
           "notes": ""
         }
       ]
@@ -20978,7 +22773,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Michael Rochon"
+          ],
           "notes": ""
         }
       ]
@@ -21006,7 +22803,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Michael Rochon"
+          ],
           "notes": ""
         }
       ]
@@ -21023,6 +22822,23 @@
         {
           "type": "LECT",
           "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "P96C01",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "14:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB N108"
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
           "section": "X",
           "catalogNumber": "P06C01",
           "schedule": [
@@ -21034,7 +22850,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Scott Cuthbertson"
+          ],
           "notes": ""
         }
       ]
@@ -21097,16 +22915,8 @@
           "type": "ONLN",
           "meetNumber": "01",
           "section": "F",
-          "catalogNumber": "B66R01",
-          "schedule": [
-            {
-              "day": "W",
-              "time": "14:30",
-              "duration": "170",
-              "campus": "Keele",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -21231,7 +23041,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ashay Gude"
+          ],
           "notes": ""
         }
       ]
@@ -21259,7 +23071,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Natalie Kotikova"
+          ],
           "notes": ""
         }
       ]
@@ -21287,7 +23101,10 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Parthiban Dhakshnamurthy",
+            "Carsten Hansen"
+          ],
           "notes": ""
         }
       ]
@@ -21315,7 +23132,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Isik Bicer"
+          ],
           "notes": ""
         }
       ]
@@ -21399,7 +23218,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hossam Ali-Hassan"
+          ],
           "notes": ""
         }
       ]
@@ -21427,7 +23248,9 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Yuval Meron"
+          ],
           "notes": ""
         }
       ]
@@ -21455,7 +23278,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kiruba Sankar"
+          ],
           "notes": ""
         }
       ]
@@ -21464,7 +23289,7 @@
       "faculty": "SB",
       "department": "OMIS",
       "term": "W2",
-      "courseTitle": "Digital Transformation in Services",
+      "courseTitle": "Digital Transformation in Bus.Operations",
       "courseId": "6610",
       "credits": "3.00",
       "languageOfInstruction": "EN",
@@ -21511,7 +23336,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Moshe Mikanovsky"
+          ],
           "notes": ""
         }
       ]
@@ -21539,7 +23366,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Elsner"
+          ],
           "notes": ""
         }
       ]
@@ -21568,6 +23397,25 @@
             }
           ],
           "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "G",
+          "catalogNumber": "W56J01",
+          "schedule": [
+            {
+              "day": "R",
+              "time": "11:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "MB G101"
+            }
+          ],
+          "instructors": [
+            "Moshe Mikanovsky"
+          ],
           "notes": ""
         },
         {
@@ -21752,7 +23600,12 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faisal Habib",
+            "Victor Garcia",
+            "Karthik Kuber",
+            "Hartarun (Tarun) Rihal"
+          ],
           "notes": ""
         }
       ]
@@ -21774,13 +23627,15 @@
           "schedule": [
             {
               "day": "F",
-              "time": "9:30",
-              "duration": "180",
+              "time": "9:00",
+              "duration": "170",
               "campus": "Keele",
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Isik Bicer"
+          ],
           "notes": ""
         }
       ]
@@ -21808,7 +23663,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Isik Bicer"
+          ],
           "notes": ""
         }
       ]
@@ -21826,16 +23683,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "U49M01",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "9:30",
-              "duration": "180",
-              "campus": "Keele",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -21892,7 +23741,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Brent Lyons"
+          ],
           "notes": ""
         },
         {
@@ -21924,7 +23775,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Brent Lyons"
+          ],
           "notes": ""
         },
         {
@@ -21940,7 +23793,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         },
         {
@@ -21956,7 +23811,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         },
         {
@@ -21969,10 +23826,12 @@
               "time": "14:30",
               "duration": "80",
               "campus": "Keele",
-              "room": ""
+              "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Parisa Sharif-Esfahani"
+          ],
           "notes": ""
         },
         {
@@ -21985,10 +23844,12 @@
               "time": "16:00",
               "duration": "80",
               "campus": "Keele",
-              "room": ""
+              "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Parisa Sharif-Esfahani"
+          ],
           "notes": ""
         },
         {
@@ -22004,7 +23865,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         },
         {
@@ -22020,7 +23883,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         },
         {
@@ -22036,7 +23901,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         },
         {
@@ -22052,7 +23919,9 @@
               "room": "SSB N108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         },
         {
@@ -22068,7 +23937,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Brent Lyons"
+          ],
           "notes": ""
         },
         {
@@ -22084,7 +23955,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Brent Lyons"
+          ],
           "notes": ""
         }
       ]
@@ -22112,7 +23985,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Eva Reddington"
+          ],
           "notes": ""
         },
         {
@@ -22144,7 +24019,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Eva Reddington"
+          ],
           "notes": ""
         },
         {
@@ -22160,7 +24037,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         },
         {
@@ -22176,7 +24055,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         },
         {
@@ -22192,7 +24073,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         },
         {
@@ -22208,7 +24091,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         },
         {
@@ -22224,7 +24109,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Eva Reddington"
+          ],
           "notes": ""
         },
         {
@@ -22240,7 +24127,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Eva Reddington"
+          ],
           "notes": ""
         },
         {
@@ -22256,7 +24145,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         },
         {
@@ -22272,7 +24163,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         },
         {
@@ -22288,7 +24181,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hilai Shefa"
+          ],
           "notes": ""
         },
         {
@@ -22304,7 +24199,9 @@
               "room": "SSB N106"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hilai Shefa"
+          ],
           "notes": ""
         }
       ]
@@ -22332,7 +24229,9 @@
               "room": "SSB S126"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         }
       ]
@@ -22360,7 +24259,9 @@
               "room": "SSB W257"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lisa Violo"
+          ],
           "notes": ""
         }
       ]
@@ -22385,10 +24286,31 @@
               "time": "8:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB W136"
+              "room": "SSB W257"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lisa Violo"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "S",
+          "catalogNumber": "F48D01",
+          "schedule": [
+            {
+              "day": "W",
+              "time": "11:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB W257"
+            }
+          ],
+          "instructors": [
+            "Lisa Violo"
+          ],
           "notes": ""
         }
       ]
@@ -22416,7 +24338,9 @@
               "room": "SSB E115"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Brendan Schulz"
+          ],
           "notes": ""
         }
       ]
@@ -22441,10 +24365,12 @@
               "time": "8:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S128"
+              "room": "SSB E115"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Stephen Friedman"
+          ],
           "notes": ""
         }
       ]
@@ -22472,7 +24398,9 @@
               "room": "SSB W257"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lisa Violo"
+          ],
           "notes": ""
         },
         {
@@ -22489,7 +24417,9 @@
               "room": "SSB W257"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Haniyeh Yousofpourfard"
+          ],
           "notes": ""
         },
         {
@@ -22506,7 +24436,9 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Haniyeh Yousofpourfard"
+          ],
           "notes": ""
         }
       ]
@@ -22531,7 +24463,7 @@
               "time": "11:30",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S126"
+              "room": "SSB E115"
             }
           ],
           "instructors": [],
@@ -22552,6 +24484,25 @@
             }
           ],
           "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "T",
+          "catalogNumber": "M56T01",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "8:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Haniyeh Yousofpourfard"
+          ],
           "notes": ""
         }
       ]
@@ -22579,7 +24530,9 @@
               "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Brent Lyons"
+          ],
           "notes": ""
         }
       ]
@@ -22652,17 +24605,47 @@
         {
           "type": "ONLN",
           "meetNumber": "01",
-          "section": "U",
-          "catalogNumber": "S47F01",
+          "section": "A",
+          "catalogNumber": "T48J01",
           "schedule": [
             {
-              "day": "T",
-              "time": "18:00",
+              "day": "W",
+              "time": "11:30",
               "duration": "170",
               "campus": "Keele",
               "room": ""
             }
           ],
+          "instructors": [
+            "Heather Wong"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "B",
+          "catalogNumber": "G68F01",
+          "schedule": [
+            {
+              "day": "W",
+              "time": "11:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Luke Zhu"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "U",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -22691,7 +24674,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thomas Medcof"
+          ],
           "notes": ""
         },
         {
@@ -22708,7 +24693,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thomas Medcof"
+          ],
           "notes": ""
         }
       ]
@@ -22736,7 +24723,9 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thomas Medcof"
+          ],
           "notes": ""
         }
       ]
@@ -22771,7 +24760,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hilai Shefa"
+          ],
           "notes": ""
         }
       ]
@@ -22799,7 +24790,48 @@
               "room": ""
             }
           ],
+          "instructors": [
+            "Winny Shen"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "ORGS",
+      "term": "N",
+      "courseTitle": "Power and Influence in Organizations",
+      "courseId": "6520",
+      "credits": "1.50",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "X",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "Y",
+          "catalogNumber": "K88D01",
+          "schedule": [
+            {
+              "day": "W",
+              "time": "19:00",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB W133"
+            }
+          ],
+          "instructors": [
+            "Thomas Medcof"
+          ],
           "notes": ""
         }
       ]
@@ -22834,7 +24866,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Haniyeh Yousofpourfard"
+          ],
           "notes": ""
         }
       ]
@@ -22862,7 +24896,9 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Haniyeh Yousofpourfard"
+          ],
           "notes": ""
         }
       ]
@@ -22897,7 +24933,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thomas Medcof"
+          ],
           "notes": ""
         }
       ]
@@ -23037,7 +25075,9 @@
               "room": "SSB S125"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Winny Shen"
+          ],
           "notes": ""
         }
       ]
@@ -23373,7 +25413,10 @@
               "room": "SSB S126"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Patrick Iaboni",
+            "Anthony Michael Ottavino"
+          ],
           "notes": ""
         }
       ]
@@ -23401,7 +25444,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jim Clayton"
+          ],
           "notes": ""
         }
       ]
@@ -23485,7 +25530,10 @@
               "room": "MB G101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nicholas Markov",
+            "Jim Clayton"
+          ],
           "notes": ""
         }
       ]
@@ -23513,7 +25561,9 @@
               "room": "MB G105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lyndsey Rolheiser"
+          ],
           "notes": ""
         }
       ]
@@ -23541,7 +25591,9 @@
               "room": "MB G101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ahmed Zayed"
+          ],
           "notes": ""
         }
       ]
@@ -23569,7 +25621,9 @@
               "room": "MB G101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aaron Vale"
+          ],
           "notes": ""
         }
       ]
@@ -23643,7 +25697,16 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "Z46B01",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "F",
+          "catalogNumber": "Q15K01",
           "schedule": [
             {
               "day": "M",
@@ -23671,7 +25734,16 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "U",
-          "catalogNumber": "K19T01",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "X",
+          "catalogNumber": "R13J01",
           "schedule": [
             {
               "day": "M",
@@ -23821,7 +25893,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Moshe Farjoun"
+          ],
           "notes": ""
         },
         {
@@ -23838,7 +25912,9 @@
               "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Moshe Farjoun"
+          ],
           "notes": ""
         },
         {
@@ -23855,7 +25931,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Charles J McMillan"
+          ],
           "notes": ""
         },
         {
@@ -23872,7 +25950,9 @@
               "room": "SSB E111"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Moshe Farjoun"
+          ],
           "notes": ""
         },
         {
@@ -23889,7 +25969,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Charles J McMillan"
+          ],
           "notes": ""
         },
         {
@@ -23906,7 +25988,9 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Diya Yang"
+          ],
           "notes": ""
         }
       ]
@@ -24004,6 +26088,53 @@
           ],
           "instructors": [],
           "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "W",
+          "catalogNumber": "N95V01",
+          "schedule": [
+            {
+              "day": "R",
+              "time": "8:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB W136"
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "SGMT",
+      "term": "W",
+      "courseTitle": "Mergers and Acquisitions",
+      "courseId": "4200",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "R",
+          "catalogNumber": "B75D01",
+          "schedule": [
+            {
+              "day": "R",
+              "time": "18:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB E112"
+            }
+          ],
+          "instructors": [
+            "Zdenek Necas"
+          ],
+          "notes": ""
         }
       ]
     },
@@ -24030,7 +26161,9 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Zdenek Necas"
+          ],
           "notes": ""
         }
       ]
@@ -24058,7 +26191,9 @@
               "room": "SSB W256"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Zdenek Necas"
+          ],
           "notes": ""
         }
       ]
@@ -24086,7 +26221,9 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Willow A Sheremata"
+          ],
           "notes": ""
         }
       ]
@@ -24137,6 +26274,34 @@
             {
               "day": "",
               "time": "0:00",
+              "duration": "0",
+              "campus": "Keele",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "SB",
+      "department": "SGMT",
+      "term": "F",
+      "courseTitle": "Guided Study - Selected Problems in Strategic Management",
+      "courseId": "4901",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "H08P01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
               "duration": "0",
               "campus": "Keele",
               "room": ""
@@ -24232,7 +26397,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Zdenek Necas"
+          ],
           "notes": ""
         }
       ]
@@ -24260,7 +26427,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Graeme Deans"
+          ],
           "notes": ""
         }
       ]
@@ -24288,7 +26457,9 @@
               "room": "SSB W133"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Willow A Sheremata"
+          ],
           "notes": ""
         }
       ]
@@ -24313,7 +26484,7 @@
               "time": "19:00",
               "duration": "170",
               "campus": "Keele",
-              "room": "SSB S126"
+              "room": "SSB N106"
             }
           ],
           "instructors": [],
@@ -24476,7 +26647,9 @@
               "room": "SSB S127"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Anoop Madhok"
+          ],
           "notes": ""
         }
       ]
@@ -24580,7 +26753,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Namra Ali"
+          ],
           "notes": ""
         },
         {
@@ -24596,7 +26771,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Burkard Eberlein"
+          ],
           "notes": ""
         },
         {
@@ -24612,7 +26789,9 @@
               "room": "SSB W132"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Namra Ali"
+          ],
           "notes": ""
         },
         {
@@ -24628,7 +26807,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Julie Yan"
+          ],
           "notes": ""
         },
         {
@@ -24644,7 +26825,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Julie Yan"
+          ],
           "notes": ""
         },
         {
@@ -24661,7 +26844,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Anika Peng"
+          ],
           "notes": ""
         },
         {
@@ -24677,7 +26862,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Burkard Eberlein"
+          ],
           "notes": ""
         },
         {
@@ -24693,7 +26880,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Anika Peng"
+          ],
           "notes": ""
         },
         {
@@ -24709,7 +26898,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Balaaj Durrani"
+          ],
           "notes": ""
         },
         {
@@ -24725,7 +26916,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Balaaj Durrani"
+          ],
           "notes": ""
         },
         {
@@ -24742,7 +26935,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Asad Baig"
+          ],
           "notes": ""
         },
         {
@@ -24758,7 +26953,9 @@
               "room": "SSB W141"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Burkard Eberlein"
+          ],
           "notes": ""
         },
         {
@@ -24774,7 +26971,9 @@
               "room": "SSB N105"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Asad Baig"
+          ],
           "notes": ""
         },
         {
@@ -24790,7 +26989,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hope Shamonda"
+          ],
           "notes": ""
         },
         {
@@ -24806,7 +27007,9 @@
               "room": "SSB N107"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Natalie Pecile"
+          ],
           "notes": ""
         }
       ]
@@ -24834,7 +27037,9 @@
               "room": "SSB W136"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Anna Dowbiggin"
+          ],
           "notes": ""
         }
       ]
@@ -24859,10 +27064,12 @@
               "time": "8:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sandy Kesseler"
+          ],
           "notes": ""
         }
       ]
@@ -24890,7 +27097,9 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thomas Appleyard"
+          ],
           "notes": ""
         }
       ]
@@ -24918,7 +27127,9 @@
               "room": "SSB W257"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thomas Appleyard"
+          ],
           "notes": ""
         },
         {
@@ -24935,7 +27146,9 @@
               "room": "SSB E118"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thomas Appleyard"
+          ],
           "notes": ""
         }
       ]
@@ -24963,7 +27176,9 @@
               "room": "SSB W257"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Peter Constantinou"
+          ],
           "notes": ""
         }
       ]
@@ -24991,7 +27206,9 @@
               "room": "SSB S124"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Olaf Weber"
+          ],
           "notes": ""
         }
       ]
@@ -25047,7 +27264,9 @@
               "room": "SSB E112"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sandy Kesseler"
+          ],
           "notes": ""
         }
       ]
@@ -25131,7 +27350,28 @@
               "room": "MB G102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Maxim Voronov"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "B",
+          "catalogNumber": "V48X01",
+          "schedule": [
+            {
+              "day": "R",
+              "time": "14:30",
+              "duration": "170",
+              "campus": "Keele",
+              "room": "SSB E115"
+            }
+          ],
+          "instructors": [
+            "Hope Shamonda"
+          ],
           "notes": ""
         }
       ]
@@ -25159,7 +27399,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Christos Orfanidis"
+          ],
           "notes": ""
         },
         {
@@ -25176,7 +27418,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Christos Orfanidis"
+          ],
           "notes": ""
         }
       ]
@@ -25257,16 +27501,8 @@
           "type": "FDEX",
           "meetNumber": "01",
           "section": "F",
-          "catalogNumber": "E71M01",
-          "schedule": [
-            {
-              "day": "",
-              "time": "0:00",
-              "duration": "0",
-              "campus": "Keele",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -25313,16 +27549,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "U",
-          "catalogNumber": "H54X01",
-          "schedule": [
-            {
-              "day": "W",
-              "time": "19:00",
-              "duration": "170",
-              "campus": "Keele",
-              "room": "SSB E112"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -25341,16 +27569,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "X",
-          "catalogNumber": "B01R01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "19:00",
-              "duration": "170",
-              "campus": "Keele",
-              "room": "MB G102"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }

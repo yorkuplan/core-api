@@ -23,7 +23,9 @@
               "room": "YH 247"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Gaspard Montandon"
+          ],
           "notes": ""
         },
         {
@@ -36,10 +38,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 343"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Maximilian Aidan Hargreaves"
+          ],
           "notes": ""
         },
         {
@@ -83,7 +87,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Gaspard Montandon"
+          ],
           "notes": ""
         },
         {
@@ -99,7 +105,9 @@
               "room": "YH 343"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Angelica Drexler"
+          ],
           "notes": ""
         }
       ]
@@ -205,7 +213,9 @@
               "room": "YH 343"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Simon Tkaczyk"
+          ],
           "notes": ""
         }
       ]
@@ -223,16 +233,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "F06U01",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH A218"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -311,7 +313,9 @@
               "room": "YH A218"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Spencer Mukai"
+          ],
           "notes": ""
         }
       ]
@@ -568,7 +572,7 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 045"
+              "room": "YH A216"
             }
           ],
           "instructors": [
@@ -716,7 +720,7 @@
               "time": "13:00",
               "duration": "110",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -772,7 +776,7 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 045"
+              "room": "YH A302"
             }
           ],
           "instructors": [
@@ -905,6 +909,34 @@
     {
       "faculty": "GL",
       "department": "BUEC",
+      "term": "F",
+      "courseTitle": "Professional work placement",
+      "courseId": "4500",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "C82H01",
+          "schedule": [
+            {
+              "day": "F",
+              "time": "13:00",
+              "duration": "170",
+              "campus": "Glendon",
+              "room": "YH 172"
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "BUEC",
       "term": "W",
       "courseTitle": "Professional work placement",
       "courseId": "4500",
@@ -922,7 +954,7 @@
               "time": "13:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A201"
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -953,7 +985,9 @@
               "room": "YH A204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lee Frew"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -1041,7 +1075,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Albert Owl"
+          ],
           "notes": "This course will be delivered remotely/online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -1069,7 +1105,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Albert Owl"
+          ],
           "notes": "This course will be delivered remotely/online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -1157,7 +1195,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Radha Persaud"
+          ],
           "notes": ""
         }
       ]
@@ -1212,10 +1252,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 247"
+              "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jennifer Heywood"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -1263,16 +1305,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "C",
-          "catalogNumber": "M32B01 (GL SOCI) B20W01 (GL POLS) R67H01 (GL CDNS)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH B215"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -1331,7 +1365,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sergey Smolnikov"
+          ],
           "notes": ""
         }
       ]
@@ -1434,7 +1470,7 @@
               "time": "13:00",
               "duration": "110",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -1483,16 +1519,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "A34U01",
-          "schedule": [
-            {
-              "day": "F",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH B211"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
@@ -1521,7 +1549,9 @@
               "room": "YH B215"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kristina Haralanova"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -1549,7 +1579,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lianne Pelletier"
+          ],
           "notes": "Ce cours sera offert en ligne et se dÃ©roulera de maniÃ¨re asynchrone, sans heures de rencontre prÃ©vues. Des informations supplÃ©mentaires seront fournies par votre chargÃ©(e) de cours (par courriel ou sur le site eClass du cours)."
         }
       ]
@@ -1577,7 +1609,9 @@
               "room": "YH 172"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Short Jonathan"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -1605,7 +1639,9 @@
               "room": "YH 227"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Roberta Buiani"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -1633,7 +1669,9 @@
               "room": "YH B211"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thierry Cote"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -1661,7 +1699,9 @@
               "room": "YH A202"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Short Jonathan"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -1689,7 +1729,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Elena Basile"
+          ],
           "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -1710,14 +1752,16 @@
           "catalogNumber": "C95R01 (GL COMS) D01N01 (GL DRCA)",
           "schedule": [
             {
-              "day": "M",
-              "time": "18:30",
+              "day": "R",
+              "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A212"
+              "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kristina Haralanova"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -1762,10 +1806,12 @@
               "time": "16:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH B211"
+              "room": "YH A104"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aurelien Muller"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -1793,7 +1839,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Felix Dusseau"
+          ],
           "notes": "Ce cours sera offert en ligne, avec des Ã©lÃ©ments synchrones et asynchrones."
         }
       ]
@@ -1821,7 +1869,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Angela Hug"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -1879,7 +1929,9 @@
               "room": "YH 045"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Elena Basile"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -1908,7 +1960,7 @@
             }
           ],
           "instructors": [
-            "Qjinti I Barrios van der Valk"
+            "Elena Basile"
           ],
           "notes": "This course will be delivered online, with synchronous and asynchronous elements."
         }
@@ -1937,7 +1989,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kristina Haralanova"
+          ],
           "notes": "Ce cours sera offert en ligne et se dÃ©roulera de maniÃ¨re asynchrone, sans heures de rencontre prÃ©vues. Des informations supplÃ©mentaires seront fournies par votre chargÃ©(e) de cours (par courriel ou sur le site eClass du cours)."
         }
       ]
@@ -1965,7 +2019,9 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Laurence Butet-Roch"
+          ],
           "notes": "Ce cours sera offert en ligne, avec des Ã©lÃ©ments synchrones et asynchrones. / This course will be delivered ONLN, with synchronous and asynchronous elements."
         }
       ]
@@ -1993,7 +2049,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Laurence Butet-Roch"
+          ],
           "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -2021,7 +2079,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ugo G. Ellefsen"
+          ],
           "notes": "This course will be delivered online, with synchronous and asynchronous elements."
         }
       ]
@@ -2046,7 +2106,7 @@
               "time": "13:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -2074,7 +2134,7 @@
               "time": "13:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -2106,6 +2166,7 @@
             }
           ],
           "instructors": [
+            "Lianne Pelletier",
             "Qjinti I Barrios van der Valk"
           ],
           "notes": "Ce cours sera offert en ligne, avec des Ã©lÃ©ments synchrones et asynchrones. / This course will be delivered ONLN, with synchronous and asynchronous elements."
@@ -2135,7 +2196,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Short Jonathan"
+          ],
           "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -2163,7 +2226,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lianne Pelletier"
+          ],
           "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor (by email or on the course eClass website). Ce cours sera offert en ligne et se dÃ©roulera de maniÃ¨re asynchrone, sans heures de rencontre prÃ©vues. Des informations supplÃ©mentaires seront fournies par votre chargÃ©(e) de cours (par courriel ou sur le site eClass du cours)."
         }
       ]
@@ -2192,6 +2257,36 @@
       "faculty": "GL",
       "department": "COMS",
       "term": "F",
+      "courseTitle": "Texts and beyond: Adapting books, ads, films, and video games",
+      "courseId": "4605",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "T29P01 (GL TRAN) M76B01 (GL COMS)",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Valerie Florentin"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "COMS",
+      "term": "F",
       "courseTitle": "De la carte au territoire - From map to territory: Work placement/placement en milieu de travail II",
       "courseId": "4800",
       "credits": "3.00",
@@ -2208,7 +2303,7 @@
               "time": "13:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -2236,7 +2331,7 @@
               "time": "13:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -2306,7 +2401,9 @@
               "room": "YH 220"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Danny Yoon"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
@@ -2320,14 +2417,14 @@
               "time": "13:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH 220"
+              "room": "YH A104"
             },
             {
               "day": "W",
               "time": "13:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH 220"
+              "room": "YH A104"
             }
           ],
           "instructors": [
@@ -2356,7 +2453,9 @@
               "room": "YH 220"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Danny Yoon"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
@@ -2445,7 +2544,9 @@
               "room": "YH A101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lee Frew"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
@@ -2462,7 +2563,9 @@
               "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Neil Braganza"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
@@ -2479,7 +2582,9 @@
               "room": "YH 247"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kevin Reynolds"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
@@ -2496,23 +2601,17 @@
               "room": "YH A101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lee Frew"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
           "type": "LECT",
           "meetNumber": "01",
           "section": "J",
-          "catalogNumber": "Y65H01 (GL CORE) U71F01 (GL SOSC)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "15:00",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": "YH 247"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
@@ -2520,16 +2619,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "K",
-          "catalogNumber": "F12Q01 (GL CORE) Z18Z01 (GL SOSC)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "13:00",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Backup | | (Backup)"
         }
@@ -2575,7 +2666,7 @@
               "time": "10:00",
               "duration": "110",
               "campus": "Glendon",
-              "room": "YH A102"
+              "room": "YH 129"
             }
           ],
           "instructors": [
@@ -2663,7 +2754,9 @@
               "room": "YH A204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Gillian A McGillivray"
+          ],
           "notes": ""
         },
         {
@@ -2682,7 +2775,7 @@
           "instructors": [
             "Gillian A McGillivray"
           ],
-          "notes": ""
+          "notes": "(Backup)"
         },
         {
           "type": "TUTR",
@@ -2714,7 +2807,9 @@
               "room": "YH 204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Caroline Disler"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
@@ -2780,6 +2875,95 @@
           ],
           "instructors": [],
           "notes": "(Backup)"
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "P",
+          "catalogNumber": "",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "13:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": "YH A002"
+            }
+          ],
+          "instructors": [
+            "Shirin Shahrokni"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "TUTR",
+          "meetNumber": "01",
+          "catalogNumber": "C15N02 (GL CORE) M09H02 (GL HUMA) S62V02 (GL SOSC)",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "14:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": "YH A002"
+            }
+          ],
+          "instructors": [
+            "Shirin Shahrokni"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "TUTR",
+          "meetNumber": "02",
+          "catalogNumber": "C15N03 (GL CORE) M09H03 (GL HUMA) S62V03 (GL SOSC)",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "14:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": "YH A108"
+            }
+          ],
+          "instructors": [
+            "Shirin Shahrokni"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "TUTR",
+          "meetNumber": "03",
+          "catalogNumber": "C15N04 (GL CORE) M09H04 (GL HUMA) S62V04 (GL SOSC)",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "15:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": "YH A108"
+            }
+          ],
+          "instructors": [
+            "Shirin Shahrokni"
+          ],
+          "notes": "(Backup)"
+        },
+        {
+          "type": "TUTR",
+          "meetNumber": "04",
+          "catalogNumber": "C15N05 (GL CORE) M09H05 (GL HUMA) S62V05 (GL SOSC)",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "15:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": "(Backup)"
         }
       ]
     },
@@ -2806,7 +2990,9 @@
               "room": "YH 204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Charles Antoine Rouyer"
+          ],
           "notes": "Ce cours est offert uniquement aux etudiants de Glendon entrant en premiere annee."
         },
         {
@@ -2882,7 +3068,9 @@
               "room": "YH A301"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Caroline Disler"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -2930,7 +3118,16 @@
           "type": "ONLN",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "N61E01 (GL MODR) P27M01 (GL CORE)",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "ONCA",
+          "meetNumber": "01",
+          "section": "B",
+          "catalogNumber": "H08N01 (GL MODR) X74V01 (GL CORE)",
           "schedule": [
             {
               "day": "W",
@@ -2940,25 +3137,10 @@
               "room": ""
             }
           ],
-          "instructors": [],
-          "notes": ""
-        },
-        {
-          "type": "LECT",
-          "meetNumber": "01",
-          "section": "B",
-          "catalogNumber": "H08N01 (GL MODR) X74V01 (GL CORE)",
-          "schedule": [
-            {
-              "day": "F",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
+          "instructors": [
+            "Tony Kostroman"
           ],
-          "instructors": [],
-          "notes": "(Backup)"
+          "notes": ""
         }
       ]
     },
@@ -2985,7 +3167,9 @@
               "room": "YH A204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lee Frew"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -3033,7 +3217,9 @@
               "room": "YH 227"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Patrick Okpalaeke"
+          ],
           "notes": ""
         }
       ]
@@ -3188,17 +3374,19 @@
               "time": "10:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH A101"
+              "room": "YH A102"
             },
             {
               "day": "R",
               "time": "10:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH A101"
+              "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Tony Kostroman"
+          ],
           "notes": ""
         }
       ]
@@ -3227,7 +3415,7 @@
             }
           ],
           "instructors": [
-            "Bruce Connell"
+            "Kevin Reynolds"
           ],
           "notes": ""
         }
@@ -3253,10 +3441,12 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A212"
+              "room": "YH A202"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Angela Hug"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -3311,10 +3501,12 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 245"
+              "room": "YH A104"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Scott Xavier"
+          ],
           "notes": ""
         }
       ]
@@ -3342,7 +3534,9 @@
               "room": "YH A104"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Scott Xavier"
+          ],
           "notes": ""
         }
       ]
@@ -3370,7 +3564,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Imola Ilyes"
+          ],
           "notes": ""
         }
       ]
@@ -3459,7 +3655,7 @@
             }
           ],
           "instructors": [
-            "Qjinti I Barrios van der Valk"
+            "Elena Basile"
           ],
           "notes": "This course will be delivered online, with synchronous and asynchronous elements."
         }
@@ -3488,7 +3684,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kristina Haralanova"
+          ],
           "notes": "Ce cours sera offert en ligne et se dÃ©roulera de maniÃ¨re asynchrone, sans heures de rencontre prÃ©vues. Des informations supplÃ©mentaires seront fournies par votre chargÃ©(e) de cours (par courriel ou sur le site eClass du cours)."
         }
       ]
@@ -3543,10 +3741,12 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 170"
+              "room": "YH 227"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Imola Ilyes"
+          ],
           "notes": ""
         }
       ]
@@ -3574,7 +3774,9 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sabine Dreher"
+          ],
           "notes": ""
         }
       ]
@@ -3682,6 +3884,36 @@
     {
       "faculty": "GL",
       "department": "CORE",
+      "term": "W",
+      "courseTitle": "Language, Identity, and Power",
+      "courseId": "4625",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "M",
+          "catalogNumber": "F28V01 (GL LIN ) V75G01 (GL CORE)",
+          "schedule": [
+            {
+              "day": "R",
+              "time": "18:00",
+              "duration": "170",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Jerzy Kowal"
+          ],
+          "notes": "This course will be delivered remotely through synchronous online class sessions held on the day and at the start time indicated here. Your course instructor will provide additional information by email or through the course eClass site."
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "CORE",
       "term": "Y",
       "courseTitle": "Brazil Globalization Seminar",
       "courseId": "4630",
@@ -3739,7 +3971,7 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A212"
+              "room": "YH A204"
             }
           ],
           "instructors": [
@@ -3769,10 +4001,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH B211"
+              "room": "YH A004"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Julie René de Cotret"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -3800,7 +4034,9 @@
               "room": "YH 172"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Duncan Appleton"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -3828,7 +4064,9 @@
               "room": "YH B215"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Dino C. Goncalves"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -3879,14 +4117,16 @@
           "catalogNumber": "C95R01 (GL COMS) D01N01 (GL DRCA)",
           "schedule": [
             {
-              "day": "M",
-              "time": "18:30",
+              "day": "R",
+              "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A212"
+              "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kristina Haralanova"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -3944,7 +4184,9 @@
               "room": "YH A218"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aida Jordao"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -3972,9 +4214,7 @@
               "room": "YH A202"
             }
           ],
-          "instructors": [
-            "Marie-Christine Pioffet"
-          ],
+          "instructors": [],
           "notes": ""
         }
       ]
@@ -4032,7 +4272,9 @@
               "room": "YH B213"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aida Jordao"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -4057,10 +4299,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 247"
+              "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jennifer Heywood"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -4078,16 +4322,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "A64J01 (GL EN ) R11R01 (GL DRST) K58D01 (GL DRCA)",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "This course will meet in person in the location assigned. | | (Backup)"
         }
@@ -4106,16 +4342,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "G00M01 (GL EN ) B56H01 (GL DRST) S03P01 (GL HUMA) Y50B01 (GL DRCA)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH 170"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "This course will meet in person in the location assigned."
         }
@@ -4144,8 +4372,38 @@
               "room": "YH 172"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aleksandar Lukac"
+          ],
           "notes": "This course will meet in person in the location assigned."
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "DRCA",
+      "term": "Y",
+      "courseTitle": "Individual Studies",
+      "courseId": "4100",
+      "credits": "6.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "J48K01 (GL DRCA) C95T01 (GL DRST)",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
         }
       ]
     },
@@ -4237,7 +4495,7 @@
               "time": "13:00",
               "duration": "110",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -4296,7 +4554,9 @@
               "room": "YH 172"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Duncan Appleton"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -4324,7 +4584,9 @@
               "room": "YH B215"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Dino C. Goncalves"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -4352,9 +4614,7 @@
               "room": "YH A202"
             }
           ],
-          "instructors": [
-            "Marie-Christine Pioffet"
-          ],
+          "instructors": [],
           "notes": ""
         }
       ]
@@ -4382,7 +4642,9 @@
               "room": "YH B213"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aida Jordao"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -4407,10 +4669,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 247"
+              "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jennifer Heywood"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -4428,16 +4692,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "A64J01 (GL EN ) R11R01 (GL DRST) K58D01 (GL DRCA)",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "This course will meet in person in the location assigned. | | (Backup)"
         }
@@ -4456,16 +4712,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "G00M01 (GL EN ) B56H01 (GL DRST) S03P01 (GL HUMA) Y50B01 (GL DRCA)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH 170"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "This course will meet in person in the location assigned."
         }
@@ -4494,8 +4742,38 @@
               "room": "YH 172"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aleksandar Lukac"
+          ],
           "notes": "This course will meet in person in the location assigned."
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "DRST",
+      "term": "Y",
+      "courseTitle": "Individual Studies",
+      "courseId": "4100",
+      "credits": "6.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "J48K01 (GL DRCA) C95T01 (GL DRST)",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
         }
       ]
     },
@@ -4556,14 +4834,14 @@
               "time": "9:00",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH 227"
+              "room": "YH A101"
             },
             {
               "day": "R",
               "time": "9:00",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH 227"
+              "room": "YH A101"
             }
           ],
           "instructors": [
@@ -4604,7 +4882,7 @@
             }
           ],
           "instructors": [
-            "Simin Seury"
+            "Arthur Younger"
           ],
           "notes": ""
         }
@@ -4630,14 +4908,14 @@
               "time": "9:00",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH 227"
+              "room": "YH A102"
             },
             {
               "day": "R",
               "time": "9:00",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH 227"
+              "room": "YH A102"
             }
           ],
           "instructors": [
@@ -4730,7 +5008,9 @@
               "room": "YH A202"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Simin Seury"
+          ],
           "notes": ""
         }
       ]
@@ -4788,7 +5068,9 @@
               "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Richard Deklerk"
+          ],
           "notes": ""
         }
       ]
@@ -4816,7 +5098,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Luis Garcia Vargas"
+          ],
           "notes": ""
         }
       ]
@@ -4841,10 +5125,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 227"
+              "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Richard Deklerk"
+          ],
           "notes": ""
         }
       ]
@@ -4872,7 +5158,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Luis Garcia Vargas"
+          ],
           "notes": ""
         }
       ]
@@ -4900,19 +5188,9 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "A04X01",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH A304"
-            }
-          ],
-          "instructors": [
-            "Nicolas-Guillaume Martineau"
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
           "notes": ""
         }
       ]
@@ -5000,7 +5278,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Arthur Younger"
+          ],
           "notes": ""
         }
       ]
@@ -5122,10 +5402,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 227"
+              "room": "YH 170"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Richard Deklerk"
+          ],
           "notes": ""
         }
       ]
@@ -5203,7 +5485,9 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Rajeev Sharma"
+          ],
           "notes": ""
         }
       ]
@@ -5231,7 +5515,9 @@
               "room": "YH 227"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "John Paschakis"
+          ],
           "notes": ""
         }
       ]
@@ -5256,7 +5542,7 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH B215"
+              "room": "YH 349"
             }
           ],
           "instructors": [
@@ -5289,7 +5575,9 @@
               "room": "YH B211"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Arthur Younger"
+          ],
           "notes": ""
         }
       ]
@@ -5317,7 +5605,9 @@
               "room": "YH A204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lee Frew"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -5345,7 +5635,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lee Frew"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -5373,7 +5665,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kevin Reynolds"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -5401,7 +5695,9 @@
               "room": "YH 172"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Short Jonathan"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -5446,10 +5742,12 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A212"
+              "room": "YH A202"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Angela Hug"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -5477,7 +5775,9 @@
               "room": "YH 170"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Richardine Woodall"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -5505,7 +5805,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Angela Hug"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -5533,7 +5835,9 @@
               "room": "YH A218"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aida Jordao"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -5621,7 +5925,9 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kevin Reynolds"
+          ],
           "notes": ""
         }
       ]
@@ -5649,7 +5955,9 @@
               "room": "YH B213"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aida Jordao"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -5674,10 +5982,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 247"
+              "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jennifer Heywood"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -5695,16 +6005,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "A64J01 (GL EN ) R11R01 (GL DRST) K58D01 (GL DRCA)",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "This course will meet in person in the location assigned. | | (Backup)"
         }
@@ -5753,16 +6055,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "G00M01 (GL EN ) B56H01 (GL DRST) S03P01 (GL HUMA) Y50B01 (GL DRCA)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH 170"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "This course will meet in person in the location assigned."
         }
@@ -5881,7 +6175,9 @@
               "room": "YH B215"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lee Frew"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -5919,6 +6215,34 @@
     {
       "faculty": "GL",
       "department": "ENSL",
+      "term": "W",
+      "courseTitle": "English Non-Literary Texts",
+      "courseId": "2310",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "M",
+          "catalogNumber": "R48P01",
+          "schedule": [
+            {
+              "day": "W",
+              "time": "16:00",
+              "duration": "170",
+              "campus": "Glendon",
+              "room": "YH A202"
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "ENSL",
       "term": "Y",
       "courseTitle": "Academic Foundations: Digital Media Literacy in English",
       "courseId": "2700",
@@ -5929,16 +6253,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "G87Y01",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH B215"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Before enrolling, students must complete a placement test . Once completed, each student will be advised as to which course to enrol in according to their level."
         }
@@ -5957,16 +6273,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "F50S01",
-          "schedule": [
-            {
-              "day": "F",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Before enrolling, students must complete a placement test . Once completed, each student will be advised as to which course to enrol in according to their level. | | (Backup)"
         }
@@ -6002,7 +6310,9 @@
               "room": "YH A218"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Anat Avitzur"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         }
       ]
@@ -6037,7 +6347,9 @@
               "room": "YH A218"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nadja Curumthaully"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         }
       ]
@@ -6065,7 +6377,9 @@
               "room": "YH B206"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marie-Elaine Bourgeois"
+          ],
           "notes": ""
         }
       ]
@@ -6128,7 +6442,9 @@
               "room": "YH A216"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Merlin Charles"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         }
       ]
@@ -6163,7 +6479,9 @@
               "room": "YH B211"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nadja Curumthaully"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         }
       ]
@@ -6198,7 +6516,9 @@
               "room": "YH A216"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Michel Guidigbi"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         },
         {
@@ -6240,23 +6560,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "T78K01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "12:00",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": ""
-            },
-            {
-              "day": "F",
-              "time": "12:00",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned. | | (Backup)"
         }
@@ -6292,7 +6597,9 @@
               "room": "YH A218"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nadja Curumthaully"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         },
         {
@@ -6364,7 +6671,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nataliya Lenina"
+          ],
           "notes": "Ce cours sera offert en personne avec un volet en ligne. | This course will meet in person with an online component."
         },
         {
@@ -6400,7 +6709,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nataliya Lenina"
+          ],
           "notes": "Ce cours sera offert Ã distance/en ligne avec des sessions synchrones. Le(s) jour(s) et l'heure du dÃ©but du cours sont listÃ©s ici. | This course will be delivered remotely/on line with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here."
         }
       ]
@@ -6418,16 +6729,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "J55B01 (GL FRAN) R52B01 (GL LIN )",
-          "schedule": [
-            {
-              "day": "S",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned. | | (Backup)"
         },
@@ -6445,7 +6748,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nadia Takhtaganova"
+          ],
           "notes": "Ce cours sera offert en personne avec un volet en ligne. | This course will meet in person with an online component."
         },
         {
@@ -6482,16 +6787,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "V01R01",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Ce cours sera offert en personne dans l'espace assigné ici. Ce cours est l'ancien FRAN 1733-1745. | This course will meet in person in the location assigned. This course is the former FRAN 1733-1745. | | (Backup)"
         }
@@ -6520,7 +6817,9 @@
               "room": "YH 170"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Roxaneh Naghshi"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         }
       ]
@@ -6538,23 +6837,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "M38U01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "9:30",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": ""
-            },
-            {
-              "day": "F",
-              "time": "9:30",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned. | | (Backup)"
         },
@@ -6579,30 +6863,17 @@
               "room": "YH A216"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Michel Guidigbi"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         },
         {
           "type": "LECT",
           "meetNumber": "01",
           "section": "D",
-          "catalogNumber": "W32Z01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "9:30",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": ""
-            },
-            {
-              "day": "R",
-              "time": "9:30",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned. | | (Backup)"
         },
@@ -6627,7 +6898,9 @@
               "room": "YH A216"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Michel Guidigbi"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         }
       ]
@@ -6655,7 +6928,9 @@
               "room": "YH A218"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Roxaneh Naghshi"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assigné ici. | This course will meet in person in the location assigned."
         }
       ]
@@ -6683,7 +6958,9 @@
               "room": "YH 170"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nadja Curumthaully"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         }
       ]
@@ -6741,9 +7018,7 @@
               "room": "YH A202"
             }
           ],
-          "instructors": [
-            "Marie-Christine Pioffet"
-          ],
+          "instructors": [],
           "notes": ""
         }
       ]
@@ -6821,16 +7096,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "D54V01 (GL FRAN) R96W01 (GL LIN )",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH A202"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -6856,7 +7123,7 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A204"
+              "room": "YH 227"
             }
           ],
           "instructors": [
@@ -6906,10 +7173,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A214"
+              "room": "YH B211"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Michel Guidigbi"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         },
         {
@@ -6926,7 +7195,9 @@
               "room": "YH A216"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Roxaneh Naghshi"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         },
         {
@@ -6943,23 +7214,17 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Michel Guidigbi"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
         },
         {
           "type": "LECT",
           "meetNumber": "01",
           "section": "D",
-          "catalogNumber": "C44D01",
-          "schedule": [
-            {
-              "day": "S",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned. | | (Backup)"
         }
@@ -6992,6 +7257,34 @@
             "Catherine Lamaison"
           ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned."
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "FRAN",
+      "term": "Y",
+      "courseTitle": "Travail Individuel",
+      "courseId": "4100",
+      "credits": "6.00",
+      "languageOfInstruction": "FR",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "M95S01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
         }
       ]
     },
@@ -7125,7 +7418,7 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A202"
+              "room": "YH A301"
             }
           ],
           "instructors": [
@@ -7198,16 +7491,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "P51F01 (GL FRAN) Q00C01 (GL LIN )",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH A204"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -7266,23 +7551,17 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Samantha Olive"
+          ],
           "notes": "Ce cours sera offert en personne avec un volet en ligne. Ce cours est l'ancien FRAN 3810. | This course will meet in person with an online component. This cours is the former FRAN 3810."
         },
         {
           "type": "LECT",
           "meetNumber": "01",
           "section": "B",
-          "catalogNumber": "T20D01",
-          "schedule": [
-            {
-              "day": "S",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned. This cours is the former FRAN 3810. | | (Backup)"
         },
@@ -7300,7 +7579,9 @@
               "room": "YH A216"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marie-Elaine Bourgeois"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned. This cours is the former FRAN 3810."
         }
       ]
@@ -7325,13 +7606,41 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A212"
+              "room": "YH A204"
             }
           ],
           "instructors": [
             "Usha A. Viswanathan"
           ],
           "notes": "This is a hybrid course: It involves a combination of in-person (on campus) and on-line (synchronous and asynchronous) classes. Please refer to the official course outline for more specific details regarding this combination."
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "FRAN",
+      "term": "Y",
+      "courseTitle": "Professional Work Placement / Placement en milieu de travail",
+      "courseId": "4975",
+      "credits": "6.00",
+      "languageOfInstruction": "BI",
+      "sections": [
+        {
+          "type": "INSP",
+          "meetNumber": "01",
+          "section": "D",
+          "catalogNumber": "T48A01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
         }
       ]
     },
@@ -7383,7 +7692,7 @@
               "time": "13:00",
               "duration": "110",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -7449,7 +7758,9 @@
               "room": "YH B211"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Anat Avitzur"
+          ],
           "notes": "Please complete the placement test before enrolling. | Email fsl@glendon.yorku.ca Â if course is full."
         },
         {
@@ -7473,7 +7784,9 @@
               "room": "YH A212"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Chantal Abouchar-Rodrigues"
+          ],
           "notes": "Please complete the placement test before enrolling. | Email fsl@glendon.yorku.ca Â if course is full."
         },
         {
@@ -7585,23 +7898,8 @@
           "type": "BLEN",
           "meetNumber": "01",
           "section": "B",
-          "catalogNumber": "U36R01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "16:00",
-              "duration": "80",
-              "campus": "Glendon",
-              "room": ""
-            },
-            {
-              "day": "R",
-              "time": "16:00",
-              "duration": "80",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Course prerequisite is FSL 1001 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full. | | (Backup)"
         },
@@ -7663,7 +7961,9 @@
               "room": "YH B211"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Daniel Stavroff"
+          ],
           "notes": "Course prerequisite is FSL 1001 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
         {
@@ -7687,7 +7987,9 @@
               "room": "YH B211"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nadja Curumthaully"
+          ],
           "notes": "Course prerequisite is FSL 1001 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
         {
@@ -7739,7 +8041,9 @@
               "room": "YH 045"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vadym Donsky"
+          ],
           "notes": "Course prerequisite is FSL 1110 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
         {
@@ -7756,23 +8060,17 @@
               "room": "YH B213"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vadym Donsky"
+          ],
           "notes": "Course prerequisite is FSL 1110 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
         {
           "type": "BLEN",
           "meetNumber": "01",
           "section": "C",
-          "catalogNumber": "U65J01",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "13:00",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Course prerequisite is FSL 1110 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full. | | (Backup)"
         }
@@ -7801,7 +8099,9 @@
               "room": "YH A212"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vadym Donsky"
+          ],
           "notes": "Course prerequisite is FSL 1110 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
         {
@@ -7873,7 +8173,7 @@
             }
           ],
           "instructors": [
-            "Usha A. Viswanathan"
+            "Merlin Charles"
           ],
           "notes": "Course prerequisite is FSL 1120 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
@@ -7899,7 +8199,7 @@
             }
           ],
           "instructors": [
-            "Usha A. Viswanathan"
+            "Vadym Donsky"
           ],
           "notes": "Course prerequisite is FSL 1120 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
@@ -7934,17 +8234,19 @@
               "time": "10:00",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH 045"
+              "room": "YH 227"
             },
             {
               "day": "W",
               "time": "10:00",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH 045"
+              "room": "YH 227"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nadja Curumthaully"
+          ],
           "notes": "Course prerequisite is FSL 1120 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
         {
@@ -7968,7 +8270,9 @@
               "room": "YH B213"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vadym Donsky"
+          ],
           "notes": "Course prerequisite is FSL 1120 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
         {
@@ -8027,7 +8331,9 @@
               "room": "YH B213"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Juliette Lawson-Gnaba"
+          ],
           "notes": "Course prerequisite is FSL 1210 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
         {
@@ -8051,30 +8357,17 @@
               "room": "YH 045"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Juliette Lawson-Gnaba"
+          ],
           "notes": "Course prerequisite is FSL 1210 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
         {
           "type": "BLEN",
           "meetNumber": "01",
           "section": "D",
-          "catalogNumber": "R82N01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "16:00",
-              "duration": "80",
-              "campus": "Glendon",
-              "room": ""
-            },
-            {
-              "day": "R",
-              "time": "16:00",
-              "duration": "80",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Course prerequisite is FSL 1210 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full. | | (Backup)"
         }
@@ -8111,7 +8404,7 @@
             }
           ],
           "instructors": [
-            "Usha A. Viswanathan"
+            "Merlin Charles"
           ],
           "notes": "Course prerequisite is FSL 1210 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
@@ -8137,7 +8430,7 @@
             }
           ],
           "instructors": [
-            "Usha A. Viswanathan"
+            "Merlin Charles"
           ],
           "notes": "Course prerequisite is FSL 1210 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         },
@@ -8180,16 +8473,8 @@
           "type": "BLEN",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "Z70C01",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Course prerequisite is FSL 1220 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full. | | (Backup)"
         },
@@ -8207,7 +8492,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vadym Donsky"
+          ],
           "notes": "Course prerequisite is FSL 1220 with minimum grade of C or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full."
         }
       ]
@@ -8235,7 +8522,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vadym Donsky"
+          ],
           "notes": "Course prerequisite is FSL 1220 with minimum grade of C or complete the placement test: https://placement.glendon.yorku.ca/my/ | Email fsl@glendon.yorku.ca Â if course is full."
         },
         {
@@ -8270,16 +8559,8 @@
           "type": "ONLN",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "Y58Z01",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Course prerequisite is FSL 2000 or complete the placement test . | Email fsl@glendon.yorku.ca Â if course is full. | | (Backup)"
         }
@@ -8334,7 +8615,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Vadym Donsky"
+          ],
           "notes": "Course prerequisite is FSL 2000 or complete the placement test: https://placement.glendon.yorku.ca/my/ | Email fsl@glendon.yorku.ca Â if course is full."
         }
       ]
@@ -8419,7 +8702,7 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A212"
+              "room": "YH A204"
             }
           ],
           "instructors": [
@@ -8449,7 +8732,7 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A102"
+              "room": "YH 129"
             }
           ],
           "instructors": [
@@ -8500,7 +8783,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Melisa Incedal"
+          ],
           "notes": ""
         },
         {
@@ -8516,7 +8801,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Allegra Morgado"
+          ],
           "notes": ""
         },
         {
@@ -8532,7 +8819,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mollie Cronin"
+          ],
           "notes": ""
         },
         {
@@ -8548,7 +8837,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Melisa Incedal"
+          ],
           "notes": ""
         },
         {
@@ -8564,7 +8855,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Allegra Morgado"
+          ],
           "notes": ""
         },
         {
@@ -8580,7 +8873,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Mollie Cronin"
+          ],
           "notes": ""
         }
       ]
@@ -8608,7 +8903,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Felix Dusseau"
+          ],
           "notes": "Ce cours sera offert en ligne, avec des Ã©lÃ©ments synchrones et asynchrones."
         }
       ]
@@ -8686,18 +8983,10 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "N",
-          "catalogNumber": "G95B01 (GL SOCI) V37C01 (GL SOSC) Z84Y01 (GL GWST)",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
-          "notes": "(Backup)"
+          "notes": ""
         }
       ]
     },
@@ -8885,16 +9174,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "H43Q01 (AP GSWS) N96H01 (GL GWST)",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH B213"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Course Outline"
         }
@@ -8920,10 +9201,12 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 170"
+              "room": "YH 227"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Imola Ilyes"
+          ],
           "notes": ""
         }
       ]
@@ -9250,7 +9533,7 @@
               "time": "13:00",
               "duration": "110",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -9339,7 +9622,9 @@
               "room": "YH A218"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "James Cypher"
+          ],
           "notes": ""
         }
       ]
@@ -9387,7 +9672,9 @@
               "room": "YH 227"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Patrick Okpalaeke"
+          ],
           "notes": ""
         }
       ]
@@ -9412,7 +9699,7 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 247"
+              "room": "YH 172"
             }
           ],
           "instructors": [
@@ -9445,16 +9732,8 @@
           "type": "ONLN",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "J98C01",
-          "schedule": [
-            {
-              "day": "",
-              "time": "0:00",
-              "duration": "0",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "(Backup)"
         }
@@ -9510,7 +9789,7 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 227"
+              "room": "YH A202"
             }
           ],
           "instructors": [
@@ -9543,7 +9822,9 @@
               "room": "YH A204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Carvounas"
+          ],
           "notes": ""
         }
       ]
@@ -9571,6 +9852,36 @@
               "room": "YH A302"
             }
           ],
+          "instructors": [
+            "David Carvounas"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "HIST",
+      "term": "Y",
+      "courseTitle": "Honours Thesis",
+      "courseId": "4000",
+      "credits": "6.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "THES",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "J56A01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
           "instructors": [],
           "notes": ""
         }
@@ -9589,16 +9900,8 @@
           "type": "BLEN",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "M46K01",
-          "schedule": [
-            {
-              "day": "",
-              "time": "0:00",
-              "duration": "0",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "By permission of the department/par permission du département."
         }
@@ -9617,16 +9920,8 @@
           "type": "BLEN",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "F93T01",
-          "schedule": [
-            {
-              "day": "",
-              "time": "0:00",
-              "duration": "0",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "By permission of the department/par permission du département."
         }
@@ -9705,19 +10000,9 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "W62D01 (GL SXST) U79S01 (GL HUMA)",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH 245"
-            }
-          ],
-          "instructors": [
-            "Michael Palamarek"
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
           "notes": ""
         }
       ]
@@ -9745,7 +10030,9 @@
               "room": "YH A110"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Caroline Disler"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -9805,7 +10092,9 @@
               "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Tony Kostroman"
+          ],
           "notes": ""
         }
       ]
@@ -9833,7 +10122,9 @@
               "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Tony Kostroman"
+          ],
           "notes": ""
         }
       ]
@@ -9851,16 +10142,8 @@
           "type": "BLEN",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "S55D01 (GL HUMA) W31R01 (GL LIN )",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "18:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "(Backup)"
         }
@@ -9955,7 +10238,9 @@
               "room": "YH A204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Gillian A McGillivray"
+          ],
           "notes": ""
         },
         {
@@ -9974,7 +10259,7 @@
           "instructors": [
             "Gillian A McGillivray"
           ],
-          "notes": ""
+          "notes": "(Backup)"
         },
         {
           "type": "TUTR",
@@ -10006,7 +10291,9 @@
               "room": "YH 204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Caroline Disler"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
@@ -10072,6 +10359,95 @@
           ],
           "instructors": [],
           "notes": "(Backup)"
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "P",
+          "catalogNumber": "",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "13:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": "YH A002"
+            }
+          ],
+          "instructors": [
+            "Shirin Shahrokni"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "TUTR",
+          "meetNumber": "01",
+          "catalogNumber": "C15N02 (GL CORE) M09H02 (GL HUMA) S62V02 (GL SOSC)",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "14:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": "YH A002"
+            }
+          ],
+          "instructors": [
+            "Shirin Shahrokni"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "TUTR",
+          "meetNumber": "02",
+          "catalogNumber": "C15N03 (GL CORE) M09H03 (GL HUMA) S62V03 (GL SOSC)",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "14:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": "YH A108"
+            }
+          ],
+          "instructors": [
+            "Shirin Shahrokni"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "TUTR",
+          "meetNumber": "03",
+          "catalogNumber": "C15N04 (GL CORE) M09H04 (GL HUMA) S62V04 (GL SOSC)",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "15:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": "YH A108"
+            }
+          ],
+          "instructors": [
+            "Shirin Shahrokni"
+          ],
+          "notes": "(Backup)"
+        },
+        {
+          "type": "TUTR",
+          "meetNumber": "04",
+          "catalogNumber": "C15N05 (GL CORE) M09H05 (GL HUMA) S62V05 (GL SOSC)",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "15:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": "(Backup)"
         }
       ]
     },
@@ -10098,7 +10474,9 @@
               "room": "YH 204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Charles Antoine Rouyer"
+          ],
           "notes": "Ce cours est offert uniquement aux etudiants de Glendon entrant en premiere annee."
         },
         {
@@ -10174,7 +10552,9 @@
               "room": "YH A301"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Caroline Disler"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -10232,7 +10612,9 @@
               "room": "YH A204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lee Frew"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -10260,7 +10642,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lee Frew"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -10288,7 +10672,9 @@
               "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jill Cumby"
+          ],
           "notes": ""
         }
       ]
@@ -10316,7 +10702,9 @@
               "room": "YH A101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jill Cumby"
+          ],
           "notes": ""
         }
       ]
@@ -10414,7 +10802,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Albert Owl"
+          ],
           "notes": "This course will be delivered remotely/online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -10442,7 +10832,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Albert Owl"
+          ],
           "notes": "This course will be delivered remotely/online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -10470,7 +10862,9 @@
               "room": "YH 247"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sabine Dreher"
+          ],
           "notes": ""
         }
       ]
@@ -10498,7 +10892,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sabine Dreher"
+          ],
           "notes": ""
         }
       ]
@@ -10546,7 +10942,9 @@
               "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kelsey Ioannoni"
+          ],
           "notes": ""
         }
       ]
@@ -10601,10 +10999,12 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A212"
+              "room": "YH A202"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Angela Hug"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -10632,7 +11032,9 @@
               "room": "YH A218"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aida Jordao"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -10690,7 +11092,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Imola Ilyes"
+          ],
           "notes": ""
         }
       ]
@@ -10745,10 +11149,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 247"
+              "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jennifer Heywood"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -10816,16 +11222,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "V36U01 (GL PHIL) Z83G01 (GL HUMA)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "(Backup)"
         }
@@ -10854,7 +11252,9 @@
               "room": "YH A204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Carvounas"
+          ],
           "notes": ""
         }
       ]
@@ -10882,7 +11282,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Carvounas"
+          ],
           "notes": ""
         }
       ]
@@ -10900,16 +11302,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "G00M01 (GL EN ) B56H01 (GL DRST) S03P01 (GL HUMA) Y50B01 (GL DRCA)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH 170"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "This course will meet in person in the location assigned."
         }
@@ -10938,7 +11332,9 @@
               "room": "YH 172"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aleksandar Lukac"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -10996,8 +11392,10 @@
               "room": "YH A202"
             }
           ],
-          "instructors": [],
-          "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor (by email or on the course eClass website)."
+          "instructors": [
+            "Caroline Disler"
+          ],
+          "notes": "This course will meet in person in the location assigned."
         }
       ]
     },
@@ -11104,7 +11502,9 @@
               "room": "YH 170"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faustin Zacharie Ntoubandi"
+          ],
           "notes": ""
         }
       ]
@@ -11129,7 +11529,7 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 045"
+              "room": "YH A302"
             }
           ],
           "instructors": [
@@ -11192,7 +11592,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kevin Reynolds"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -11250,7 +11652,9 @@
               "room": "YH 227"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Patrick Okpalaeke"
+          ],
           "notes": ""
         }
       ]
@@ -11338,7 +11742,9 @@
               "room": "YH 247"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faustin Zacharie Ntoubandi"
+          ],
           "notes": ""
         }
       ]
@@ -11366,7 +11772,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faustin Zacharie Ntoubandi"
+          ],
           "notes": ""
         }
       ]
@@ -11394,7 +11802,9 @@
               "room": "YH 247"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sabine Dreher"
+          ],
           "notes": ""
         }
       ]
@@ -11422,7 +11832,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sabine Dreher"
+          ],
           "notes": ""
         }
       ]
@@ -11447,7 +11859,7 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 247"
+              "room": "YH A101"
             }
           ],
           "instructors": [
@@ -11540,7 +11952,9 @@
               "room": "YH A202"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sabine Dreher"
+          ],
           "notes": ""
         }
       ]
@@ -11568,7 +11982,9 @@
               "room": "YH A202"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sabine Dreher"
+          ],
           "notes": ""
         }
       ]
@@ -11593,7 +12009,7 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH B211"
+              "room": "YH A104"
             }
           ],
           "instructors": [
@@ -11706,7 +12122,9 @@
               "room": "YH 045"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Miloud Chennoufi"
+          ],
           "notes": ""
         }
       ]
@@ -11791,7 +12209,7 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 227"
+              "room": "YH A202"
             }
           ],
           "instructors": [
@@ -11884,7 +12302,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faustin Zacharie Ntoubandi"
+          ],
           "notes": ""
         }
       ]
@@ -11912,7 +12332,9 @@
               "room": "YH A202"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faustin Zacharie Ntoubandi"
+          ],
           "notes": ""
         }
       ]
@@ -11940,7 +12362,9 @@
               "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Laura Goldstein"
+          ],
           "notes": "This course will be offered in a Hyflex format concurrent in both in-person and virtual synchronously on the day/time listed here.Â"
         }
       ]
@@ -11958,18 +12382,10 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "D53B01 (GL POLS) Q36K01 (GL ILST)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
-          "notes": "(Backup)"
+          "notes": ""
         }
       ]
     },
@@ -11996,7 +12412,9 @@
               "room": "YH 170"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Short Jonathan"
+          ],
           "notes": ""
         }
       ]
@@ -12044,7 +12462,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Rachid Ghilal"
+          ],
           "notes": "Ce cours sera offert en ligne et se déroulera en mode synchrone, à des jours et heures précisés. Des informations supplémentaires seront fournies par votre professeur du cours (par courriel ou sur le site eClass du cours). / This course will be offered through online delivery and is a synchronous course with specified day and time. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -12072,7 +12492,9 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sabine Dreher"
+          ],
           "notes": ""
         }
       ]
@@ -12125,7 +12547,7 @@
               "time": "13:00",
               "duration": "110",
               "campus": "Glendon",
-              "room": "YH A220"
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -12153,7 +12575,7 @@
               "time": "13:00",
               "duration": "110",
               "campus": "Glendon",
-              "room": "YH 349"
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -12214,7 +12636,9 @@
               "room": "YH B215"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Paul Mazzocchi"
+          ],
           "notes": ""
         }
       ]
@@ -12242,7 +12666,9 @@
               "room": "YH B215"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faustin Zacharie Ntoubandi"
+          ],
           "notes": ""
         }
       ]
@@ -12410,7 +12836,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Radha Persaud"
+          ],
           "notes": ""
         }
       ]
@@ -12428,16 +12856,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "D",
-          "catalogNumber": "C74P01 (GL ILST) S83V01 (GL POLS)",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "(Backup)"
         }
@@ -12496,7 +12916,9 @@
               "room": "YH B211"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Arthur Younger"
+          ],
           "notes": ""
         }
       ]
@@ -12564,7 +12986,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sergey Smolnikov"
+          ],
           "notes": "This course will be delivered remotely/online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -12649,7 +13073,7 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A218"
+              "room": "YH 227"
             }
           ],
           "instructors": [
@@ -12726,7 +13150,9 @@
               "room": "YH 247"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kevin Reynolds"
+          ],
           "notes": ""
         }
       ]
@@ -12744,16 +13170,8 @@
           "type": "BLEN",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "S55D01 (GL HUMA) W31R01 (GL LIN )",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "18:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "(Backup)"
         }
@@ -12812,16 +13230,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "J55B01 (GL FRAN) R52B01 (GL LIN )",
-          "schedule": [
-            {
-              "day": "S",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ© ici. | This course will meet in person in the location assigned. | | (Backup)"
         },
@@ -12839,7 +13249,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nadia Takhtaganova"
+          ],
           "notes": "Ce cours sera offert en personne avec un volet en ligne. | This course will meet in person with an online component."
         },
         {
@@ -12936,7 +13348,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Albert Owl"
+          ],
           "notes": "This course will be delivered remotely/online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -12964,7 +13378,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Albert Owl"
+          ],
           "notes": "This course will be delivered remotely/online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -12989,17 +13405,19 @@
               "time": "10:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH A101"
+              "room": "YH A102"
             },
             {
               "day": "R",
               "time": "10:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH A101"
+              "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Tony Kostroman"
+          ],
           "notes": ""
         }
       ]
@@ -13028,7 +13446,7 @@
             }
           ],
           "instructors": [
-            "Bruce Connell"
+            "Kevin Reynolds"
           ],
           "notes": ""
         }
@@ -13087,7 +13505,9 @@
               "room": "YH 170"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Laura Baxter"
+          ],
           "notes": ""
         }
       ]
@@ -13135,16 +13555,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "D38S01",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH 045"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -13223,16 +13635,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "D54V01 (GL FRAN) R96W01 (GL LIN )",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH A202"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -13258,7 +13662,7 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A204"
+              "room": "YH 227"
             }
           ],
           "instructors": [
@@ -13331,6 +13735,94 @@
     {
       "faculty": "GL",
       "department": "LIN",
+      "term": "Y",
+      "courseTitle": "Directed Reading",
+      "courseId": "4100",
+      "credits": "6.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "DIRD",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "Y89C01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Marcia I Macaulay"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "LIN",
+      "term": "F",
+      "courseTitle": "Directed Reading",
+      "courseId": "4100",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "DIRD",
+          "meetNumber": "01",
+          "section": "B",
+          "catalogNumber": "B95X01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Valerie Florentin"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "LIN",
+      "term": "W",
+      "courseTitle": "Directed Reading",
+      "courseId": "4100",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "DIRD",
+          "meetNumber": "01",
+          "section": "M",
+          "catalogNumber": "S42Q01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "LIN",
       "term": "W",
       "courseTitle": "Documentary Linguistics",
       "courseId": "4217",
@@ -13341,19 +13833,9 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "K20B01",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH A304"
-            }
-          ],
-          "instructors": [
-            "Bruce Connell"
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
           "notes": ""
         }
       ]
@@ -13371,18 +13853,40 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "D67K01",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH A108"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "LIN",
+      "term": "W",
+      "courseTitle": "Language, Identity, and Power",
+      "courseId": "4625",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "M",
+          "catalogNumber": "F28V01 (GL LIN ) V75G01 (GL CORE)",
+          "schedule": [
+            {
+              "day": "R",
+              "time": "18:00",
+              "duration": "170",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Jerzy Kowal"
+          ],
+          "notes": "This course will be delivered remotely through synchronous online class sessions held on the day and at the start time indicated here. Your course instructor will provide additional information by email or through the course eClass site."
         }
       ]
     },
@@ -13399,16 +13903,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "P51F01 (GL FRAN) Q00C01 (GL LIN )",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH A204"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -13447,19 +13943,121 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "U14S01",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "LYON",
+      "term": "F",
+      "courseTitle": "Lyon BBA Credits",
+      "courseId": "9100",
+      "credits": "15.00",
+      "languageOfInstruction": "BI",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "F88X01",
           "schedule": [
             {
-              "day": "W",
-              "time": "15:00",
-              "duration": "170",
+              "day": "",
+              "time": "",
+              "duration": "0",
               "campus": "Glendon",
-              "room": "YH B213"
+              "room": ""
             }
           ],
-          "instructors": [
-            "Marcia I Macaulay"
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "LYON",
+      "term": "W",
+      "courseTitle": "Lyon BBA Credits",
+      "courseId": "9200",
+      "credits": "15.00",
+      "languageOfInstruction": "BI",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "M",
+          "catalogNumber": "W35Q01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
           ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "LYON",
+      "term": "F",
+      "courseTitle": "Lyon BBA Credits",
+      "courseId": "9300",
+      "credits": "15.00",
+      "languageOfInstruction": "BI",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "W42J01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "LYON",
+      "term": "W",
+      "courseTitle": "Lyon BBA Credits",
+      "courseId": "9400",
+      "credits": "15.00",
+      "languageOfInstruction": "BI",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "M",
+          "catalogNumber": "P89S01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
           "notes": ""
         }
       ]
@@ -13595,14 +14193,14 @@
               "time": "10:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH A102"
+              "room": "YH A101"
             },
             {
               "day": "R",
               "time": "10:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH A102"
+              "room": "YH A101"
             }
           ],
           "instructors": [
@@ -13938,7 +14536,9 @@
               "room": "YH B213"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Gordon Craig"
+          ],
           "notes": ""
         }
       ]
@@ -13956,26 +14556,9 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "M10C01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "16:00",
-              "duration": "80",
-              "campus": "Glendon",
-              "room": "YH A104"
-            },
-            {
-              "day": "R",
-              "time": "16:00",
-              "duration": "80",
-              "campus": "Glendon",
-              "room": "YH A104"
-            }
-          ],
-          "instructors": [
-            "Alexander Nenashev"
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
           "notes": ""
         }
       ]
@@ -14168,14 +14751,14 @@
               "time": "10:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH A102"
+              "room": "YH A101"
             },
             {
               "day": "R",
               "time": "10:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH A102"
+              "room": "YH A101"
             }
           ],
           "instructors": [
@@ -14242,7 +14825,16 @@
           "type": "ONLN",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "N61E01 (GL MODR) P27M01 (GL CORE)",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "ONCA",
+          "meetNumber": "01",
+          "section": "B",
+          "catalogNumber": "H08N01 (GL MODR) X74V01 (GL CORE)",
           "schedule": [
             {
               "day": "W",
@@ -14252,25 +14844,10 @@
               "room": ""
             }
           ],
-          "instructors": [],
-          "notes": ""
-        },
-        {
-          "type": "LECT",
-          "meetNumber": "01",
-          "section": "B",
-          "catalogNumber": "H08N01 (GL MODR) X74V01 (GL CORE)",
-          "schedule": [
-            {
-              "day": "F",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
+          "instructors": [
+            "Tony Kostroman"
           ],
-          "instructors": [],
-          "notes": "(Backup)"
+          "notes": ""
         }
       ]
     },
@@ -14509,17 +15086,19 @@
               "time": "10:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH A101"
+              "room": "YH A102"
             },
             {
               "day": "R",
               "time": "10:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH A101"
+              "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Tony Kostroman"
+          ],
           "notes": ""
         }
       ]
@@ -14584,7 +15163,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Angela Hug"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -14692,7 +15273,9 @@
               "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Laura Goldstein"
+          ],
           "notes": ""
         }
       ]
@@ -14810,7 +15393,9 @@
               "room": "YH A110"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jocelyn Martel"
+          ],
           "notes": ""
         }
       ]
@@ -14835,7 +15420,7 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 170"
+              "room": "YH 227"
             }
           ],
           "instructors": [
@@ -14865,7 +15450,7 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A212"
+              "room": "YH B215"
             }
           ],
           "instructors": [
@@ -14898,7 +15483,9 @@
               "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Tony Kostroman"
+          ],
           "notes": ""
         }
       ]
@@ -14926,7 +15513,9 @@
               "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Tony Kostroman"
+          ],
           "notes": ""
         }
       ]
@@ -14954,7 +15543,9 @@
               "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jill Cumby"
+          ],
           "notes": ""
         }
       ]
@@ -14982,7 +15573,9 @@
               "room": "YH A101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Jill Cumby"
+          ],
           "notes": ""
         }
       ]
@@ -15057,10 +15650,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 227"
+              "room": "YH A101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sam Steadman"
+          ],
           "notes": ""
         }
       ]
@@ -15085,17 +15680,19 @@
               "time": "10:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH A101"
+              "room": "YH A102"
             },
             {
               "day": "R",
               "time": "10:30",
               "duration": "80",
               "campus": "Glendon",
-              "room": "YH A101"
+              "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Tony Kostroman"
+          ],
           "notes": ""
         }
       ]
@@ -15120,10 +15717,12 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 245"
+              "room": "YH A104"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Scott Xavier"
+          ],
           "notes": ""
         }
       ]
@@ -15144,14 +15743,16 @@
           "catalogNumber": "B94J01 (GL PHIL) A11B01 (GL SOSC)",
           "schedule": [
             {
-              "day": "W",
-              "time": "15:00",
+              "day": "R",
+              "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A218"
+              "room": "YH A110"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Scott Xavier"
+          ],
           "notes": ""
         }
       ]
@@ -15179,7 +15780,9 @@
               "room": "YH A104"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Scott Xavier"
+          ],
           "notes": ""
         }
       ]
@@ -15207,7 +15810,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Imola Ilyes"
+          ],
           "notes": ""
         }
       ]
@@ -15235,7 +15840,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Tony Kostroman"
+          ],
           "notes": ""
         }
       ]
@@ -15310,10 +15917,12 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 170"
+              "room": "YH 227"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Imola Ilyes"
+          ],
           "notes": ""
         }
       ]
@@ -15411,16 +16020,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "V36U01 (GL PHIL) Z83G01 (GL HUMA)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "(Backup)"
         }
@@ -15449,7 +16050,9 @@
               "room": "YH A204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Carvounas"
+          ],
           "notes": ""
         }
       ]
@@ -15475,6 +16078,36 @@
               "duration": "170",
               "campus": "Glendon",
               "room": "YH A302"
+            }
+          ],
+          "instructors": [
+            "David Carvounas"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "PHIL",
+      "term": "F",
+      "courseTitle": "Individual Studies",
+      "courseId": "4100",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "G08E01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
             }
           ],
           "instructors": [],
@@ -15505,7 +16138,9 @@
               "room": "YH B215"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Richard Davis"
+          ],
           "notes": ""
         }
       ]
@@ -15533,7 +16168,9 @@
               "room": "YH B206"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Imola Ilyes"
+          ],
           "notes": ""
         }
       ]
@@ -15687,7 +16324,9 @@
               "room": "YH A304"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thierry Cote"
+          ],
           "notes": ""
         }
       ]
@@ -15786,10 +16425,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 227"
+              "room": "YH A101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sam Steadman"
+          ],
           "notes": ""
         }
       ]
@@ -15844,7 +16485,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "ACE 013"
             }
           ],
           "instructors": [
@@ -15866,7 +16507,9 @@
               "room": "YH A104"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Radha Persaud"
+          ],
           "notes": "Course Outline"
         },
         {
@@ -15970,7 +16613,7 @@
               "time": "14:30",
               "duration": "170",
               "campus": "Keele",
-              "room": ""
+              "room": "R S201"
             }
           ],
           "instructors": [
@@ -15992,7 +16635,9 @@
               "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Radha Persaud"
+          ],
           "notes": "Course Outline"
         },
         {
@@ -16049,7 +16694,9 @@
               "room": "YH A202"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Carvounas"
+          ],
           "notes": ""
         }
       ]
@@ -16107,7 +16754,9 @@
               "room": "YH A101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Radha Persaud"
+          ],
           "notes": ""
         }
       ]
@@ -16165,7 +16814,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Radha Persaud"
+          ],
           "notes": ""
         }
       ]
@@ -16223,7 +16874,9 @@
               "room": "YH 045"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Miloud Chennoufi"
+          ],
           "notes": ""
         }
       ]
@@ -16281,7 +16934,9 @@
               "room": "YH A212"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thierry Cote"
+          ],
           "notes": ""
         }
       ]
@@ -16309,7 +16964,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faustin Zacharie Ntoubandi"
+          ],
           "notes": ""
         }
       ]
@@ -16337,7 +16994,9 @@
               "room": "YH A202"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faustin Zacharie Ntoubandi"
+          ],
           "notes": ""
         }
       ]
@@ -16365,7 +17024,9 @@
               "room": "YH A204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Carvounas"
+          ],
           "notes": ""
         }
       ]
@@ -16393,7 +17054,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Carvounas"
+          ],
           "notes": ""
         }
       ]
@@ -16411,18 +17074,10 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "D53B01 (GL POLS) Q36K01 (GL ILST)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
-          "notes": "(Backup)"
+          "notes": ""
         }
       ]
     },
@@ -16439,16 +17094,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "C",
-          "catalogNumber": "M32B01 (GL SOCI) B20W01 (GL POLS) R67H01 (GL CDNS)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH B215"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -16477,7 +17124,9 @@
               "room": "YH 170"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Short Jonathan"
+          ],
           "notes": ""
         }
       ]
@@ -16503,6 +17152,81 @@
               "duration": "170",
               "campus": "Glendon",
               "room": "YH A102"
+            }
+          ],
+          "instructors": [
+            "Radha Persaud"
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "POLS",
+      "term": "F",
+      "courseTitle": "Individual Thesis",
+      "courseId": "4100",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "P88M01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "POLS",
+      "term": "Y",
+      "courseTitle": "Individual Studies",
+      "courseId": "4100",
+      "credits": "6.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "J35V01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "B",
+          "catalogNumber": "Y08W01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
             }
           ],
           "instructors": [],
@@ -16533,7 +17257,9 @@
               "room": "YH A108"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "David Carvounas"
+          ],
           "notes": ""
         }
       ]
@@ -16561,7 +17287,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sergey Smolnikov"
+          ],
           "notes": ""
         }
       ]
@@ -16669,7 +17397,9 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Radha Persaud"
+          ],
           "notes": ""
         }
       ]
@@ -16687,16 +17417,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "D",
-          "catalogNumber": "C74P01 (GL ILST) S83V01 (GL POLS)",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "(Backup)"
         }
@@ -16725,7 +17447,9 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Radha Persaud"
+          ],
           "notes": ""
         }
       ]
@@ -16753,7 +17477,9 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Paul Mazzocchi"
+          ],
           "notes": ""
         }
       ]
@@ -16811,7 +17537,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sergey Smolnikov"
+          ],
           "notes": "This course will be delivered remotely/online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -16866,7 +17594,7 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A218"
+              "room": "YH 227"
             }
           ],
           "instructors": [
@@ -16937,7 +17665,7 @@
             }
           ],
           "instructors": [
-            "Stephanie Marion"
+            "Laura Goldstein"
           ],
           "notes": "This course will be offered in a Hyflex format concurrent in both in-person and virtual synchronously on the day/time listed here."
         }
@@ -16967,7 +17695,7 @@
             }
           ],
           "instructors": [
-            "Stephanie Marion"
+            "Genevieve Quintin"
           ],
           "notes": ""
         }
@@ -17096,7 +17824,9 @@
               "room": "YH A204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sophia Melanson"
+          ],
           "notes": ""
         }
       ]
@@ -17154,7 +17884,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Genevieve Quintin"
+          ],
           "notes": "Pour les etudiants-es qui commencent le programme en psychologie en 2026-2027. Ce cours sera offert (en-ligne) en mode virtuel sauf pour les examens et normalement asynchrone, peut comprendre certains composants synchrones."
         }
       ]
@@ -17242,7 +17974,9 @@
               "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Christine Courbasson"
+          ],
           "notes": "This course will be offered in a Hyflex format concurrent in both in-person and virtual synchronously on the day/time listed here.Â"
         }
       ]
@@ -17270,7 +18004,9 @@
               "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marie Hooper"
+          ],
           "notes": "This course will be offered in a Hyflex format concurrent in both in-person and virtual synchronously on the day/time listed here.Â"
         }
       ]
@@ -17298,7 +18034,9 @@
               "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Laura Goldstein"
+          ],
           "notes": "This course will be offered in a Hyflex format concurrent in both in-person and virtual synchronously on the day/time listed here.Â"
         }
       ]
@@ -17343,7 +18081,7 @@
       "languageOfInstruction": "EN",
       "sections": [
         {
-          "type": "HYFX",
+          "type": "ONCA",
           "meetNumber": "01",
           "section": "M",
           "catalogNumber": "X91V01",
@@ -17353,10 +18091,12 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A201"
+              "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hmamad Khedidja"
+          ],
           "notes": "This course will be offered in a Hyflex format concurrent in both in-person and virtual synchronously on the day/time listed here.Â"
         }
       ]
@@ -17405,7 +18145,7 @@
             }
           ],
           "instructors": [
-            "Stephanie Marion"
+            "Sophia Melanson"
           ],
           "notes": "Tutoriat 01 est en FRANCAIS - Turotial 01 is in FRENCH."
         },
@@ -17422,9 +18162,7 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [
-            "Stephanie Marion"
-          ],
+          "instructors": [],
           "notes": ""
         },
         {
@@ -17440,9 +18178,7 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [
-            "Stephanie Marion"
-          ],
+          "instructors": [],
           "notes": ""
         },
         {
@@ -17458,9 +18194,7 @@
               "room": "YH 245"
             }
           ],
-          "instructors": [
-            "Stephanie Marion"
-          ],
+          "instructors": [],
           "notes": ""
         },
         {
@@ -17501,10 +18235,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A104"
+              "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Dora Ladowski"
+          ],
           "notes": "This course will be offered in a Hyflex format concurrent in both in-person and virtual synchronously on the day/time listed here.Â"
         }
       ]
@@ -17532,7 +18268,9 @@
               "room": "YH A101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Laleh Dadgardoust"
+          ],
           "notes": ""
         }
       ]
@@ -17557,11 +18295,11 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A201"
+              "room": "YH A101"
             }
           ],
           "instructors": [
-            "Stephanie Marion"
+            "Laura Goldstein"
           ],
           "notes": "This course will be offered in a Hyflex format concurrent in both in-person and virtual synchronously on the day/time listed here.Â"
         }
@@ -17640,7 +18378,9 @@
               "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Laura Goldstein"
+          ],
           "notes": "This course will be offered in a Hyflex format concurrent in both in-person and virtual synchronously on the day/time listed here.Â"
         }
       ]
@@ -17668,7 +18408,9 @@
               "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Laura Goldstein"
+          ],
           "notes": ""
         }
       ]
@@ -17984,7 +18726,9 @@
               "room": "YH A218"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Laleh Dadgardoust"
+          ],
           "notes": "Prior approval of the department required. This course will be offered in a Hyflex format concurrent in both in-person and virtual synchronously on the day/time listed here.Â"
         }
       ]
@@ -18009,7 +18753,7 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A218"
+              "room": "YH A201"
             }
           ],
           "instructors": [
@@ -18032,14 +18776,23 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "X69W01",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": ""
+        },
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "N",
+          "catalogNumber": "B48U01",
           "schedule": [
             {
               "day": "W",
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH B206"
+              "room": ""
             }
           ],
           "instructors": [],
@@ -18070,7 +18823,9 @@
               "room": "YH 247"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marie Hooper"
+          ],
           "notes": "This course will be offered in a Hyflex format concurrent in both in-person and virtual synchronously on the day/time listed here.Â"
         }
       ]
@@ -18098,7 +18853,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Hmamad Khedidja"
+          ],
           "notes": "Ce cours sera offert (en-ligne) en mode virtuel sauf pour les examens et normalement asynchrone, peut comprendre certains composants synchrones."
         }
       ]
@@ -18200,18 +18957,27 @@
           "type": "PRAC",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "E12F01",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": "Reserved for Glendon students enrolled in the Cognitive Neuropsychology Stream."
+        },
+        {
+          "type": "PRAC",
+          "meetNumber": "01",
+          "section": "B",
+          "catalogNumber": "T42E01",
           "schedule": [
             {
               "day": "",
-              "time": "0:00",
+              "time": "",
               "duration": "0",
               "campus": "Glendon",
               "room": ""
             }
           ],
           "instructors": [],
-          "notes": "Reserved for Glendon students enrolled in the Cognitive Neuropsychology Stream."
+          "notes": ""
         }
       ]
     },
@@ -18284,18 +19050,27 @@
           "type": "PRAC",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "S56A01",
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
+          "notes": "Reserved for Glendon students enrolled in the Cognitive Neuropsychology Stream."
+        },
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "N",
+          "catalogNumber": "S08H01",
           "schedule": [
             {
               "day": "T",
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A220"
+              "room": ""
             }
           ],
           "instructors": [],
-          "notes": "Reserved for Glendon students enrolled in the Cognitive Neuropsychology Stream."
+          "notes": ""
         }
       ]
     },
@@ -18349,7 +19124,7 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 170"
+              "room": "YH 227"
             }
           ],
           "instructors": [
@@ -18379,7 +19154,7 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 170"
+              "room": "YH 227"
             }
           ],
           "instructors": [
@@ -18413,7 +19188,7 @@
             }
           ],
           "instructors": [
-            "Emily Laxer"
+            "Heather Lynn Garrett"
           ],
           "notes": ""
         }
@@ -18432,19 +19207,9 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "B",
-          "catalogNumber": "G66J01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "12:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH B213"
-            }
-          ],
-          "instructors": [
-            "Shirin Shahrokni"
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
           "notes": ""
         }
       ]
@@ -18509,7 +19274,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nancy Sanders"
+          ],
           "notes": ""
         }
       ]
@@ -18684,7 +19451,9 @@
               "room": "YH A102"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kelsey Ioannoni"
+          ],
           "notes": ""
         }
       ]
@@ -18702,18 +19471,10 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "N",
-          "catalogNumber": "G95B01 (GL SOCI) V37C01 (GL SOSC) Z84Y01 (GL GWST)",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
-          "notes": "(Backup)"
+          "notes": ""
         }
       ]
     },
@@ -18740,7 +19501,9 @@
               "room": "YH 170"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Karrie Sandford"
+          ],
           "notes": ""
         }
       ]
@@ -18788,16 +19551,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "C",
-          "catalogNumber": "M32B01 (GL SOCI) B20W01 (GL POLS) R67H01 (GL CDNS)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH B215"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -18826,7 +19581,9 @@
               "room": "YH 170"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Short Jonathan"
+          ],
           "notes": ""
         }
       ]
@@ -18981,7 +19738,7 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A212"
+              "room": "YH B215"
             }
           ],
           "instructors": [
@@ -19024,7 +19781,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sergey Smolnikov"
+          ],
           "notes": "This course will be delivered remotely/online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -19107,7 +19866,7 @@
               "time": "13:00",
               "duration": "110",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -19163,7 +19922,7 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A102"
+              "room": "YH 129"
             }
           ],
           "instructors": [
@@ -19196,7 +19955,9 @@
               "room": "YH 247"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kevin Reynolds"
+          ],
           "notes": ""
         }
       ]
@@ -19224,7 +19985,9 @@
               "room": "YH A101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lee Frew"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
@@ -19241,7 +20004,9 @@
               "room": "YH A201"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Neil Braganza"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
@@ -19258,7 +20023,9 @@
               "room": "YH 247"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kevin Reynolds"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
@@ -19275,23 +20042,17 @@
               "room": "YH A101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lee Frew"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
           "type": "LECT",
           "meetNumber": "01",
           "section": "J",
-          "catalogNumber": "Y65H01 (GL CORE) U71F01 (GL SOSC)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "15:00",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": "YH 247"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
@@ -19299,16 +20060,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "K",
-          "catalogNumber": "F12Q01 (GL CORE) Z18Z01 (GL SOSC)",
-          "schedule": [
-            {
-              "day": "M",
-              "time": "13:00",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Backup | | (Backup)"
         }
@@ -19354,7 +20107,7 @@
               "time": "10:00",
               "duration": "110",
               "campus": "Glendon",
-              "room": "YH A102"
+              "room": "YH 129"
             }
           ],
           "instructors": [
@@ -19442,7 +20195,9 @@
               "room": "YH A204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Gillian A McGillivray"
+          ],
           "notes": ""
         },
         {
@@ -19461,7 +20216,7 @@
           "instructors": [
             "Gillian A McGillivray"
           ],
-          "notes": ""
+          "notes": "(Backup)"
         },
         {
           "type": "TUTR",
@@ -19493,7 +20248,9 @@
               "room": "YH 204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Caroline Disler"
+          ],
           "notes": "This course is offered only to Glendon students entering in their first year."
         },
         {
@@ -19559,6 +20316,95 @@
           ],
           "instructors": [],
           "notes": "(Backup)"
+        },
+        {
+          "type": "LECT",
+          "meetNumber": "01",
+          "section": "P",
+          "catalogNumber": "",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "13:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": "YH A002"
+            }
+          ],
+          "instructors": [
+            "Shirin Shahrokni"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "TUTR",
+          "meetNumber": "01",
+          "catalogNumber": "C15N02 (GL CORE) M09H02 (GL HUMA) S62V02 (GL SOSC)",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "14:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": "YH A002"
+            }
+          ],
+          "instructors": [
+            "Shirin Shahrokni"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "TUTR",
+          "meetNumber": "02",
+          "catalogNumber": "C15N03 (GL CORE) M09H03 (GL HUMA) S62V03 (GL SOSC)",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "14:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": "YH A108"
+            }
+          ],
+          "instructors": [
+            "Shirin Shahrokni"
+          ],
+          "notes": ""
+        },
+        {
+          "type": "TUTR",
+          "meetNumber": "03",
+          "catalogNumber": "C15N04 (GL CORE) M09H04 (GL HUMA) S62V04 (GL SOSC)",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "15:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": "YH A108"
+            }
+          ],
+          "instructors": [
+            "Shirin Shahrokni"
+          ],
+          "notes": "(Backup)"
+        },
+        {
+          "type": "TUTR",
+          "meetNumber": "04",
+          "catalogNumber": "C15N05 (GL CORE) M09H05 (GL HUMA) S62V05 (GL SOSC)",
+          "schedule": [
+            {
+              "day": "M",
+              "time": "15:00",
+              "duration": "50",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": "(Backup)"
         }
       ]
     },
@@ -19585,7 +20431,9 @@
               "room": "YH 204"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Charles Antoine Rouyer"
+          ],
           "notes": "Ce cours est offert uniquement aux etudiants de Glendon entrant en premiere annee."
         },
         {
@@ -19691,7 +20539,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Kevin Reynolds"
+          ],
           "notes": "This course will meet in person in the location assigned."
         }
       ]
@@ -19749,7 +20599,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Nancy Sanders"
+          ],
           "notes": ""
         }
       ]
@@ -19777,7 +20629,9 @@
               "room": "YH 247"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faustin Zacharie Ntoubandi"
+          ],
           "notes": ""
         }
       ]
@@ -19805,7 +20659,9 @@
               "room": "YH A302"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Faustin Zacharie Ntoubandi"
+          ],
           "notes": ""
         }
       ]
@@ -19860,10 +20716,12 @@
               "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 227"
+              "room": "YH A101"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sam Steadman"
+          ],
           "notes": ""
         }
       ]
@@ -19921,7 +20779,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Albert Owl"
+          ],
           "notes": "This course will be delivered remotely/online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -19949,7 +20809,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Albert Owl"
+          ],
           "notes": "This course will be delivered remotely/online with synchronous class sessions: the delivery will be on the Day(s) and Start Time listed here. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -20004,7 +20866,7 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 247"
+              "room": "YH A101"
             }
           ],
           "instructors": [
@@ -20064,7 +20926,7 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 247"
+              "room": "YH 172"
             }
           ],
           "instructors": [
@@ -20087,18 +20949,10 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "N",
-          "catalogNumber": "G95B01 (GL SOCI) V37C01 (GL SOSC) Z84Y01 (GL GWST)",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
-          "notes": "(Backup)"
+          "notes": ""
         }
       ]
     },
@@ -20152,10 +21006,12 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 245"
+              "room": "YH A104"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Scott Xavier"
+          ],
           "notes": ""
         }
       ]
@@ -20176,14 +21032,16 @@
           "catalogNumber": "B94J01 (GL PHIL) A11B01 (GL SOSC)",
           "schedule": [
             {
-              "day": "W",
-              "time": "15:00",
+              "day": "R",
+              "time": "12:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A218"
+              "room": "YH A110"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Scott Xavier"
+          ],
           "notes": ""
         }
       ]
@@ -20211,7 +21069,9 @@
               "room": "YH A104"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Scott Xavier"
+          ],
           "notes": ""
         }
       ]
@@ -20236,11 +21096,11 @@
               "time": "15:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A201"
+              "room": "YH A101"
             }
           ],
           "instructors": [
-            "Stephanie Marion"
+            "Laura Goldstein"
           ],
           "notes": "This course will be offered in a Hyflex format concurrent in both in-person and virtual synchronously on the day/time listed here.Â"
         }
@@ -20326,10 +21186,12 @@
               "time": "9:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH 170"
+              "room": "YH 227"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Imola Ilyes"
+          ],
           "notes": ""
         }
       ]
@@ -20387,7 +21249,9 @@
               "room": "YH A212"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Thierry Cote"
+          ],
           "notes": ""
         }
       ]
@@ -20415,7 +21279,9 @@
               "room": "YH 170"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Short Jonathan"
+          ],
           "notes": ""
         }
       ]
@@ -20501,6 +21367,23 @@
           ],
           "instructors": [],
           "notes": "This offering is part of the Cross-Campus Capstone Classroom (C4) program. Students will work in interdisciplinary teams on a project sprint focused on real-world social impact. To apply, visit https://www.yorku.ca/c4/apply-for-c4/ . | $40.00 - Course Materials Associated Course Fee covers expenses relating to off-campus partners coming to class several times to mentor student teams on their projects. | $40.00 - Course Materials"
+        },
+        {
+          "type": "ISTY",
+          "meetNumber": "01",
+          "section": "B",
+          "catalogNumber": "R88Y01",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [],
+          "notes": ""
         }
       ]
     },
@@ -20557,7 +21440,9 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Radha Persaud"
+          ],
           "notes": ""
         }
       ]
@@ -20585,7 +21470,9 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Paul Mazzocchi"
+          ],
           "notes": ""
         }
       ]
@@ -20638,7 +21525,7 @@
               "time": "13:00",
               "duration": "110",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -20704,7 +21591,9 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Irune Berdun Villamonte"
+          ],
           "notes": "Students who have not yet taken a Spanish language course at York must complete a placement test . Once completed, each student will be advised as to which course to enrol in according to their level. This section will be delivered in person at Glendon Campus. This course is open to majors and to non-majors."
         },
         {
@@ -20731,23 +21620,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "V96G01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH A212"
-            },
-            {
-              "day": "R",
-              "time": "10:00",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": "YH A212"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Check course prerequisites before enrolling. Students who have not yet taken a Spanish language course at York must complete a placement test . Once completed, each student will be advised as to which course to enrol in according to their level. This section will be delivered in person at Glendon Campus. This course is open to majors and to non-majors."
         }
@@ -20766,23 +21640,8 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "P43P01",
-          "schedule": [
-            {
-              "day": "T",
-              "time": "9:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH 170"
-            },
-            {
-              "day": "R",
-              "time": "10:00",
-              "duration": "110",
-              "campus": "Glendon",
-              "room": "YH 170"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": "Check course prerequisites before enrolling. Students who have not yet taken a Spanish language course at York must complete a placement test . Once completed, each student will be advised as to which course to enrol in according to their level. This section will be delivered in person."
         }
@@ -20827,7 +21686,9 @@
               "room": "YH A214"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Irune Berdun Villamonte"
+          ],
           "notes": "Check course prerequisites before enrolling. Students who have not yet taken a Spanish language course at York must complete a placement test . Once completed, each student will be advised as to which course to enrol in according to their level. This section will be delivered in person."
         }
       ]
@@ -20887,7 +21748,9 @@
               "room": "YH A304"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Belén Huarte Gallego"
+          ],
           "notes": "Check course prerequisites before enrolling. Students who have not yet taken a Spanish language course at York must complete a placement test . Once completed, each student will be advised as to which course to enrol in according to their level. This section will be delivered in person."
         }
       ]
@@ -20915,7 +21778,9 @@
               "room": "YH A304"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Belén Huarte Gallego"
+          ],
           "notes": "Check course prerequisites before enrolling. Students who have not yet taken a Spanish language course at York must complete a placement test . Once completed, each student will be advised as to which course to enrol in according to their level. This section will be delivered in person."
         }
       ]
@@ -20943,7 +21808,9 @@
               "room": "YH A304"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shanna Lino"
+          ],
           "notes": "Check course prerequisites before enrolling. Students who have not yet taken a Spanish language course at York must complete a placement test . Once completed, each student will be advised as to which course to enrol in according to their level. This section will be delivered in person."
         }
       ]
@@ -20971,7 +21838,9 @@
               "room": "YH 170"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Shanna Lino"
+          ],
           "notes": "Check course prerequisites before enrolling. Students who have not yet taken a Spanish language course at York must complete a placement test . Once completed, each student will be advised as to which course to enrol in according to their level. This section will be delivered in person."
         }
       ]
@@ -21079,7 +21948,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Martin Boyd"
+          ],
           "notes": "Check course prerequisites before enrolling. This course will be offered through remote/online delivery and is an asynchronous course with no specified meeting times."
         }
       ]
@@ -21177,20 +22048,9 @@
           "type": "ONLN",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "E25R01 (GL SP ) M73X01 (GL TRAN)",
-          "schedule": [
-            {
-              "day": "W",
-              "time": "18:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
-          "instructors": [
-            "Maria Constanza Guzman",
-            "Qjinti I Barrios van der Valk"
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
           "notes": "Check course prerequisites before enrolling. This course will be offered in a remotely/online synchronous format. The delivery will be on the Day(s) and Start Time listed here."
         }
       ]
@@ -21219,7 +22079,7 @@
             }
           ],
           "instructors": [
-            "Maria Constanza Guzman"
+            "Martha Batiz"
           ],
           "notes": "Check course prerequisites before enrolling. This course will be offered in a remotely/online synchronous format. The delivery will be on the Day(s) and Start Time listed here."
         }
@@ -21238,19 +22098,9 @@
           "type": "LECT",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "W62D01 (GL SXST) U79S01 (GL HUMA)",
-          "schedule": [
-            {
-              "day": "R",
-              "time": "15:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": "YH 245"
-            }
-          ],
-          "instructors": [
-            "Michael Palamarek"
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
           "notes": ""
         }
       ]
@@ -21328,7 +22178,9 @@
               "room": "YH B206"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Marie-Elaine Bourgeois"
+          ],
           "notes": ""
         }
       ]
@@ -21404,7 +22256,9 @@
               "room": "YH A110"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Caroline Disler"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -21432,7 +22286,9 @@
               "room": "YH A301"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Caroline Disler"
+          ],
           "notes": "Ce cours sera offert en personne dans l'espace assignÃ©e ici. This course will meet in person in the location assigned."
         }
       ]
@@ -21518,13 +22374,6 @@
               "duration": "80",
               "campus": "Glendon",
               "room": "YH A108"
-            },
-            {
-              "day": "R",
-              "time": "16:30",
-              "duration": "80",
-              "campus": "Glendon",
-              "room": "YH A108"
             }
           ],
           "instructors": [
@@ -21549,13 +22398,6 @@
           "section": "A",
           "catalogNumber": "V88Q01",
           "schedule": [
-            {
-              "day": "T",
-              "time": "16:30",
-              "duration": "80",
-              "campus": "Glendon",
-              "room": "YH A110"
-            },
             {
               "day": "R",
               "time": "16:30",
@@ -21638,7 +22480,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Anne-Marie Taravella"
+          ],
           "notes": "Ce cours sera offert en ligne, avec des Ã©lÃ©ments synchrones et asynchrones."
         }
       ]
@@ -21696,7 +22540,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Caroline Disler"
+          ],
           "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -21754,7 +22600,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Daniel Stavroff"
+          ],
           "notes": "Ce cours sera offert en ligne, avec des Ã©lÃ©ments synchrones et asynchrones."
         }
       ]
@@ -21802,7 +22650,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Janice Flavien"
+          ],
           "notes": "This course will be delivered online, with synchronous and asynchronous elements."
         }
       ]
@@ -21830,7 +22680,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sanjukta Banerjee"
+          ],
           "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -21858,7 +22710,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Alireza Ebrahimi"
+          ],
           "notes": "This course will be delivered online, with synchronous and asynchronous elements."
         }
       ]
@@ -21883,7 +22737,7 @@
               "time": "15:30",
               "duration": "170",
               "campus": "Glendon",
-              "room": "YH A212"
+              "room": "YH 143"
             }
           ],
           "instructors": [
@@ -21916,7 +22770,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Ugo G. Ellefsen"
+          ],
           "notes": "This course will be delivered online, with synchronous and asynchronous elements."
         }
       ]
@@ -21941,7 +22797,7 @@
               "time": "13:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -21969,7 +22825,7 @@
               "time": "13:00",
               "duration": "170",
               "campus": "Glendon",
-              "room": ""
+              "room": "YH 172"
             }
           ],
           "instructors": [],
@@ -21990,19 +22846,9 @@
           "type": "ONLN",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "W18B01",
-          "schedule": [
-            {
-              "day": "",
-              "time": "",
-              "duration": "0",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
-          "instructors": [
-            "Julie McDonough Dolmaya"
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
           "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor (by email or on the course website)."
         }
       ]
@@ -22058,7 +22904,9 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Lionel Tona"
+          ],
           "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor (by email or on the course eClass website)."
         }
       ]
@@ -22086,9 +22934,7 @@
               "room": ""
             }
           ],
-          "instructors": [
-            "Julie McDonough Dolmaya"
-          ],
+          "instructors": [],
           "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor (by email or on the course website)."
         }
       ]
@@ -22117,6 +22963,7 @@
             }
           ],
           "instructors": [
+            "Maria Constanza Guzman",
             "Valerie Florentin"
           ],
           "notes": "Ce cours sera offert en ligne, avec des Ã©lÃ©ments synchrones et asynchrones. / This course will be delivered ONLN, with synchronous and asynchronous elements."
@@ -22146,8 +22993,40 @@
               "room": ""
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Sabine C. Lauffer"
+          ],
           "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor (by email or on the course eClass website)."
+        }
+      ]
+    },
+    {
+      "faculty": "GL",
+      "department": "TRAN",
+      "term": "F",
+      "courseTitle": "Texts and beyond: Adapting books, ads, films, and video games",
+      "courseId": "4605",
+      "credits": "3.00",
+      "languageOfInstruction": "EN",
+      "sections": [
+        {
+          "type": "ONLN",
+          "meetNumber": "01",
+          "section": "A",
+          "catalogNumber": "T29P01 (GL TRAN) M76B01 (GL COMS)",
+          "schedule": [
+            {
+              "day": "",
+              "time": "",
+              "duration": "0",
+              "campus": "Glendon",
+              "room": ""
+            }
+          ],
+          "instructors": [
+            "Valerie Florentin"
+          ],
+          "notes": ""
         }
       ]
     },
@@ -22174,8 +23053,10 @@
               "room": "YH A202"
             }
           ],
-          "instructors": [],
-          "notes": "This course will be offered through online delivery and is an asynchronous course with no specified meeting times. Additional information will be provided by your course instructor (by email or on the course eClass website)."
+          "instructors": [
+            "Caroline Disler"
+          ],
+          "notes": "This course will meet in person in the location assigned."
         }
       ]
     },
@@ -22268,20 +23149,9 @@
           "type": "ONLN",
           "meetNumber": "01",
           "section": "A",
-          "catalogNumber": "E25R01 (GL SP ) M73X01 (GL TRAN)",
-          "schedule": [
-            {
-              "day": "W",
-              "time": "18:00",
-              "duration": "170",
-              "campus": "Glendon",
-              "room": ""
-            }
-          ],
-          "instructors": [
-            "Maria Constanza Guzman",
-            "Qjinti I Barrios van der Valk"
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
+          "instructors": [],
           "notes": "Check course prerequisites before enrolling. This course will be offered in a remotely/online synchronous format. The delivery will be on the Day(s) and Start Time listed here."
         }
       ]
@@ -22310,7 +23180,7 @@
             }
           ],
           "instructors": [
-            "Maria Constanza Guzman"
+            "Martha Batiz"
           ],
           "notes": "Check course prerequisites before enrolling. This course will be offered in a remotely/online synchronous format. The delivery will be on the Day(s) and Start Time listed here."
         }
@@ -22339,7 +23209,9 @@
               "room": "YH A212"
             }
           ],
-          "instructors": [],
+          "instructors": [
+            "Aleks Golijanin"
+          ],
           "notes": ""
         }
       ]
@@ -22357,16 +23229,8 @@
           "type": "BLEN",
           "meetNumber": "01",
           "section": "M",
-          "catalogNumber": "S98E01",
-          "schedule": [
-            {
-              "day": "F",
-              "time": "13:00",
-              "duration": "80",
-              "campus": "Glendon",
-              "room": "YH A212"
-            }
-          ],
+          "catalogNumber": "Cancelled",
+          "schedule": [],
           "instructors": [],
           "notes": ""
         }
@@ -22375,7 +23239,7 @@
   ],
   "metadata": {
     "title": "View Active Course Timetables by Faculty",
-    "lastUpdated": "Thu, 4 Jun 2026 at 03:30:38 AM",
+    "lastUpdated": "Fri, 4 Dec 2026 at 03:30:35 AM",
     "source": "York University"
   }
 }
