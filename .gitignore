@@ -28,5 +28,13 @@ ENV/
 scraping/.DS_Store
 scraping/scrapers/descriptions/.DS_Store
 
+# Local secrets (SIS cookie for timetable refresh)
+.env
+.env.local
+
 .gocache
 .DS_Store
+
+# Node (scripts/fetch_sis_page_sources.mjs)
+scripts/node_modules/
+scripts/package-lock.json
